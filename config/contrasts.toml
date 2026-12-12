@@ -28,3 +28,28 @@ ref = { disease = "control" }
 [contrasts.cognition]
 case = { cognitive_status = "No dementia" }
 ref = { cognitive_status = "Dementia" }
+
+# ---- mouse models (2026-12-12, the user: test the claims in mouse models; each model kept apart, never pooled).
+# Mouse age is in years (months / 12). Counterparts of the human claims' contrasts ([tests.cross_species]).
+[contrasts.fxfad_vs_control]
+# 5xFAD from 6 months (plaques, gliosis) vs non-transgenic mice of the same ages
+case = { disease = "5xFAD", age = { min = 0.5 } }
+ref = { disease = "control", age = { min = 0.5 } }
+
+[contrasts.fxfad_early_vs_control]
+# 5xFAD before 6 months
+case = { disease = "5xFAD", age = { max = 0.49 } }
+ref = { disease = "control", age = { max = 0.49 } }
+
+[contrasts.ps19_vs_control]
+case = { disease = "PS19" }
+ref = { disease = "control" }
+
+[contrasts.fxfad_ps19_vs_control]
+case = { disease = "5xFAD+PS19" }
+ref = { disease = "control" }
+
+[contrasts.ps2app_vs_control]
+case = { disease = "PS2APP" }
+ref = { disease = "control" }
+

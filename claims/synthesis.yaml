@@ -1,0 +1,370 @@
+# Synthesis statements (oktopy docs/synthesis.md), curated 2026-12-12 from the AD claims: each groups claims
+# that make one point. Each statement is kept whole and, where its claims fall into two or more region strata
+# with at least two claims each, stated again per region (ids -PF prefrontal, -TC temporal, -EC entorhinal).
+# The engine rates each from its members' verdicts. Review: membership and stance are a first draft.
+statements:
+- id: AD01
+  statement: Disease-associated microglial states (lipid-processing, APOE/GPNMB/TREM2-high, inflammatory) make up a larger
+    share of microglia in AD
+  short: disease-associated microglia expand
+  stratum: across
+  supporting:
+  - green2024-C01
+  - green2024-C02
+  - green2024-C17
+  - green2024-C19
+  - gabitto2024-C08
+  - grubman2019-C05
+  - sun2023-C02
+  - sun2023-C03
+  - sun2023-C09
+  - sun2023-C10
+  - mathys2019-C21
+  - lau2020-C18
+  opposing: []
+- id: AD02
+  statement: 'Microglia lose homeostatic identity in AD: fewer homeostatic and surveillance microglia, lower P2RY12 and
+    CX3CR1'
+  short: homeostatic microglia decline
+  stratum: across
+  supporting:
+  - sun2023-C04
+  - sun2023-C08
+  - sun2023-C18
+  opposing:
+  - sun2023-C25
+  note: The opposing claim is the same study's report that the homeostatic MG0 share does not change.
+- id: AD03
+  statement: Microglia make up a larger share of nuclei in AD (microgliosis)
+  short: more microglia
+  stratum: across
+  supporting:
+  - leng2021-C20
+  - mathys2023-C25
+  opposing:
+  - lau2020-C02
+  note: The opposing claim reports no change in the shares of six major cell types.
+- id: AD04
+  statement: Microglia up-regulate immune, complement, MHC class II, plaque-induced genes and APOE in AD
+  short: microglial activation genes up
+  stratum: across
+  supporting:
+  - mathys2019-C03
+  - gabitto2024-C19
+  - gabitto2024-C20
+  - gabitto2024-C21
+  - gabitto2024-C22
+  - grubman2019-C04
+  - lau2020-C07
+  - mathys2019-C13
+  - sun2023-C19
+  - mathys2023-C12
+  opposing: []
+- id: AD04-PF
+  statement: 'In the prefrontal cortex: microglia up-regulate immune, complement, MHC class II, plaque-induced genes and
+    APOE in AD'
+  short: microglial activation genes up (PF)
+  stratum: prefrontal
+  supporting:
+  - mathys2019-C03
+  - lau2020-C07
+  - mathys2019-C13
+  - mathys2023-C12
+  opposing: []
+- id: AD04-TC
+  statement: 'In the middle temporal gyrus: microglia up-regulate immune, complement, MHC class II, plaque-induced genes
+    and APOE in AD'
+  short: microglial activation genes up (TC)
+  stratum: temporal
+  supporting:
+  - gabitto2024-C19
+  - gabitto2024-C20
+  - gabitto2024-C21
+  - gabitto2024-C22
+  opposing: []
+- id: AD05
+  statement: APOE falls in astrocytes (and OPCs) in AD, opposite to its rise in microglia
+  short: APOE down in astrocytes
+  stratum: across
+  supporting:
+  - mathys2019-C04
+  - grubman2019-C03
+  - grubman2019-C02
+  - gabitto2024-C25
+  opposing: []
+- id: AD06
+  statement: Reactive, stress-response astrocyte states (GFAP-high, alarmin, SLC38A2+) expand in AD while homeostatic astrocytes
+    shrink
+  short: reactive astrocyte states expand
+  stratum: across
+  supporting:
+  - green2024-C03
+  - lau2020-C13
+  - lau2020-C14
+  - lau2020-C15
+  - mathys2019-C19
+  - gabitto2024-C09
+  - leng2021-C22
+  - leng2021-C26
+  opposing: []
+- id: AD07
+  statement: Astrocytes lose synaptic-support and neurotransmitter-recycling genes and gain adhesion, guidance and lysosomal
+    programmes in AD
+  short: astrocyte gene programmes shift
+  stratum: across
+  supporting:
+  - lau2020-C05
+  - lau2020-C06
+  - gabitto2024-C23
+  - gabitto2024-C24
+  - leng2021-C23
+  - leng2021-C24
+  - grubman2019-C08
+  opposing: []
+- id: AD07-PF
+  statement: 'In the prefrontal cortex: astrocytes lose synaptic-support and neurotransmitter-recycling genes and gain adhesion,
+    guidance and lysosomal programmes in AD'
+  short: astrocyte gene programmes shift (PF)
+  stratum: prefrontal
+  supporting:
+  - lau2020-C05
+  - lau2020-C06
+  - leng2021-C23
+  opposing: []
+- id: AD07-TC
+  statement: 'In the middle temporal gyrus: astrocytes lose synaptic-support and neurotransmitter-recycling genes and gain
+    adhesion, guidance and lysosomal programmes in AD'
+  short: astrocyte gene programmes shift (TC)
+  stratum: temporal
+  supporting:
+  - gabitto2024-C23
+  - gabitto2024-C24
+  opposing: []
+- id: AD08
+  statement: Myelinating oligodendrocytes and myelin genes decline in AD
+  short: myelinating oligodendrocytes decline
+  stratum: across
+  supporting:
+  - gabitto2024-C10
+  - gabitto2024-C28
+  - lau2020-C10
+  - lau2020-C16
+  opposing:
+  - gabitto2024-C26
+  - mathys2019-C14
+  note: 'Opposing: myelination genes reported to rise early along pathology.'
+- id: AD08-PF
+  statement: 'In the prefrontal cortex: myelinating oligodendrocytes and myelin genes decline in AD'
+  short: myelinating oligodendrocytes decline (PF)
+  stratum: prefrontal
+  supporting:
+  - lau2020-C10
+  - lau2020-C16
+  opposing:
+  - mathys2019-C14
+- id: AD08-TC
+  statement: 'In the middle temporal gyrus: myelinating oligodendrocytes and myelin genes decline in AD'
+  short: myelinating oligodendrocytes decline (TC)
+  stratum: temporal
+  supporting:
+  - gabitto2024-C28
+  opposing:
+  - gabitto2024-C26
+- id: AD09
+  statement: Stress-response and remyelinating-like oligodendrocyte states expand in AD
+  short: stressed oligodendrocyte states expand
+  stratum: across
+  supporting:
+  - lau2020-C17
+  - green2024-C04
+  - mathys2019-C20
+  - gabitto2024-C29
+  opposing: []
+- id: AD10
+  statement: Excitatory neurons are lost in AD, first RORB+ layer II neurons of the entorhinal cortex and L2/3 IT neurons
+    of the neocortex
+  short: excitatory neuron loss
+  stratum: across
+  supporting:
+  - leng2021-C01
+  - leng2021-C02
+  - leng2021-C03
+  - leng2021-C04
+  - leng2021-C05
+  - leng2021-C16
+  - leng2021-C13
+  - leng2021-C15
+  - gabitto2024-C04
+  opposing:
+  - lau2020-C02
+- id: AD10-PF
+  statement: 'In the prefrontal cortex: excitatory neurons are lost in AD, first RORB+ layer II neurons of the entorhinal
+    cortex and L2/3 IT neurons of the neocortex'
+  short: excitatory neuron loss (PF)
+  stratum: prefrontal
+  supporting:
+  - leng2021-C02
+  - leng2021-C13
+  - leng2021-C15
+  opposing:
+  - lau2020-C02
+- id: AD10-EC
+  statement: 'In the entorhinal cortex: excitatory neurons are lost in AD, first RORB+ layer II neurons of the entorhinal
+    cortex and L2/3 IT neurons of the neocortex'
+  short: excitatory neuron loss (EC)
+  stratum: ec
+  supporting:
+  - leng2021-C01
+  - leng2021-C03
+  - leng2021-C04
+  - leng2021-C05
+  - leng2021-C16
+  opposing: []
+- id: AD11
+  statement: Inhibitory interneurons are lost in AD, SST interneurons early and PVALB and VIP interneurons late
+  short: interneuron loss
+  stratum: across
+  supporting:
+  - gabitto2024-C03
+  - gabitto2024-C05
+  - gabitto2024-C06
+  - gabitto2024-C07
+  - gabitto2024-C12
+  - mathys2023-C26
+  - mathys2023-C27
+  - green2024-C06
+  opposing:
+  - leng2021-C18
+  - leng2021-C19
+  - lau2020-C02
+  note: 'Opposing: no inhibitory subpopulation changes across Braak stages (EC, SFG, PFC).'
+- id: AD11-PF
+  statement: 'In the prefrontal cortex: inhibitory interneurons are lost in AD, SST interneurons early and PVALB and VIP
+    interneurons late'
+  short: interneuron loss (PF)
+  stratum: prefrontal
+  supporting:
+  - mathys2023-C26
+  - mathys2023-C27
+  - green2024-C06
+  opposing:
+  - leng2021-C19
+  - lau2020-C02
+- id: AD11-TC
+  statement: 'In the middle temporal gyrus: inhibitory interneurons are lost in AD, SST interneurons early and PVALB and
+    VIP interneurons late'
+  short: interneuron loss (TC)
+  stratum: temporal
+  supporting:
+  - gabitto2024-C06
+  - gabitto2024-C07
+  - gabitto2024-C12
+  opposing: []
+- id: AD12
+  statement: Neurons mostly lower gene expression in AD, including synaptic, mitochondrial and ribosomal genes
+  short: neuronal genes down
+  stratum: across
+  supporting:
+  - mathys2019-C01
+  - lau2020-C04
+  - leng2021-C11
+  - gabitto2024-C13
+  - mathys2023-C04
+  - mathys2023-C07
+  opposing: []
+- id: AD13
+  statement: Cohesin, chromatin-regulator, DNA-damage and spliceosome genes rise in excitatory neurons with AD pathology
+  short: cohesin and DNA-damage genes up in neurons
+  stratum: prefrontal
+  supporting:
+  - mathys2023-C08
+  - mathys2023-C09
+  - mathys2023-C03
+  - mathys2023-C02
+  opposing: []
+- id: AD14
+  statement: Glia mostly up-regulate genes in AD, with a shared protein-folding stress response
+  short: glial genes up, shared stress
+  stratum: prefrontal
+  supporting:
+  - mathys2019-C02
+  - mathys2019-C11
+  opposing: []
+- id: AD15
+  statement: 'Lipid metabolism shifts in AD: lipid genes fall in neurons and astrocytes and cholesterol synthesis rises
+    in oligodendrocytes'
+  short: lipid metabolism shifts
+  stratum: across
+  supporting:
+  - mathys2023-C05
+  - mathys2023-C06
+  - gabitto2024-C27
+  - green2024-C14
+  opposing: []
+- id: AD16
+  statement: Endothelial cells expand and turn angiogenic and immune-activated in AD
+  short: angiogenic endothelium
+  stratum: prefrontal
+  supporting:
+  - lau2020-C01
+  - lau2020-C08
+  - lau2020-C09
+  - lau2020-C19
+  - lau2020-C20
+  - lau2020-C21
+  opposing: []
+- id: AD17
+  statement: Cognitive resilience to AD pathology goes with preserved synaptic genes and preserved SST and LAMP5 interneurons
+  short: 'resilience: synapses and interneurons'
+  stratum: prefrontal
+  supporting:
+  - mathys2023-C20
+  - mathys2023-C22
+  - mathys2023-C23
+  - mathys2023-C24
+  - mathys2023-C28
+  - mathys2023-C29
+  - mathys2023-C30
+  - mathys2023-C31
+  - mathys2023-C32
+  opposing: []
+- id: AD18
+  statement: The transcriptional response to AD pathology differs by sex
+  short: sex differences
+  stratum: prefrontal
+  supporting:
+  - mathys2019-C25
+  - mathys2019-C26
+  - mathys2019-C27
+  - mathys2019-C28
+  opposing: []
+- id: AD19
+  statement: Glial states change in a causal order along AD (Mic.12 -> amyloid -> Mic.13 -> tau -> Ast.10 -> cognitive decline)
+    and along two distinct trajectories
+  short: causal order and trajectories
+  stratum: prefrontal
+  supporting:
+  - green2024-C07
+  - green2024-C09
+  - green2024-C11
+  - green2024-C13
+  - green2024-C18
+  - green2024-C20
+  - green2024-C21
+  - green2024-C23
+  - green2024-C24
+  opposing: []
+  note: Mediation and trajectory claims need models the re-tests do not fit; a few have a share test.
+- id: AD20
+  statement: 'AD risk genes act in microglia: GWAS and TWAS genes are expressed and change in microglial states'
+  short: risk genes in microglia
+  stratum: across
+  supporting:
+  - grubman2019-C06
+  - mathys2019-C15
+  - sun2023-C23
+  - sun2023-C24
+  - sun2023-C26
+  - sun2023-C27
+  - sun2023-C28
+  opposing: []

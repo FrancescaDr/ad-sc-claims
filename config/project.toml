@@ -43,6 +43,11 @@ shared_bank_caveat = "{dataset} may share donors with {others} (not verified)"
 not_assessed = "a gradient with disease stage; adjustment for age, sex and sample quality"
 
 [tests]
+# Mouse models (2026-12-12, the user: extend the atlas to mouse models, as for lung fibrosis): each claim is tested
+# only in datasets of its species; `oktopy tests species DATASET` tests the human claims in each mouse model on the
+# counterpart comparison below, genes by one-to-one orthologue (MGI HOM_MouseHumanSequence.rpt). Never in a claim's
+# own rating; each model kept apart. Stage trends, cognition and within-AD comparisons have no counterpart.
+match_species = true
 # Claim re-tests (oktopy.retest). Gene symbols renamed since publication: old = "new" (MARCH*/SEPT* built in)
 gene_aliases = {}
 # Contrast codes that compare two contrasts' fold changes: code = { contrasts = ["a", "b"], template = "name" }
@@ -54,6 +59,23 @@ genetic_test = "ad_sc_claims.genetics:genetic_test"
 signatures_per_class = true
 # Claims with the contrast "sex" are tested within each sex (claims/sex_claims.tsv, claims/CURATED_TESTS.md)
 sex = { column = "sex", contrast = "AD_vs_control" }
+
+[tests.cross_species]
+orthology = "orthology/mgi/HOM_MouseHumanSequence.rpt"
+contrasts = { AD_vs_control = ["fxfad_vs_control", "ps19_vs_control", "fxfad_ps19_vs_control", "ps2app_vs_control"], ADlate_vs_control = ["fxfad_vs_control", "ps19_vs_control", "fxfad_ps19_vs_control", "ps2app_vs_control"], ADearly_vs_control = ["fxfad_early_vs_control"] }
+
+[groups]
+# Each claim's result per group of datasets (oktopy.groups, context only); "contrast" keeps mouse models apart
+by = { species = "species", model = "model", comparison = "contrast" }
+
+[groups.labels.comparison]
+"fxfad_ps19" = "mouse: 5xFAD x PS19"
+"fxfad_early" = "mouse: 5xFAD, under 6 months"
+"fxfad" = "mouse: 5xFAD (6 months and older)"
+"ps19" = "mouse: PS19 (tau P301S)"
+"ps2app" = "mouse: PS2APP"
+"within" = "within cases"
+"." = "human"
 
 [atlas]
 # The atlas page (oktopy atlas -> reports/atlas.html); every key is optional (oktopy.atlas)
@@ -86,7 +108,12 @@ r_env = ""
 loaders = "ad_sc_claims.build"
 # 2026-11-17: Leng 2021, Lau 2020 and Sun 2023 (microglia) added; Grubman 2019 left out (GEO samples pool two
 # donors each, so no donor-level test)
-datasets = ["psychad", "seaad", "leng2021", "lau2020", "sun2023"]
+# 2026-12-12 (the user: extend the atlas to more datasets): xu2023 (putamen, 4 AD / 4 control) and chia2025 (PFC,
+# 4 AD / 4 control), both already on disk in the PD project (linked, nothing downloaded)
+datasets = ["psychad", "seaad", "leng2021", "lau2020", "sun2023", "xu2023", "chia2025",
+            # 2026-12-12 (downloaded with approval): human temporal cortex and BA9/BA7/BA17; mouse 5xFAD hippocampus,
+            # 5xFAD/Trem2 cortex, 5xFAD/PS19 cortex, 5xFAD on BXD backgrounds, PS2APP hippocampus
+            "li2025", "dharshini2026", "gse288295", "zhou2020", "park2026", "adbxd2023", "lee2021"]
 default_mem_gb = 64
 de_contrasts = ["AD_vs_control"]
 gsea_contrasts = []
@@ -101,3 +128,31 @@ separable_findings = []
 private_modules = []
 
 [release.rederived_findings]
+
+[synthesis]
+# Statements over groups of claims, rated from their members, divided by region, and the landing narrative (oktopy
+# docs/synthesis.md; drafted 2026-12-12). First matching stratum wins; the mouse stratum holds the mouse datasets
+# only (every AD claim here is about humans; mouse tests are each claim's species rating, models never pooled).
+statements = "claims/synthesis.yaml"
+narrative = "claims/narrative.md"
+across_label = "Across regions"
+[[synthesis.strata]]
+id = "mouse"
+label = "Mouse models"
+claims = {organisms = ["mouse"]}
+datasets = {organism = ["Mus musculus"]}
+[[synthesis.strata]]
+id = "prefrontal"
+label = "Prefrontal cortex"
+claims = {regions = ["PFC", "DLPFC", "SFG"]}
+datasets = {regions = ["PFC", "DLPFC", "SFG"]}
+[[synthesis.strata]]
+id = "temporal"
+label = "Temporal cortex"
+claims = {regions = ["MTG", "temporal"]}
+datasets = {regions = ["MTG", "temporal"]}
+[[synthesis.strata]]
+id = "ec"
+label = "Entorhinal cortex"
+claims = {regions = ["EC"]}
+datasets = {regions = ["EC"]}
