@@ -1048,8 +1048,9 @@
   reported_stat: Student's t-test, * in Fig. 1G
   former_claim_id: sun2023-C10
   notes: 'Legend and text disagree: the Fig. 1G legend calls LRRK2 and FOXP1 "MG2 markers", the text and Fig. 2 list them
-    as MG8 markers; recorded as MG8. Significance read from the figure (* over Fig. 1G); the text says "enrichment" without
-    a test. Donor averages are plotted, the legend counts cells per group. ROSMAP tissue.'
+    as MG8 markers, as does their expression; recorded as MG8 and the legend taken as an error (how to handle such cases:
+    sergiomarco25/oktopy#15). Significance read from the figure (* over Fig. 1G); the text says "enrichment" without a test.
+    Donor averages are plotted, the legend counts cells per group. ROSMAP tissue.'
 - id: sun2023-E04
   paper: sun2023
   claims:
