@@ -178,6 +178,10 @@
       "description": "caveats, ambiguities",
       "type": "string"
     },
+    "kept_as_claim": {
+      "description": "only for a claim whose modality is one of [experiment] claim_modalities: why it stays a claim (a conclusion of the paper that no sequencing claim states); an experiment record must document its experiment",
+      "type": "string"
+    },
     "origin": {
       "description": "record origin",
       "type": "string",

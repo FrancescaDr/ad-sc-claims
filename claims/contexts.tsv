@@ -101,6 +101,7 @@ leng2021-C12	leng2021	leng2021	EC	Excitatory neurons	EC:Exc.s2 (RORB+)	ADlate_vs
 leng2021-C13	leng2021	leng2021	SFG	Excitatory neurons	SFG:Exc.s2; SFG:Exc.s4 (RORB+)	ADlate_vs_control	depleted	composition	composition_donor	ok	Braak 6 vs Braak 0	False
 leng2021-C14	leng2021	leng2021	EC;SFG	Excitatory neurons	SFG:Exc.s2/s4 ~ EC:Exc.s2/s4	within	exists	state_existence	state_signature	ok	within all donors (SFG vs EC subpopulations)	False
 leng2021-C15	leng2021	leng2021	EC;SFG	Excitatory neurons	Mathys:Exc.s4 (RORB-high)	AD_vs_control	depleted	composition	composition_donor	ok	AD vs control (males)	False
+leng2021-C17	leng2021	leng2021	EC	Excitatory neurons	RORB+ TBR1+ neurons		enriched	pathology_association	not_testable	not_testable	RORB+ vs RORB- excitatory neurons (Braak 2-4 and 5-6)	False
 leng2021-C18	leng2021	leng2021	EC;SFG	Inhibitory neurons		ADlate_vs_control	NA	composition	composition_donor	ok	Braak 2 and Braak 6 vs Braak 0	True
 leng2021-C19	leng2021	leng2021	EC;SFG	Inhibitory neurons		sex	NA	composition	composition_donor	ok	AD vs control (males and females separately)	True
 leng2021-C20	leng2021	leng2021	EC	Microglia		ad_pathology	enriched	composition	composition_donor	ok	across Braak stages 0, 2, 6	False

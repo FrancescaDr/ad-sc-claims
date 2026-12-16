@@ -48,4 +48,27 @@
   result: confirms
   reported_stat: "beta regression on per-donor proportions, no multiple-testing adjustment; Braak 2-4 vs 0-1 P = 0.0004; Braak 5-6 vs 0-1 P = 0.002 (Fig. 3e)"
   former_claim_id: leng2021-C16
-  notes: 'Comparison differs: the immunofluorescence groups Braak 2-4 (12 donors) and Braak 5-6 (8 donors) vs Braak 0-1 (6 donors); the snRNA-seq claims leng2021-C03 and C04 compare Braak 2 with Braak 0 (4 vs 3 donors). Both contrasts are significant, and the group means (about 0.83, 0.55 and 0.55, read from the figure) show no further drop at Braak 5-6, as C03 states for Braak 6. The P values appear only in the figure. RORB protein marks EC:Exc.s2 and EC:Exc.s4 together, so the two subpopulations are not separated. Counts are restricted to layers I-III (above dissecans-1), quantified blinded to diagnosis. 5 of the 26 donors (cases 5-9, Table 1) were also sequenced, 3 in Braak 2-4 and 2 in Braak 5-6; none of the Braak 0-1 donors was. The cohort includes females and APOE e4 carriers, while all sequenced donors are male APOE e3/e3. In a subset of 10 donors, CP13 phospho-tau inclusions were more frequent in RORB+ than in RORB- TBR1+ neurons (Fig. 3f-g; Fisher tests on pooled cells, Braak 2-4 P = 0.001, Braak 5-6 P = 2 x 10^-16); this was claim leng2021-C17, which no sequencing claim states, so it has no record of its own.'
+  notes: 'Comparison differs: the immunofluorescence groups Braak 2-4 (12 donors) and Braak 5-6 (8 donors) vs Braak 0-1 (6 donors); the snRNA-seq claims leng2021-C03 and C04 compare Braak 2 with Braak 0 (4 vs 3 donors). Both contrasts are significant, and the group means (about 0.83, 0.55 and 0.55, read from the figure) show no further drop at Braak 5-6, as C03 states for Braak 6. The P values appear only in the figure. RORB protein marks EC:Exc.s2 and EC:Exc.s4 together, so the two subpopulations are not separated. Counts are restricted to layers I-III (above dissecans-1), quantified blinded to diagnosis. 5 of the 26 donors (cases 5-9, Table 1) were also sequenced, 3 in Braak 2-4 and 2 in Braak 5-6; none of the Braak 0-1 donors was. The cohort includes females and APOE e4 carriers, while all sequenced donors are male APOE e3/e3. The CP13 phospho-tau staining of the same sections is record leng2021-E03.'
+- id: leng2021-E03
+  paper: leng2021
+  claims: [leng2021-C17]
+  statement: By multiplex immunofluorescence of the caudal EC in a subset of 10 donors, phospho-tau (CP13) inclusions were more frequent in RORB+ than in RORB- TBR1+ excitatory neurons at Braak stages 2-4 and 5-6.
+  quote: Proportion of CP13+ cells in RORB- or RORB+ excitatory neurons (i.e. TBR1+ cells) averaged across ROIs for each individual across groups of Braak stages
+  figure: Fig. 3f-g
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7854528/figure/F3/
+  assay: multiplex IF
+  readout: protein
+  targets: [MAPT]
+  counterstain: [RORB, TBR1]
+  region: EC
+  cell_type: Excitatory neurons
+  cell_state: RORB+ TBR1+ neurons, EC layers I-III
+  comparison: "RORB+ vs RORB- excitatory neurons (Braak 2-4 and 5-6)"
+  direction: enriched
+  n_case: "10 (Braak 2-4: 6; Braak 5-6: 4)"
+  n_units: 2 ROIs per donor
+  unit_of_analysis: cells
+  tissue_source: independent_cohort
+  result: confirms
+  reported_stat: "two-sided Fisher's exact test on TBR1+ cell counts summed across ROIs and donors: Braak 2-4 P = 0.001, Braak 5-6 P = 2 x 10^-16 (Fig. 3g)"
+  notes: "CP13 marks tau phosphorylated at Ser202 (gene MAPT). The Fisher tests pool cells across donors, so donors were not the unit; Fig. 3f also plots per-donor proportions without a test. Same sections as leng2021-E02; the P values appear only in the figure."

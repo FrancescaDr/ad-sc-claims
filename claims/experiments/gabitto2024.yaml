@@ -1,0 +1,25 @@
+# Experiments of Gabitto et al. 2024 (Nat Neurosci, doi 10.1038/s41593-024-01774-5, PMC11614693): the orthogonal wet-lab
+# experiments the authors ran to check their sequencing claims. MERFISH (gabitto2024-C12, C15, C16) stays in the claims
+# and has no records. Shown with the claims, never rated. Format: claims/SCHEMA.md "Experiments".
+- id: gabitto2024-E01
+  paper: gabitto2024
+  claims: [gabitto2024-C01]
+  statement: By NeuN immunohistochemistry in middle temporal gyrus, the 11 severely affected donors had fewer NeuN-immunoreactive cells in layer 3 than other high-ADNC donors.
+  quote: These 11 donors had a pronounced reduction in NeuN-ir that was not due entirely to cell loss
+  figure: Fig. 1f,g
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11614693/figure/Fig1/
+  assay: IHC
+  readout: protein
+  targets: [RBFOX3]
+  region: MTG
+  cell_type: Neurons (other)
+  cell_state: NeuN-immunoreactive neurons
+  comparison: severely affected vs other high-ADNC donors
+  direction: down
+  n_case: 11
+  n_ref: 31
+  unit_of_analysis: donors
+  tissue_source: same_donors
+  result: direction_only
+  reported_stat: No test reported; Fig. 1g plots NeuN+ cells per area in layer 3 against the snRNA-seq library-metric PC per donor, with a logistic regression fit
+  notes: 'the NeuN staining is part of the quantitative neuropathology that also built the CPS; here it characterises the severely affected donors defined by sequencing QC, not the staging, so it is kept as a check of gabitto2024-C01. It measures neuronal NeuN protein, not the nuclear RNA loss the claim states. Direction read from the figure (purple severely affected donors at the low end of Fig. 1g); no statistic is given in text or legend. n_ref is 42 high-ADNC donors minus the 11 severely affected, not stated for the panel. Paper name of the target: NeuN.'

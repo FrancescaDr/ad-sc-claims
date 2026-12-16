@@ -43,6 +43,7 @@ testable_with = "data type needed to re-test"
 test_template = "re-test template"
 requires = "metadata or features needed beyond disease labels"
 notes = "caveats, ambiguities"
+kept_as_claim = "only for a claim whose modality is one of [experiment] claim_modalities: why it stays a claim (a conclusion of the paper that no sequencing claim states); an experiment record must document its experiment"
 
 [finding_text]
 id = "F-<short-name>"

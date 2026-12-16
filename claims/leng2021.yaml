@@ -328,6 +328,29 @@
   test_template: composition_donor
   requires: "sex; AD pathology diagnosis; RORB-high excitatory subtype labels"
   notes: "Re-analysis of Mathys et al. 2019 (syn18485175), so it is not independent of mathys2019 claims. Leng writes 'prefrontal cortex'; the source samples are Brodmann area 10, recorded as DLPFC as for mathys2019. No significant change in females (Mathys:Exc.s1 trend, P_unadjusted = 0.17)."
+- id: leng2021-C17
+  paper: leng2021
+  statement: "Phospho-tau (CP13) neurofibrillary inclusions are found preferentially in RORB+ rather than RORB- excitatory neurons of the EC, consistent with tau-driven loss of RORB+ neurons."
+  quote: "we detected phospho-tau (CP-13) preferentially in RORB+ compared to RORB- excitatory neurons"
+  location: "Fig. 3f-g; Results \"Validation of the selective vulnerability of RORB-expressing excitatory neurons\""
+  centrality: headline
+  modality: imaging
+  region: EC
+  cell_type: Excitatory neurons
+  cell_state: "RORB+ TBR1+ neurons"
+  claim_type: pathology_association
+  direction: enriched
+  comparison: "RORB+ vs RORB- excitatory neurons (Braak 2-4 and 5-6)"
+  genes: [RORB, TBR1, MAPT]
+  gene_source: text
+  reported_stat: "two-sided Fisher's exact test on TBR1+ cell counts summed across ROIs and donors (P in Fig. 3g); Braak 2-4 n = 6, 5-6 n = 4 donors"
+  unit_of_analysis: cells
+  method: "multiplex immunofluorescence, CP13 (pSer202 tau); Fisher's exact test"
+  testable_with: not_testable
+  test_template: not_testable
+  requires: "per-cell phospho-tau measurement (multiplex imaging or tangle-sorted nuclei)"
+  notes: "Cells pooled across donors for the Fisher test. MAPT added as the gene behind the CP13 epitope; the text names only the antibody. The staining is recorded as experiment leng2021-E03."
+  kept_as_claim: "a headline conclusion of the paper (tau inclusions preferentially in RORB+ neurons) that no sequencing claim states; decided by the curator 2026-12-16"
 - id: leng2021-C18
   paper: leng2021
   statement: "No inhibitory neuron subpopulation in the EC or SFG changes significantly in relative abundance across Braak stages."

@@ -1,3 +1,33 @@
+- id: gabitto2024-E01
+  paper: gabitto2024
+  claims:
+  - gabitto2024-C01
+  statement: By NeuN immunohistochemistry in middle temporal gyrus, the 11 severely affected donors had fewer NeuN-immunoreactive
+    cells in layer 3 than other high-ADNC donors.
+  quote: These 11 donors had a pronounced reduction in NeuN-ir that was not due entirely to cell loss
+  figure: Fig. 1f,g
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11614693/figure/Fig1/
+  assay: IHC
+  readout: protein
+  targets:
+  - RBFOX3
+  region: MTG
+  cell_type: Neurons (other)
+  cell_state: NeuN-immunoreactive neurons
+  comparison: severely affected vs other high-ADNC donors
+  direction: down
+  n_case: 11
+  n_ref: 31
+  unit_of_analysis: donors
+  tissue_source: same_donors
+  result: direction_only
+  reported_stat: No test reported; Fig. 1g plots NeuN+ cells per area in layer 3 against the snRNA-seq library-metric PC per
+    donor, with a logistic regression fit
+  notes: 'the NeuN staining is part of the quantitative neuropathology that also built the CPS; here it characterises the
+    severely affected donors defined by sequencing QC, not the staging, so it is kept as a check of gabitto2024-C01. It measures
+    neuronal NeuN protein, not the nuclear RNA loss the claim states. Direction read from the figure (purple severely affected
+    donors at the low end of Fig. 1g); no statistic is given in text or legend. n_ref is 42 high-ADNC donors minus the 11
+    severely affected, not stated for the panel. Paper name of the target: NeuN.'
 - id: green2024-E01
   paper: green2024
   claims:
@@ -209,10 +239,40 @@
     for Braak 6. The P values appear only in the figure. RORB protein marks EC:Exc.s2 and EC:Exc.s4 together, so the two subpopulations
     are not separated. Counts are restricted to layers I-III (above dissecans-1), quantified blinded to diagnosis. 5 of the
     26 donors (cases 5-9, Table 1) were also sequenced, 3 in Braak 2-4 and 2 in Braak 5-6; none of the Braak 0-1 donors was.
-    The cohort includes females and APOE e4 carriers, while all sequenced donors are male APOE e3/e3. In a subset of 10 donors,
-    CP13 phospho-tau inclusions were more frequent in RORB+ than in RORB- TBR1+ neurons (Fig. 3f-g; Fisher tests on pooled
-    cells, Braak 2-4 P = 0.001, Braak 5-6 P = 2 x 10^-16); this was claim leng2021-C17, which no sequencing claim states,
-    so it has no record of its own.'
+    The cohort includes females and APOE e4 carriers, while all sequenced donors are male APOE e3/e3. The CP13 phospho-tau
+    staining of the same sections is record leng2021-E03.'
+- id: leng2021-E03
+  paper: leng2021
+  claims:
+  - leng2021-C17
+  statement: By multiplex immunofluorescence of the caudal EC in a subset of 10 donors, phospho-tau (CP13) inclusions were
+    more frequent in RORB+ than in RORB- TBR1+ excitatory neurons at Braak stages 2-4 and 5-6.
+  quote: Proportion of CP13+ cells in RORB- or RORB+ excitatory neurons (i.e. TBR1+ cells) averaged across ROIs for each individual
+    across groups of Braak stages
+  figure: Fig. 3f-g
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7854528/figure/F3/
+  assay: multiplex IF
+  readout: protein
+  targets:
+  - MAPT
+  counterstain:
+  - RORB
+  - TBR1
+  region: EC
+  cell_type: Excitatory neurons
+  cell_state: RORB+ TBR1+ neurons, EC layers I-III
+  comparison: RORB+ vs RORB- excitatory neurons (Braak 2-4 and 5-6)
+  direction: enriched
+  n_case: '10 (Braak 2-4: 6; Braak 5-6: 4)'
+  n_units: 2 ROIs per donor
+  unit_of_analysis: cells
+  tissue_source: independent_cohort
+  result: confirms
+  reported_stat: 'two-sided Fisher''s exact test on TBR1+ cell counts summed across ROIs and donors: Braak 2-4 P = 0.001,
+    Braak 5-6 P = 2 x 10^-16 (Fig. 3g)'
+  notes: CP13 marks tau phosphorylated at Ser202 (gene MAPT). The Fisher tests pool cells across donors, so donors were not
+    the unit; Fig. 3f also plots per-donor proportions without a test. Same sections as leng2021-E02; the P values appear
+    only in the figure.
 - id: mathys2019-E01
   paper: mathys2019
   claims:
