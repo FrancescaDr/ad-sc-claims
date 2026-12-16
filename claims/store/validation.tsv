@@ -1,9 +1,18 @@
 item	field	problem
+adbxd2023	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+chia2025	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+dharshini2026	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+gse288295	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
 lau2020	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+lee2021	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
 leng2021	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+li2025	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+park2026	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
 psychad	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
 seaad	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
 sun2023	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+xu2023	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+zhou2020	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
 gabitto2024-C01	region	not in vocabulary: ['MTG']
 gabitto2024-C01	cell_type	not in vocabulary: ['All']
 gabitto2024-C01	modality	not in vocabulary: snRNA

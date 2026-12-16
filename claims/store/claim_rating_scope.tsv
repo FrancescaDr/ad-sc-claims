@@ -1,0 +1,859 @@
+claim_id	facet	target	family	verdict	certainty	k_tests	k_cohorts	score	score_loo_min	score_loo_max	score_pivot	n_for	n_against	est	lo	hi	reasons
+gabitto2024-C01	region	EC	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 10 donor units
+gabitto2024-C01	region	PFC	pattern	Likely supported	Moderate	5	5	89.1	81.2	96.9	psychad	0	0				inconsistency: detected in 0% of datasets
+gabitto2024-C01	region	SFG	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 10 donor units
+gabitto2024-C01	region	occipital	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 23 donor units
+gabitto2024-C01	region	parietal	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 15 donor units
+gabitto2024-C01	region	putamen	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 12 donor units
+gabitto2024-C01	region	temporal cortex	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 56 donor units
+gabitto2024-C03	region	EC	effect	Inconclusive	Very low	1	1	31.1	31.1	31.1		0	0	-0.4907	-1.8361	0.8547	imprecision: 1 test(s), 10 donor units
+gabitto2024-C03	region	PFC	effect	Likely supported	Moderate	3	3	91.6	79.0	92.0	dharshini2026	0	0	0.4774	-0.0342	0.989	imprecision: CI -0.03 to 0.99 spans trivial and important effects
+gabitto2024-C03	region	SFG	effect	Likely not	Very low	1	1	13.9	13.9	13.9		0	0	-1.3552	-2.9335	0.2232	imprecision: 1 test(s), 10 donor units
+gabitto2024-C03	region	occipital	effect	Inconclusive	Very low	1	1	45.1	45.1	45.1		0	0	-0.073	-0.9289	0.783	imprecision: 1 test(s), 22 donor units
+gabitto2024-C03	region	parietal	effect	Inconclusive	Very low	1	1	62.8	62.8	62.8		0	0	0.264	-0.7928	1.3207	imprecision: 1 test(s), 15 donor units
+gabitto2024-C03	region	temporal cortex	effect	Likely supported	Very low	1	1	96.0	96.0	96.0		1	0	1.2192	0.7153	1.7231	imprecision: 1 test(s), 84 donor units; dependence: all evidence from the source cohort
+gabitto2024-C04	region	temporal cortex	effect	Likely supported	Very low	1	1	94.6	94.6	94.6		1	0	1.0073	0.5255	1.4891	imprecision: 1 test(s), 84 donor units; dependence: all evidence from the source cohort
+gabitto2024-C05	region	EC	effect	Inconclusive	Very low	1	1	52.9	52.9	52.9		0	0	0.078	-1.2296	1.3857	imprecision: 1 test(s), 10 donor units
+gabitto2024-C05	region	PFC	effect	Likely supported	Moderate	3	3	89.1	79.4	88.8	chia2025	0	0	0.4102	-0.0973	0.9176	imprecision: CI -0.10 to 0.92 spans trivial and important effects
+gabitto2024-C05	region	SFG	effect	Inconclusive	Very low	1	1	34.1	34.1	34.1		0	0	-0.4027	-1.7356	0.9302	imprecision: 1 test(s), 10 donor units
+gabitto2024-C05	region	occipital	effect	Inconclusive	Very low	1	1	32.3	32.3	32.3		0	0	-0.2953	-1.16	0.5694	imprecision: 1 test(s), 22 donor units
+gabitto2024-C05	region	parietal	effect	Inconclusive	Very low	1	1	58.1	58.1	58.1		0	0	0.1666	-0.8847	1.2179	imprecision: 1 test(s), 15 donor units
+gabitto2024-C05	region	temporal cortex	effect	Likely supported	Very low	1	1	95.1	95.1	95.1		1	0	1.0598	0.5728	1.5467	imprecision: 1 test(s), 84 donor units; dependence: all evidence from the source cohort
+gabitto2024-C06	region	EC	effect	Inconclusive	Very low	1	1	66.1	66.1	66.1		0	0	0.426	-0.91	1.762	imprecision: 1 test(s), 10 donor units
+gabitto2024-C06	region	PFC	effect	Likely supported	Low	3	3	93.6	80.2	93.8	lau2020	0	0	0.5255	-0.0651	1.1162	imprecision: CI -0.07 to 1.12 spans trivial and important effects; dependence: 58% of weight from the source cohort
+gabitto2024-C06	region	SFG	effect	Likely supported	Very low	1	1	80.8	80.8	80.8		0	0	0.9927	-0.4661	2.4514	imprecision: 1 test(s), 10 donor units
+gabitto2024-C06	region	parietal	effect	Inconclusive	Very low	1	1	57.5	57.5	57.5		0	0	0.154	-0.8967	1.2048	imprecision: 1 test(s), 15 donor units
+gabitto2024-C07	region	EC	effect	Likely not	Very low	1	1	15.9	15.9	15.9		0	0	-1.1821	-2.6999	0.3358	imprecision: 1 test(s), 10 donor units
+gabitto2024-C07	region	PFC	effect	Likely supported	Low	4	4	80.4	55.0	87.0	seaad	0	0	0.2415	-0.0923	0.5753	imprecision: CI -0.09 to 0.58 spans trivial and important effects; dependence: 55% of weight from the source cohort
+gabitto2024-C07	region	SFG	effect	Inconclusive	Very low	1	1	22.9	22.9	22.9		0	0	-0.7882	-2.1927	0.6163	imprecision: 1 test(s), 10 donor units
+gabitto2024-C07	region	occipital	effect	Likely supported	Very low	1	1	86.0	86.0	86.0		0	0	0.7974	-0.1235	1.7183	imprecision: 1 test(s), 22 donor units
+gabitto2024-C07	region	parietal	effect	Likely supported	Very low	1	1	87.6	87.6	87.6		0	0	1.0865	-0.1058	2.2787	imprecision: 1 test(s), 15 donor units
+gabitto2024-C08	region	temporal cortex	effect	Likely supported	Very low	1	1	96.0	96.0	96.0		1	0	1.2155	0.712	1.719	imprecision: 1 test(s), 84 donor units; dependence: all evidence from the source cohort
+gabitto2024-C09	region	temporal cortex	effect	Likely supported	Very low	1	1	92.4	92.4	92.4		1	0	0.7962	0.3331	1.2593	imprecision: 1 test(s), 84 donor units; dependence: all evidence from the source cohort
+gabitto2024-C10	region	EC	effect	Inconclusive	Very low	1	1	36.1	36.1	36.1		0	0	-0.347	-1.6732	0.9792	imprecision: 1 test(s), 10 donor units
+gabitto2024-C10	region	PFC	effect	Inconclusive	Low	3	3	66.5	49.4	78.3	dharshini2026	0	0	0.1748	-0.3306	0.6801	inconsistency: I² 0%, 67% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.33 to 0.68 spans trivial and important effects
+gabitto2024-C10	region	SFG	effect	Inconclusive	Very low	1	1	50.9	50.9	50.9		0	0	0.0303	-1.2766	1.3371	imprecision: 1 test(s), 10 donor units
+gabitto2024-C10	region	occipital	effect	Inconclusive	Very low	1	1	67.5	67.5	67.5		0	0	0.3343	-0.6297	1.2982	imprecision: 1 test(s), 18 donor units
+gabitto2024-C10	region	parietal	effect	Likely supported	Very low	1	1	94.6	94.6	94.6		0	0	2.035	0.5404	3.5297	imprecision: 1 test(s), 15 donor units
+gabitto2024-C10	region	temporal cortex	effect	Likely supported	Very low	1	1	89.0	89.0	89.0		1	0	0.6111	0.1612	1.061	imprecision: 1 test(s), 84 donor units; dependence: all evidence from the source cohort
+gabitto2024-C12	region	EC	effect	Inconclusive	Very low	1	1	31.1	31.1	31.1		0	0	-0.4907	-1.8361	0.8547	imprecision: 1 test(s), 10 donor units
+gabitto2024-C12	region	PFC	effect	Likely supported	Moderate	3	3	91.6	79.0	92.0	dharshini2026	0	0	0.4774	-0.0342	0.989	imprecision: CI -0.03 to 0.99 spans trivial and important effects
+gabitto2024-C12	region	SFG	effect	Likely not	Very low	1	1	13.9	13.9	13.9		0	0	-1.3552	-2.9335	0.2232	imprecision: 1 test(s), 10 donor units
+gabitto2024-C12	region	occipital	effect	Inconclusive	Very low	1	1	45.1	45.1	45.1		0	0	-0.073	-0.9289	0.783	imprecision: 1 test(s), 22 donor units
+gabitto2024-C12	region	parietal	effect	Inconclusive	Very low	1	1	62.8	62.8	62.8		0	0	0.264	-0.7928	1.3207	imprecision: 1 test(s), 15 donor units
+gabitto2024-C13	region	EC	effect	Likely not	Very low	1	1	10.4	10.4	10.4		0	1	-1.8352	-3.6086	-0.0618	imprecision: 1 test(s), 10 donor units
+gabitto2024-C13	region	PFC	effect	Inconclusive	Very low	4	4	57.1	38.6	67.7	seaad	0	0	0.0738	-0.2597	0.4073	inconsistency: I² 0%, 50% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 145 donor units (< 200); dependence: 57% of weight from the source cohort
+gabitto2024-C13	region	SFG	effect	Likely not	Very low	1	1	8.9	8.9	8.9		0	1	-4.0445	-6.9924	-1.0967	imprecision: 1 test(s), 10 donor units
+gabitto2024-C13	region	occipital	effect	Inconclusive	Very low	1	1	30.1	30.1	30.1		0	0	-0.3297	-1.1768	0.5173	imprecision: 1 test(s), 23 donor units
+gabitto2024-C13	region	parietal	effect	Inconclusive	Very low	1	1	58.8	58.8	58.8		0	0	0.1804	-0.8715	1.2323	imprecision: 1 test(s), 15 donor units
+gabitto2024-C18	region	EC	effect	Inconclusive	Very low	1	1	31.1	31.1	31.1		0	0	-0.4907	-1.8361	0.8547	imprecision: 1 test(s), 10 donor units
+gabitto2024-C18	region	PFC	effect	Inconclusive	Very low	3	3	64.9	44.2	69.9	seaad	0	0	0.1364	-0.2409	0.5136	inconsistency: I² 0%, 67% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.24 to 0.51 spans trivial and important effects; dependence: 72% of weight from the source cohort
+gabitto2024-C18	region	SFG	effect	Likely not	Very low	1	1	10.4	10.4	10.4		0	1	-1.8352	-3.6086	-0.0618	imprecision: 1 test(s), 10 donor units
+gabitto2024-C19	region	EC	effect	Inconclusive	Very low	1	1	20.4	20.4	20.4		0	0	-0.9046	-2.3387	0.5295	imprecision: 1 test(s), 10 donor units
+gabitto2024-C19	region	PFC	effect	Inconclusive	Moderate	4	4	70.6	54.7	88.4	seaad	0	0	0.1329	-0.3559	0.6218	imprecision: CI -0.36 to 0.62 spans trivial and important effects
+gabitto2024-C19	region	SFG	effect	Likely not	Very low	1	1	18.1	18.1	18.1		0	0	-1.0343	-2.5054	0.4368	imprecision: 1 test(s), 10 donor units
+gabitto2024-C19	region	occipital	effect	Inconclusive	Very low	1	1	54.5	54.5	54.5		0	0	0.126	-1.2627	1.5147	imprecision: 1 test(s), 9 donor units
+gabitto2024-C19	region	parietal	effect	Inconclusive	Very low	1	1	54.1	54.1	54.1		0	0	0.0974	-1.0859	1.2807	imprecision: 1 test(s), 12 donor units
+gabitto2024-C20	region	EC	effect	Inconclusive	Very low	1	1	34.1	34.1	34.1		0	0	-0.4027	-1.7356	0.9302	imprecision: 1 test(s), 10 donor units
+gabitto2024-C20	region	PFC	effect	Inconclusive	Low	4	4	36.2	23.7	60.6	lau2020	0	0	-0.0897	-0.5359	0.3565	inconsistency: I² 27%, 50% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.54 to 0.36 spans trivial and important effects
+gabitto2024-C20	region	SFG	effect	Inconclusive	Very low	1	1	25.6	25.6	25.6		0	0	-0.6819	-2.0624	0.6986	imprecision: 1 test(s), 10 donor units
+gabitto2024-C20	region	occipital	effect	Inconclusive	Very low	1	1	22.6	22.6	22.6		0	0	-0.8699	-2.3813	0.6414	imprecision: 1 test(s), 9 donor units
+gabitto2024-C20	region	parietal	effect	Likely not	Very low	1	1	13.7	13.7	13.7		0	0	-1.157	-2.5224	0.2085	imprecision: 1 test(s), 12 donor units
+gabitto2024-C21	region	EC	effect	Inconclusive	Very low	1	1	73.9	73.9	73.9		0	0	0.6819	-0.6986	2.0624	imprecision: 1 test(s), 10 donor units
+gabitto2024-C21	region	PFC	effect	Likely supported	Low	4	4	90.6	76.5	91.3	seaad	0	0	0.3205	-0.0226	0.6637	imprecision: CI -0.02 to 0.66 spans trivial and important effects; dependence: 58% of weight from the source cohort
+gabitto2024-C21	region	SFG	effect	Inconclusive	Very low	1	1	65.3	65.3	65.3		0	0	0.4027	-0.9302	1.7356	imprecision: 1 test(s), 10 donor units
+gabitto2024-C21	region	parietal	effect	Inconclusive	Very low	1	1	31.1	31.1	31.1		0	0	-0.4375	-1.6473	0.7724	imprecision: 1 test(s), 12 donor units
+gabitto2024-C22	region	EC	effect	Inconclusive	Very low	1	1	22.9	22.9	22.9		0	0	-0.7882	-2.1927	0.6163	imprecision: 1 test(s), 10 donor units
+gabitto2024-C22	region	PFC	effect	Likely supported	Low	4	4	86.9	81.7	83.0	seaad	0	0	0.2442	-0.0959	0.5843	imprecision: CI -0.10 to 0.58 spans trivial and important effects; dependence: 59% of weight from the source cohort
+gabitto2024-C22	region	SFG	effect	Inconclusive	Very low	1	1	20.4	20.4	20.4		0	0	-0.9046	-2.3387	0.5295	imprecision: 1 test(s), 10 donor units
+gabitto2024-C22	region	occipital	effect	Inconclusive	Very low	1	1	39.6	39.6	39.6		0	0	-0.271	-1.6696	1.1276	imprecision: 1 test(s), 9 donor units
+gabitto2024-C22	region	parietal	effect	Inconclusive	Very low	1	1	46.7	46.7	46.7		0	0	-0.0649	-1.2474	1.1177	imprecision: 1 test(s), 12 donor units
+gabitto2024-C23	region	EC	effect	Inconclusive	Very low	1	1	22.9	22.9	22.9		0	0	-0.7882	-2.1927	0.6163	imprecision: 1 test(s), 10 donor units
+gabitto2024-C23	region	PFC	effect	Inconclusive	Very low	4	4	39.1	29.9	58.4	lau2020	0	0	-0.054	-0.3858	0.2778	inconsistency: I² 0%, 50% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 146 donor units (< 200); dependence: 57% of weight from the source cohort
+gabitto2024-C23	region	SFG	effect	Inconclusive	Very low	1	1	22.9	22.9	22.9		0	0	-0.7882	-2.1927	0.6163	imprecision: 1 test(s), 10 donor units
+gabitto2024-C23	region	occipital	effect	Inconclusive	Very low	1	1	60.9	60.9	60.9		0	0	0.194	-0.7096	1.0975	imprecision: 1 test(s), 20 donor units
+gabitto2024-C23	region	parietal	effect	Likely not	Very low	1	1	19.1	19.1	19.1		0	0	-0.7354	-1.8516	0.3809	imprecision: 1 test(s), 15 donor units
+gabitto2024-C24	region	EC	effect	Inconclusive	Very low	1	1	52.9	52.9	52.9		0	0	0.078	-1.2296	1.3857	imprecision: 1 test(s), 10 donor units
+gabitto2024-C24	region	PFC	effect	Supported	Very low	4	4	97.5	92.0	97.3	dharshini2026	2	0	0.4778	0.1362	0.8193	inconsistency: I² 0%, 100% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI 0.14 to 0.82 spans trivial and important effects; dependence: 59% of weight from the source cohort
+gabitto2024-C24	region	SFG	effect	Inconclusive	Very low	1	1	34.1	34.1	34.1		0	0	-0.4027	-1.7356	0.9302	imprecision: 1 test(s), 10 donor units
+gabitto2024-C24	region	occipital	effect	Inconclusive	Very low	1	1	72.7	72.7	72.7		0	0	0.4277	-0.492	1.3473	imprecision: 1 test(s), 20 donor units
+gabitto2024-C24	region	parietal	effect	Inconclusive	Very low	1	1	71.9	71.9	71.9		0	0	0.4765	-0.6005	1.5534	imprecision: 1 test(s), 15 donor units
+gabitto2024-C25	region	EC	effect	Likely supported	Very low	1	1	91.3	91.3	91.3		0	0	3.7203	0.9607	6.4798	imprecision: 1 test(s), 10 donor units
+gabitto2024-C25	region	PFC	effect	Likely supported	Moderate	4	4	87.0	67.9	90.4	lau2020	0	0	0.31	-0.2065	0.8266	imprecision: CI -0.21 to 0.83 spans trivial and important effects
+gabitto2024-C25	region	SFG	effect	Likely supported	Very low	1	1	90.7	90.7	90.7		0	0	4.2184	1.1683	7.2685	imprecision: 1 test(s), 10 donor units
+gabitto2024-C25	region	occipital	effect	Inconclusive	Very low	1	1	43.3	43.3	43.3		0	0	-0.1073	-1.0079	0.7933	imprecision: 1 test(s), 20 donor units
+gabitto2024-C25	region	parietal	effect	Inconclusive	Very low	1	1	58.4	58.4	58.4		0	0	0.1732	-0.8783	1.2248	imprecision: 1 test(s), 15 donor units
+gabitto2024-C26	region	EC	effect	Inconclusive	Very low	1	1	34.1	34.1	34.1		0	0	-0.4027	-1.7356	0.9302	imprecision: 1 test(s), 10 donor units
+gabitto2024-C26	region	PFC	effect	Inconclusive	Moderate	4	4	24.1	13.9	46.7	lau2020	0	1	-0.1906	-0.7146	0.3334	imprecision: CI -0.71 to 0.33 spans trivial and important effects
+gabitto2024-C26	region	SFG	effect	Likely not	Very low	1	1	9.1	9.1	9.1		0	1	-2.2086	-4.1553	-0.2619	imprecision: 1 test(s), 10 donor units
+gabitto2024-C26	region	occipital	effect	Inconclusive	Very low	1	1	38.6	38.6	38.6		0	0	-0.1992	-1.1547	0.7562	imprecision: 1 test(s), 18 donor units
+gabitto2024-C26	region	parietal	effect	Likely not	Very low	1	1	10.1	10.1	10.1		0	1	-1.2449	-2.479	-0.0109	imprecision: 1 test(s), 15 donor units
+gabitto2024-C27	region	EC	effect	Inconclusive	Very low	1	1	37.1	37.1	37.1		0	0	-0.3183	-1.6414	1.0048	imprecision: 1 test(s), 10 donor units
+gabitto2024-C27	region	PFC	effect	Supported	Very low	4	4	96.8	89.2	97.3	dharshini2026	2	0	0.5365	0.1917	0.8812	inconsistency: I² 0%, 75% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI 0.19 to 0.88 spans trivial and important effects; dependence: 57% of weight from the source cohort
+gabitto2024-C27	region	SFG	effect	Inconclusive	Very low	1	1	43.3	43.3	43.3		0	0	-0.1567	-1.4673	1.154	imprecision: 1 test(s), 10 donor units
+gabitto2024-C27	region	occipital	effect	Likely supported	Very low	1	1	82.1	82.1	82.1		0	0	0.7217	-0.289	1.7324	imprecision: 1 test(s), 18 donor units
+gabitto2024-C27	region	parietal	effect	Inconclusive	Very low	1	1	76.9	76.9	76.9		0	0	0.6175	-0.479	1.7139	imprecision: 1 test(s), 15 donor units
+gabitto2024-C28	region	EC	effect	Inconclusive	Very low	1	1	34.1	34.1	34.1		0	0	-0.4027	-1.7356	0.9302	imprecision: 1 test(s), 10 donor units
+gabitto2024-C28	region	PFC	effect	Supported	Low	4	4	95.7	87.3	98.5	seaad	2	0	0.5252	0.0387	1.0118	inconsistency: I² 36%, 75% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI 0.04 to 1.01 spans trivial and important effects
+gabitto2024-C28	region	SFG	effect	Inconclusive	Very low	1	1	76.6	76.6	76.6		0	0	0.7882	-0.6163	2.1927	imprecision: 1 test(s), 10 donor units
+gabitto2024-C28	region	occipital	effect	Inconclusive	Very low	1	1	42.4	42.4	42.4		0	0	-0.1292	-1.082	0.8235	imprecision: 1 test(s), 18 donor units
+gabitto2024-C28	region	parietal	effect	Likely supported	Very low	1	1	92.0	92.0	92.0		1	0	1.4942	0.1864	2.802	imprecision: 1 test(s), 15 donor units
+gabitto2024-C29	region	EC	effect	Inconclusive	Very low	1	1	37.1	37.1	37.1		0	0	-0.3183	-1.6414	1.0048	imprecision: 1 test(s), 10 donor units
+gabitto2024-C29	region	PFC	effect	Likely supported	Low	4	4	86.5	60.8	88.9	dharshini2026	1	0	0.335	-0.2585	0.9284	inconsistency: I² 55%, 50% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.26 to 0.93 spans trivial and important effects
+gabitto2024-C29	region	SFG	effect	Likely not	Very low	1	1	8.3	8.3	8.3		0	1	-2.7996	-5.0474	-0.5517	imprecision: 1 test(s), 10 donor units
+gabitto2024-C29	region	occipital	effect	Inconclusive	Very low	1	1	49.2	49.2	49.2		0	0	-0.0085	-1.0958	1.0787	imprecision: 1 test(s), 14 donor units
+gabitto2024-C29	region	parietal	effect	Inconclusive	Very low	1	1	24.8	24.8	24.8		0	0	-0.5988	-1.7801	0.5824	imprecision: 1 test(s), 13 donor units
+gabitto2024-C30	region	EC	effect	Inconclusive	Very low	1	1	38.0	38.0	38.0		0	0	-0.2937	-1.6144	1.027	imprecision: 1 test(s), 10 donor units
+gabitto2024-C30	region	PFC	effect	Likely supported	Moderate	4	4	81.0	62.2	93.9	lau2020	0	0	0.2492	-0.2255	0.724	imprecision: CI -0.23 to 0.72 spans trivial and important effects
+gabitto2024-C30	region	SFG	effect	Inconclusive	Very low	1	1	58.7	58.7	58.7		0	0	0.2233	-1.0915	1.5381	imprecision: 1 test(s), 10 donor units
+gabitto2024-C30	region	parietal	effect	Inconclusive	Very low	1	1	62.9	62.9	62.9		0	0	0.2654	-0.7914	1.3223	imprecision: 1 test(s), 15 donor units
+green2024-C01	region	EC	effect	Likely supported	Very low	1	1	90.7	90.7	90.7		1	0	2.2086	0.2619	4.1553	imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+green2024-C01	region	SFG	effect	Likely supported	Very low	1	1	85.8	85.8	85.8		0	0	1.3552	-0.2232	2.9335	imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+green2024-C01	region	occipital	effect	Inconclusive	Very low	1	1	73.8	73.8	73.8		0	0	0.731	-0.7446	2.2066	imprecision: 1 test(s), 9 donor units
+green2024-C01	region	parietal	effect	Inconclusive	Very low	1	1	47.3	47.3	47.3		0	0	-0.0519	-1.2342	1.1304	imprecision: 1 test(s), 12 donor units
+green2024-C01	region	temporal cortex	effect	Likely supported	Very low	1	1	95.8	95.8	95.8		1	0	1.1833	0.6833	1.6832	imprecision: 1 test(s), 84 donor units
+green2024-C02	region	EC	effect	Likely supported	Very low	1	1	87.2	87.2	87.2		1	0	6.0849	1.9002	10.2696	imprecision: 1 test(s), 10 donor units
+green2024-C02	region	SFG	effect	Likely supported	Very low	1	1	90.9	90.9	90.9		1	0	4.0445	1.0967	6.9924	imprecision: 1 test(s), 10 donor units
+green2024-C02	region	occipital	effect	Inconclusive	Very low	1	1	61.0	61.0	61.0		0	0	0.304	-1.0978	1.7059	imprecision: 1 test(s), 9 donor units
+green2024-C02	region	parietal	effect	Inconclusive	Very low	1	1	48.5	48.5	48.5		0	0	-0.0259	-1.2079	1.1561	imprecision: 1 test(s), 12 donor units
+green2024-C02	region	temporal cortex	effect	Likely supported	Very low	1	1	94.7	94.7	94.7		1	0	1.014	0.5315	1.4964	imprecision: 1 test(s), 84 donor units
+green2024-C03	region	EC	effect	Inconclusive	Very low	1	1	52.9	52.9	52.9		0	0	0.078	-1.2296	1.3857	imprecision: 1 test(s), 10 donor units
+green2024-C03	region	SFG	effect	Inconclusive	Very low	1	1	43.3	43.3	43.3		0	0	-0.1567	-1.4673	1.154	imprecision: 1 test(s), 10 donor units
+green2024-C03	region	occipital	effect	Inconclusive	Very low	1	1	59.9	59.9	59.9		0	0	0.1758	-0.7269	1.0786	imprecision: 1 test(s), 20 donor units
+green2024-C03	region	parietal	effect	Likely supported	Very low	1	1	82.3	82.3	82.3		0	0	0.8104	-0.32	1.9408	imprecision: 1 test(s), 15 donor units
+green2024-C03	region	temporal cortex	effect	Likely supported	Very low	1	1	86.8	86.8	86.8		1	0	0.5323	0.087	0.9775	imprecision: 1 test(s), 84 donor units
+green2024-C04	region	EC	effect	Likely supported	Very low	1	1	90.7	90.7	90.7		1	0	2.2086	0.2619	4.1553	imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+green2024-C04	region	SFG	effect	Inconclusive	Very low	1	1	71.2	71.2	71.2		0	0	0.5833	-0.7778	1.9444	imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+green2024-C04	region	occipital	effect	Inconclusive	Very low	1	1	63.6	63.6	63.6		0	0	0.2569	-0.7017	1.2154	imprecision: 1 test(s), 18 donor units
+green2024-C04	region	parietal	effect	Likely supported	Very low	1	1	86.2	86.2	86.2		0	0	0.9981	-0.1728	2.169	imprecision: 1 test(s), 15 donor units
+green2024-C04	region	temporal cortex	effect	Likely supported	Very low	1	1	90.3	90.3	90.3		1	0	0.6703	0.2165	1.1241	imprecision: 1 test(s), 84 donor units
+green2024-C05	region	EC	effect	Inconclusive	Very low	1	1	76.6	76.6	76.6		0	0	0.7882	-0.6163	2.1927	imprecision: 1 test(s), 10 donor units
+green2024-C05	region	SFG	effect	Inconclusive	Very low	1	1	73.9	73.9	73.9		0	0	0.6819	-0.6986	2.0624	imprecision: 1 test(s), 10 donor units
+green2024-C05	region	occipital	effect	Inconclusive	Very low	1	1	46.3	46.3	46.3		0	0	-0.0527	-0.9084	0.803	imprecision: 1 test(s), 22 donor units
+green2024-C05	region	parietal	effect	Inconclusive	Very low	1	1	60.8	60.8	60.8		0	0	0.222	-0.8321	1.276	imprecision: 1 test(s), 15 donor units
+green2024-C05	region	temporal cortex	effect	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0	-0.2707	-0.7049	0.1635	imprecision: 1 test(s), 84 donor units
+green2024-C06	region	EC	effect	Inconclusive	Very low	1	1	37.1	37.1	37.1		0	0	-0.3183	-1.6414	1.0048	imprecision: 1 test(s), 10 donor units
+green2024-C06	region	SFG	effect	Inconclusive	Very low	1	1	34.1	34.1	34.1		0	0	-0.4027	-1.7356	0.9302	imprecision: 1 test(s), 10 donor units
+green2024-C06	region	occipital	effect	Inconclusive	Very low	1	1	67.0	67.0	67.0		0	0	0.2941	-0.5705	1.1588	imprecision: 1 test(s), 22 donor units
+green2024-C06	region	parietal	effect	Inconclusive	Very low	1	1	71.7	71.7	71.7		0	0	0.4692	-0.6069	1.5453	imprecision: 1 test(s), 15 donor units
+green2024-C06	region	temporal cortex	effect	Inconclusive	Very low	1	1	66.8	66.8	66.8		0	0	0.1783	-0.2537	0.6103	imprecision: 1 test(s), 84 donor units
+green2024-C11	region	EC	effect	Inconclusive	Very low	1	1	69.0	69.0	69.0		0	0	0.5141	-0.835	1.8633	imprecision: 1 test(s), 10 donor units
+green2024-C11	region	SFG	effect	Inconclusive	Very low	1	1	69.9	69.9	69.9		0	0	0.5413	-0.8124	1.895	imprecision: 1 test(s), 10 donor units
+green2024-C11	region	parietal	effect	Likely supported	Very low	1	1	85.2	85.2	85.2		0	0	0.9463	-0.2127	2.1053	imprecision: 1 test(s), 15 donor units
+green2024-C11	region	temporal cortex	effect	Likely supported	Very low	1	1	92.5	92.5	92.5		1	0	0.8049	0.3411	1.2687	imprecision: 1 test(s), 84 donor units
+green2024-C14	region	EC	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 10 donor units
+green2024-C14	region	SFG	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 10 donor units
+green2024-C14	region	occipital	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 18 donor units
+green2024-C14	region	parietal	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 15 donor units
+green2024-C14	region	putamen	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 12 donor units
+green2024-C14	region	temporal cortex	pattern	Likely supported	Low	2	2	87.5	75.0	75.0	li2025	2	0				imprecision: 140 donor units
+green2024-C15	region	EC	effect	Likely supported	Very low	1	1	91.6	91.6	91.6		1	0	2.7996	0.5517	5.0474	imprecision: 1 test(s), 10 donor units
+green2024-C15	region	SFG	effect	Likely supported	Very low	1	1	81.5	81.5	81.5		0	0	1.0343	-0.4368	2.5054	imprecision: 1 test(s), 10 donor units
+green2024-C15	region	occipital	effect	Likely supported	Very low	1	1	89.8	89.8	89.8		0	0	3.311	0.6305	5.9915	imprecision: 1 test(s), 9 donor units
+green2024-C15	region	parietal	effect	Inconclusive	Very low	1	1	28.3	28.3	28.3		0	0	-0.5191	-1.7402	0.702	imprecision: 1 test(s), 12 donor units
+green2024-C15	region	temporal cortex	effect	Likely supported	Very low	1	1	95.1	95.1	95.1		1	0	1.0676	0.5799	1.5554	imprecision: 1 test(s), 84 donor units
+green2024-C17	region	EC	effect	Likely supported	Very low	1	1	91.6	91.6	91.6		1	0	2.7996	0.5517	5.0474	imprecision: 1 test(s), 10 donor units
+green2024-C17	region	SFG	effect	Likely supported	Very low	1	1	91.6	91.6	91.6		1	0	2.7996	0.5517	5.0474	imprecision: 1 test(s), 10 donor units
+green2024-C17	region	occipital	effect	Inconclusive	Very low	1	1	67.9	67.9	67.9		0	0	0.5132	-0.9176	1.9441	imprecision: 1 test(s), 9 donor units
+green2024-C17	region	parietal	effect	Inconclusive	Very low	1	1	51.1	51.1	51.1		0	0	0.0324	-1.1497	1.2145	imprecision: 1 test(s), 12 donor units
+green2024-C17	region	temporal cortex	effect	Likely supported	Very low	1	1	95.7	95.7	95.7		1	0	1.155	0.6581	1.6518	imprecision: 1 test(s), 84 donor units
+green2024-C19	region	EC	effect	Likely supported	Very low	1	1	91.6	91.6	91.6		1	0	2.7996	0.5517	5.0474	imprecision: 1 test(s), 10 donor units
+green2024-C19	region	SFG	effect	Likely supported	Very low	1	1	91.6	91.6	91.6		1	0	2.7996	0.5517	5.0474	imprecision: 1 test(s), 10 donor units
+green2024-C19	region	occipital	effect	Inconclusive	Very low	1	1	67.9	67.9	67.9		0	0	0.5132	-0.9176	1.9441	imprecision: 1 test(s), 9 donor units
+green2024-C19	region	parietal	effect	Inconclusive	Very low	1	1	51.1	51.1	51.1		0	0	0.0324	-1.1497	1.2145	imprecision: 1 test(s), 12 donor units
+green2024-C19	region	temporal cortex	effect	Likely supported	Very low	1	1	95.7	95.7	95.7		1	0	1.155	0.6581	1.6518	imprecision: 1 test(s), 84 donor units
+green2024-C22	region	EC	effect	Inconclusive	Very low	1	1	34.1	34.1	34.1		0	0	-0.4027	-1.7356	0.9302	imprecision: 1 test(s), 10 donor units
+green2024-C22	region	SFG	effect	Inconclusive	Very low	1	1	59.2	59.2	59.2		0	0	0.2365	-1.0792	1.5523	imprecision: 1 test(s), 10 donor units
+green2024-C22	region	occipital	effect	Inconclusive	Very low	1	1	53.4	53.4	53.4		0	0	0.0637	-0.836	0.9635	imprecision: 1 test(s), 20 donor units
+green2024-C22	region	parietal	effect	Inconclusive	Very low	1	1	53.3	53.3	53.3		0	0	0.0711	-0.9772	1.1194	imprecision: 1 test(s), 15 donor units
+green2024-C22	region	temporal cortex	effect	Likely supported	Very low	1	1	89.2	89.2	89.2		1	0	0.622	0.1714	1.0726	imprecision: 1 test(s), 84 donor units
+green2024-C23	region	EC	effect	Likely supported	Very low	1	1	90.7	90.7	90.7		1	0	2.2086	0.2619	4.1553	imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+green2024-C23	region	SFG	effect	Likely supported	Very low	1	1	87.7	87.7	87.7		0	0	1.5656	-0.0938	3.2251	imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+green2024-C23	region	occipital	effect	Inconclusive	Very low	1	1	75.4	75.4	75.4		0	0	0.797	-0.6949	2.2889	imprecision: 1 test(s), 9 donor units
+green2024-C23	region	parietal	effect	Inconclusive	Very low	1	1	60.8	60.8	60.8		0	0	0.2494	-0.9417	1.4405	imprecision: 1 test(s), 12 donor units
+green2024-C23	region	temporal cortex	effect	Likely supported	Very low	1	1	92.5	92.5	92.5		1	0	0.8041	0.3403	1.2678	imprecision: 1 test(s), 84 donor units
+grubman2019-C02	region	PFC	effect	Likely supported	High	4	4	94.5	89.9	91.8	psychad	0	0	0.2205	0.0628	0.3783	no serious concerns in the domains assessed
+grubman2019-C02	region	SFG	effect	Inconclusive	Very low	1	1	52.2	52.2	52.2		0	0	0.0647	-1.2881	1.4175	imprecision: 1 test(s), 10 donor units
+grubman2019-C02	region	putamen	effect	Likely supported	Very low	1	1	84.0	84.0	84.0		0	0	1.1817	-0.3203	2.6837	imprecision: 1 test(s), 8 donor units
+grubman2019-C02	region	temporal cortex	effect	Likely supported	Low	2	2	81.3	60.1	79.2	seaad	0	0	0.2553	-0.1055	0.6162	imprecision: CI -0.11 to 0.62 spans trivial and important effects
+grubman2019-C03	region	PFC	effect	Likely supported	Moderate	5	5	93.2	84.3	95.5	psychad	1	0	0.2568	0.0933	0.4203	inconsistency: I² 1%, 60% of datasets in the pooled direction, prediction interval crosses 0
+grubman2019-C03	region	SFG	effect	Inconclusive	Very low	1	1	65.5	65.5	65.5		0	0	0.4174	-0.9475	1.7822	imprecision: 1 test(s), 10 donor units
+grubman2019-C03	region	occipital	effect	Inconclusive	Very low	1	1	22.2	22.2	22.2		0	0	-0.591	-1.6196	0.4376	imprecision: 1 test(s), 20 donor units
+grubman2019-C03	region	parietal	effect	Inconclusive	Very low	1	1	39.9	39.9	39.9		0	0	-0.2107	-1.3576	0.9361	imprecision: 1 test(s), 15 donor units
+grubman2019-C03	region	putamen	effect	Likely supported	Very low	1	1	86.1	86.1	86.1		0	0	1.3215	-0.2083	2.8512	imprecision: 1 test(s), 8 donor units
+grubman2019-C03	region	temporal cortex	effect	Inconclusive	Low	2	2	65.6	53.0	65.5	seaad	0	0	0.1121	-0.2477	0.4718	imprecision: 140 donor units (< 200)
+grubman2019-C04	region	AG	effect	Likely supported	Very low	1	1	94.7	94.7	94.7		0	0	1.0854	0.4719	1.699	imprecision: 1 test(s), 47 donor units
+grubman2019-C04	region	PFC	effect	Supported	High	6	6	99.6	98.4	99.5	psychad	1	0	0.3946	0.2722	0.517	no serious concerns in the domains assessed
+grubman2019-C04	region	SFG	effect	Inconclusive	Very low	1	1	20.1	20.1	20.1		0	0	-0.9016	-2.3107	0.5075	imprecision: 1 test(s), 10 donor units
+grubman2019-C04	region	hippocampus	effect	Likely supported	Very low	1	1	89.0	89.0	89.0		0	0	0.6474	0.1328	1.1619	imprecision: 1 test(s), 64 donor units
+grubman2019-C04	region	parietal	effect	Inconclusive	Very low	1	1	58.0	58.0	58.0		0	0	0.206	-1.1033	1.5153	imprecision: 1 test(s), 12 donor units
+grubman2019-C04	region	putamen	effect	Likely not	Very low	1	1	9.1	9.1	9.1		0	0	-1.7782	-3.4153	-0.1411	imprecision: 1 test(s), 8 donor units
+grubman2019-C04	region	temporal cortex	effect	Supported	Low	3	3	98.6	94.0	97.4	seaad	0	0	0.6226	0.3122	0.9329	inconsistency: I² 0%, 100% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 188 donor units (< 200)
+grubman2019-C04	region	thalamus	effect	Inconclusive	Very low	1	1	69.0	69.0	69.0		0	0	0.2436	-0.3336	0.8208	imprecision: 1 test(s), 47 donor units
+grubman2019-C05	region	AG	effect	Likely supported	Very low	1	1	94.7	94.7	94.7		0	0	1.0854	0.4719	1.699	imprecision: 1 test(s), 47 donor units
+grubman2019-C05	region	PFC	effect	Supported	High	6	6	99.6	98.4	99.5	psychad	1	0	0.3946	0.2722	0.517	no serious concerns in the domains assessed
+grubman2019-C05	region	SFG	effect	Inconclusive	Very low	1	1	20.1	20.1	20.1		0	0	-0.9016	-2.3107	0.5075	imprecision: 1 test(s), 10 donor units
+grubman2019-C05	region	hippocampus	effect	Likely supported	Very low	1	1	89.0	89.0	89.0		0	0	0.6474	0.1328	1.1619	imprecision: 1 test(s), 64 donor units
+grubman2019-C05	region	parietal	effect	Inconclusive	Very low	1	1	58.0	58.0	58.0		0	0	0.206	-1.1033	1.5153	imprecision: 1 test(s), 12 donor units
+grubman2019-C05	region	putamen	effect	Likely not	Very low	1	1	9.1	9.1	9.1		0	0	-1.7782	-3.4153	-0.1411	imprecision: 1 test(s), 8 donor units
+grubman2019-C05	region	temporal cortex	effect	Supported	Low	3	3	98.6	94.0	97.4	seaad	0	0	0.6226	0.3122	0.9329	inconsistency: I² 0%, 100% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 188 donor units (< 200)
+grubman2019-C05	region	thalamus	effect	Inconclusive	Very low	1	1	69.0	69.0	69.0		0	0	0.2436	-0.3336	0.8208	imprecision: 1 test(s), 47 donor units
+grubman2019-C06	region	PFC	effect	Inconclusive	High	5	5	65.6	55.3	77.0	lau2020	1	0	-0.2568	-0.4203	-0.0933	no serious concerns in the domains assessed
+grubman2019-C06	region	SFG	effect	Inconclusive	Very low	1	1	76.8	76.8	76.8		0	0	-0.4174	-1.7822	0.9475	imprecision: 1 test(s), 10 donor units
+grubman2019-C06	region	occipital	effect	Inconclusive	Very low	1	1	79.0	79.0	79.0		0	0	0.591	-0.4376	1.6196	imprecision: 1 test(s), 20 donor units
+grubman2019-C06	region	parietal	effect	Inconclusive	Very low	1	1	73.5	73.5	73.5		0	0	0.2107	-0.9361	1.3576	imprecision: 1 test(s), 15 donor units
+grubman2019-C06	region	putamen	effect	Likely supported	Very low	1	1	87.1	87.1	87.1		0	0	-1.3215	-2.8512	0.2083	imprecision: 1 test(s), 8 donor units
+grubman2019-C06	region	temporal cortex	effect	Inconclusive	Low	2	2	46.4	59.7	62.4	li2025	0	0	-0.1121	-0.4718	0.2477	imprecision: 140 donor units (< 200)
+grubman2019-C08	region	PFC	effect	Likely supported	High	4	4	84.8	76.1	85.3	seaad	1	0	0.3155	0.1574	0.4737	no serious concerns in the domains assessed
+grubman2019-C08	region	SFG	effect	Likely supported	Very low	1	1	84.6	84.6	84.6		0	0	-1.0571	-2.4868	0.3726	imprecision: 1 test(s), 10 donor units
+grubman2019-C08	region	putamen	effect	Inconclusive	Very low	1	1	75.8	75.8	75.8		0	0	0.244	-1.1471	1.6351	imprecision: 1 test(s), 8 donor units
+grubman2019-C08	region	temporal cortex	effect	Inconclusive	Very low	2	2	61.5	60.7	74.2	seaad	0	0	0.2444	-0.1164	0.6053	imprecision: CI -0.12 to 0.61 spans trivial and important effects; robustness: Wilcoxon reproduces the claim in none of the datasets where the primary test does (seaad)
+lau2020-C01	region	EC	effect	Likely supported	Very low	1	1	88.9	88.9	88.9		1	0	1.4685	-0.0294	2.9663	imprecision: 1 test(s), 10 donor units
+lau2020-C01	region	SFG	effect	Inconclusive	Very low	1	1	66.5	66.5	66.5		0	0	0.4475	-0.9192	1.8142	imprecision: 1 test(s), 10 donor units
+lau2020-C01	region	occipital	effect	Inconclusive	Very low	1	1	28.0	28.0	28.0		0	0	-0.4067	-1.3449	0.5314	imprecision: 1 test(s), 23 donor units
+lau2020-C01	region	parietal	effect	Inconclusive	Very low	1	1	54.8	54.8	54.8		0	0	0.1095	-1.0356	1.2545	imprecision: 1 test(s), 15 donor units
+lau2020-C01	region	putamen	effect	Inconclusive	Very low	1	1	26.6	26.6	26.6		0	0	-0.6707	-2.0951	0.7536	imprecision: 1 test(s), 8 donor units
+lau2020-C01	region	temporal cortex	effect	Inconclusive	Low	2	2	75.5	65.1	67.2	li2025	0	0	0.1879	-0.1723	0.5481	imprecision: CI -0.17 to 0.55 spans trivial and important effects
+lau2020-C02	region	EC	effect	Inconclusive	Very low	1	1	22.7	22.7	22.7		1	0	0.4475	-0.9192	1.8142	imprecision: 1 test(s), 10 donor units
+lau2020-C02	region	SFG	effect	Inconclusive	Very low	1	1	21.2	21.2	21.2		1	0	-0.6016	-1.9796	0.7764	imprecision: 1 test(s), 10 donor units
+lau2020-C02	region	occipital	effect	Inconclusive	Very low	1	1	30.3	30.3	30.3		1	0	-0.0808	-1.0118	0.8502	imprecision: 1 test(s), 23 donor units
+lau2020-C02	region	parietal	effect	Inconclusive	Very low	1	1	26.8	26.8	26.8		1	0	-0.1836	-1.3299	0.9626	imprecision: 1 test(s), 15 donor units
+lau2020-C02	region	putamen	effect	Likely not	Very low	1	1	17.5	17.5	17.5		1	0	-0.9062	-2.3615	0.5491	imprecision: 1 test(s), 8 donor units
+lau2020-C02	region	temporal cortex	effect	Inconclusive	Low	2	2	53.4	31.9	34.1	li2025	2	0	0.0264	-0.4826	0.5355	imprecision: CI -0.48 to 0.54 spans trivial and important effects
+lau2020-C04	region	EC	effect	Inconclusive	Very low	1	1	55.4	55.4	55.4		0	0	0.1452	-1.2088	1.4992	imprecision: 1 test(s), 10 donor units
+lau2020-C04	region	SFG	effect	Inconclusive	Very low	1	1	76.2	76.2	76.2		0	0	0.7665	-0.6271	2.1601	imprecision: 1 test(s), 10 donor units
+lau2020-C04	region	occipital	effect	Inconclusive	Very low	1	1	48.7	48.7	48.7		0	0	-0.0162	-0.9469	0.9146	imprecision: 1 test(s), 23 donor units
+lau2020-C04	region	parietal	effect	Inconclusive	Very low	1	1	54.8	54.8	54.8		0	0	0.1095	-1.0356	1.2545	imprecision: 1 test(s), 15 donor units
+lau2020-C04	region	putamen	effect	Inconclusive	Very low	1	1	31.9	31.9	31.9		0	0	-0.493	-1.8998	0.9139	imprecision: 1 test(s), 8 donor units
+lau2020-C04	region	temporal cortex	effect	Likely supported	Low	2	2	94.6	80.1	89.1	seaad	1	0	0.5327	0.1678	0.8976	imprecision: CI 0.17 to 0.90 spans trivial and important effects
+lau2020-C05	region	EC	effect	Inconclusive	Very low	1	1	55.4	55.4	55.4		0	0	0.1452	-1.2088	1.4992	imprecision: 1 test(s), 10 donor units
+lau2020-C05	region	SFG	effect	Likely supported	Very low	1	1	83.2	83.2	83.2		0	0	1.0827	-0.3507	2.516	imprecision: 1 test(s), 10 donor units
+lau2020-C05	region	occipital	effect	Inconclusive	Very low	1	1	73.2	73.2	73.2		0	0	0.4841	-0.5391	1.5073	imprecision: 1 test(s), 20 donor units
+lau2020-C05	region	parietal	effect	Inconclusive	Very low	1	1	54.8	54.8	54.8		0	0	0.1095	-1.0356	1.2545	imprecision: 1 test(s), 15 donor units
+lau2020-C05	region	putamen	effect	Inconclusive	Very low	1	1	67.5	67.5	67.5		0	0	0.493	-0.9139	1.8998	imprecision: 1 test(s), 8 donor units
+lau2020-C05	region	temporal cortex	effect	Likely supported	Low	2	2	92.9	75.4	88.1	seaad	1	0	0.4724	0.1086	0.8362	imprecision: CI 0.11 to 0.84 spans trivial and important effects
+lau2020-C06	region	EC	effect	Inconclusive	Very low	1	1	44.0	44.0	44.0		0	0	-0.1452	-1.4992	1.2088	imprecision: 1 test(s), 10 donor units
+lau2020-C06	region	SFG	effect	Inconclusive	Very low	1	1	28.0	28.0	28.0		0	0	-0.6016	-1.9796	0.7764	imprecision: 1 test(s), 10 donor units
+lau2020-C06	region	occipital	effect	Inconclusive	Very low	1	1	78.3	78.3	78.3		0	0	0.6199	-0.4104	1.6501	imprecision: 1 test(s), 20 donor units
+lau2020-C06	region	parietal	effect	Inconclusive	Very low	1	1	54.8	54.8	54.8		0	0	0.1095	-1.0356	1.2545	imprecision: 1 test(s), 15 donor units
+lau2020-C06	region	putamen	effect	Inconclusive	Very low	1	1	53.6	53.6	53.6		0	0	0.1016	-1.2852	1.4885	imprecision: 1 test(s), 8 donor units
+lau2020-C06	region	temporal cortex	effect	Likely supported	Low	2	2	84.0	63.4	80.7	seaad	0	0	0.2886	-0.0726	0.6498	imprecision: CI -0.07 to 0.65 spans trivial and important effects
+lau2020-C07	region	AG	effect	Likely supported	Very low	1	1	81.9	81.9	81.9		0	0	0.4705	-0.1103	1.0513	imprecision: 1 test(s), 47 donor units
+lau2020-C07	region	EC	effect	Likely supported	Low	2	2	92.4	79.9	84.3	sun2023	0	0	0.5923	0.0477	1.137	imprecision: CI 0.05 to 1.14 spans trivial and important effects
+lau2020-C07	region	SFG	effect	Inconclusive	Very low	1	1	71.5	71.5	71.5		0	0	0.6016	-0.7764	1.9796	imprecision: 1 test(s), 10 donor units
+lau2020-C07	region	hippocampus	effect	Inconclusive	Very low	1	1	66.7	66.7	66.7		0	0	0.1939	-0.3094	0.6972	imprecision: 1 test(s), 64 donor units
+lau2020-C07	region	parietal	effect	Likely supported	Very low	1	1	82.0	82.0	82.0		0	0	0.9705	-0.3926	2.3337	imprecision: 1 test(s), 12 donor units
+lau2020-C07	region	putamen	effect	Inconclusive	Very low	1	1	78.8	78.8	78.8		0	0	0.9062	-0.5491	2.3615	imprecision: 1 test(s), 8 donor units
+lau2020-C07	region	temporal cortex	effect	Supported	Low	3	3	96.9	87.2	94.8	seaad	1	0	0.5006	0.1924	0.8089	inconsistency: I² 0%, 100% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI 0.19 to 0.81 spans trivial and important effects
+lau2020-C07	region	thalamus	effect	Inconclusive	Very low	1	1	40.3	40.3	40.3		0	0	-0.1099	-0.6853	0.4656	imprecision: 1 test(s), 47 donor units
+lau2020-C08	region	EC	effect	Inconclusive	Very low	1	1	79.9	79.9	79.9		0	0	0.9182	-0.4929	2.3293	risk of bias: 100% of weight from datasets whose contrast correlates with age (|r| ≥ 0.5) and whose reproduction the covariate-adjusted donor score loses (leng2021); imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+lau2020-C08	region	SFG	effect	Likely supported	Very low	1	1	83.2	83.2	83.2		0	0	1.0827	-0.3507	2.516	risk of bias: 100% of weight from datasets whose contrast correlates with age (|r| ≥ 0.5) and whose reproduction the covariate-adjusted donor score loses (leng2021); imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+lau2020-C08	region	putamen	effect	Inconclusive	Very low	1	1	53.6	53.6	53.6		0	0	0.1016	-1.2852	1.4885	imprecision: 1 test(s), 8 donor units
+lau2020-C08	region	temporal cortex	effect	Supported	Low	2	2	95.0	84.8	86.4	seaad	1	0	0.5453	0.1624	0.9282	imprecision: CI 0.16 to 0.93 spans trivial and important effects
+lau2020-C09	region	EC	effect	Inconclusive	Very low	1	1	69.8	69.8	69.8		0	0	0.5462	-0.8274	1.9197	imprecision: 1 test(s), 10 donor units
+lau2020-C09	region	SFG	effect	Inconclusive	Very low	1	1	74.6	74.6	74.6		0	0	0.7088	-0.679	2.0965	imprecision: 1 test(s), 10 donor units
+lau2020-C09	region	putamen	effect	Inconclusive	Very low	1	1	51.3	51.3	51.3		0	0	0.0414	-1.3447	1.4275	imprecision: 1 test(s), 8 donor units
+lau2020-C09	region	temporal cortex	effect	Likely supported	Low	2	2	92.3	77.1	85.7	seaad	0	0	0.4493	0.0684	0.8303	imprecision: CI 0.07 to 0.83 spans trivial and important effects
+lau2020-C10	region	EC	effect	Likely not	Very low	1	1	16.4	16.4	16.4		0	0	-1.0827	-2.516	0.3507	imprecision: 1 test(s), 10 donor units
+lau2020-C10	region	SFG	effect	Inconclusive	Very low	1	1	23.3	23.3	23.3		0	0	-0.7665	-2.1601	0.6271	imprecision: 1 test(s), 10 donor units
+lau2020-C10	region	occipital	effect	Inconclusive	Very low	1	1	47.0	47.0	47.0		0	0	-0.0501	-1.0817	0.9814	imprecision: 1 test(s), 18 donor units
+lau2020-C10	region	parietal	effect	Inconclusive	Very low	1	1	67.7	67.7	67.7		0	0	0.4036	-0.7498	1.5571	imprecision: 1 test(s), 15 donor units
+lau2020-C10	region	putamen	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3859	1.3859	imprecision: 1 test(s), 8 donor units
+lau2020-C10	region	temporal cortex	effect	Inconclusive	Very low	2	2	62.1	47.2	67.2	li2025	0	0	0.0842	-0.2757	0.4441	inconsistency: I² 0%, 50% of datasets in the pooled direction; imprecision: 140 donor units (< 200)
+lau2020-C11	region	EC	effect	Likely supported	Very low	1	1	90.8	90.8	90.8		1	0	1.652	0.1179	3.1861	risk of bias: 100% of weight from datasets whose contrast correlates with age (|r| ≥ 0.5) and whose reproduction the covariate-adjusted donor score loses (leng2021); imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+lau2020-C11	region	SFG	effect	Likely supported	Very low	1	1	85.2	85.2	85.2		0	0	1.0827	-0.3507	2.516	risk of bias: 100% of weight from datasets whose contrast correlates with age (|r| ≥ 0.5) and whose reproduction the covariate-adjusted donor score loses (leng2021); imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+lau2020-C11	region	occipital	effect	Inconclusive	Very low	1	1	75.3	75.3	75.3		0	0	-0.4398	-1.3792	0.4995	imprecision: 1 test(s), 23 donor units
+lau2020-C11	region	parietal	effect	Inconclusive	Very low	1	1	73.3	73.3	73.3		0	0	0.1836	-0.9626	1.3299	imprecision: 1 test(s), 15 donor units
+lau2020-C11	region	putamen	effect	Likely supported	Very low	1	1	85.0	85.0	85.0		0	0	-1.1167	-2.6067	0.3734	imprecision: 1 test(s), 8 donor units
+lau2020-C11	region	temporal cortex	effect	Inconclusive	Low	2	2	65.2	60.5	77.9	seaad	0	0	0.2751	-0.091	0.6411	imprecision: CI -0.09 to 0.64 spans trivial and important effects
+lau2020-C13	region	EC	effect	Inconclusive	Very low	1	1	38.2	38.2	38.2		0	0	-0.2972	-1.656	1.0616	imprecision: 1 test(s), 10 donor units
+lau2020-C13	region	SFG	effect	Inconclusive	Very low	1	1	28.0	28.0	28.0		0	0	-0.6016	-1.9796	0.7764	imprecision: 1 test(s), 10 donor units
+lau2020-C13	region	occipital	effect	Likely supported	Very low	1	1	83.9	83.9	83.9		0	0	0.806	-0.2365	1.8485	imprecision: 1 test(s), 20 donor units
+lau2020-C13	region	parietal	effect	Likely supported	Very low	1	1	86.3	86.3	86.3		0	0	1.0302	-0.1721	2.2325	imprecision: 1 test(s), 15 donor units
+lau2020-C13	region	putamen	effect	Inconclusive	Very low	1	1	60.4	60.4	60.4		0	0	0.2862	-1.1069	1.6792	imprecision: 1 test(s), 8 donor units
+lau2020-C13	region	temporal cortex	effect	Likely supported	Low	2	2	88.2	65.2	85.9	seaad	1	0	0.3652	0.0029	0.7275	imprecision: CI 0.00 to 0.73 spans trivial and important effects
+lau2020-C14	region	EC	effect	Inconclusive	Very low	1	1	55.4	55.4	55.4		0	0	0.1452	-1.2088	1.4992	imprecision: 1 test(s), 10 donor units
+lau2020-C14	region	SFG	effect	Inconclusive	Very low	1	1	66.5	66.5	66.5		0	0	0.4475	-0.9192	1.8142	imprecision: 1 test(s), 10 donor units
+lau2020-C14	region	occipital	effect	Inconclusive	Very low	1	1	73.2	73.2	73.2		0	0	0.4841	-0.5391	1.5073	imprecision: 1 test(s), 20 donor units
+lau2020-C14	region	parietal	effect	Inconclusive	Very low	1	1	67.7	67.7	67.7		0	0	0.4036	-0.7498	1.5571	imprecision: 1 test(s), 15 donor units
+lau2020-C14	region	putamen	effect	Inconclusive	Very low	1	1	60.4	60.4	60.4		0	0	0.2862	-1.1069	1.6792	imprecision: 1 test(s), 8 donor units
+lau2020-C14	region	temporal cortex	effect	Likely supported	Low	2	2	92.7	77.3	86.3	seaad	1	0	0.4547	0.0913	0.8181	imprecision: CI 0.09 to 0.82 spans trivial and important effects
+lau2020-C15	region	EC	effect	Inconclusive	Very low	1	1	38.2	38.2	38.2		0	0	-0.2972	-1.656	1.0616	imprecision: 1 test(s), 10 donor units
+lau2020-C15	region	SFG	effect	Inconclusive	Very low	1	1	28.0	28.0	28.0		0	0	-0.6016	-1.9796	0.7764	imprecision: 1 test(s), 10 donor units
+lau2020-C15	region	occipital	effect	Likely supported	Very low	1	1	83.9	83.9	83.9		0	0	0.806	-0.2365	1.8485	imprecision: 1 test(s), 20 donor units
+lau2020-C15	region	parietal	effect	Likely supported	Very low	1	1	86.3	86.3	86.3		0	0	1.0302	-0.1721	2.2325	imprecision: 1 test(s), 15 donor units
+lau2020-C15	region	putamen	effect	Inconclusive	Very low	1	1	60.4	60.4	60.4		0	0	0.2862	-1.1069	1.6792	imprecision: 1 test(s), 8 donor units
+lau2020-C15	region	temporal cortex	effect	Likely supported	Low	2	2	88.2	65.2	85.9	seaad	1	0	0.3652	0.0029	0.7275	imprecision: CI 0.00 to 0.73 spans trivial and important effects
+lau2020-C16	region	EC	effect	Inconclusive	Very low	1	1	32.9	32.9	32.9		0	0	-0.4475	-1.8142	0.9192	imprecision: 1 test(s), 10 donor units
+lau2020-C16	region	SFG	effect	Inconclusive	Very low	1	1	79.9	79.9	79.9		0	0	0.9182	-0.4929	2.3293	imprecision: 1 test(s), 10 donor units
+lau2020-C16	region	occipital	effect	Inconclusive	Very low	1	1	34.5	34.5	34.5		0	0	-0.3018	-1.3379	0.7343	imprecision: 1 test(s), 18 donor units
+lau2020-C16	region	parietal	effect	Inconclusive	Very low	1	1	67.7	67.7	67.7		0	0	0.4036	-0.7498	1.5571	imprecision: 1 test(s), 15 donor units
+lau2020-C16	region	putamen	effect	Inconclusive	Very low	1	1	67.5	67.5	67.5		0	0	0.493	-0.9139	1.8998	imprecision: 1 test(s), 8 donor units
+lau2020-C16	region	temporal cortex	effect	Likely supported	Low	2	2	85.1	73.2	74.2	seaad	0	0	0.2919	-0.0692	0.653	imprecision: CI -0.07 to 0.65 spans trivial and important effects
+lau2020-C17	region	EC	effect	Inconclusive	Very low	1	1	71.5	71.5	71.5		0	0	0.6016	-0.7764	1.9796	imprecision: 1 test(s), 10 donor units
+lau2020-C17	region	SFG	effect	Inconclusive	Very low	1	1	44.0	44.0	44.0		0	0	-0.1452	-1.4992	1.2088	imprecision: 1 test(s), 10 donor units
+lau2020-C17	region	occipital	effect	Likely supported	Very low	1	1	82.5	82.5	82.5		0	0	0.7702	-0.2915	1.8318	imprecision: 1 test(s), 18 donor units
+lau2020-C17	region	parietal	effect	Likely supported	Very low	1	1	89.2	89.2	89.2		1	0	1.2018	-0.0207	2.4243	imprecision: 1 test(s), 15 donor units
+lau2020-C17	region	putamen	effect	Inconclusive	Very low	1	1	53.6	53.6	53.6		0	0	0.1016	-1.2852	1.4885	imprecision: 1 test(s), 8 donor units
+lau2020-C17	region	temporal cortex	effect	Likely supported	Low	2	2	93.0	76.5	87.6	seaad	1	0	0.4701	0.1063	0.8338	imprecision: CI 0.11 to 0.83 spans trivial and important effects
+lau2020-C18	region	AG	effect	Likely not	Very low	1	1	18.7	18.7	18.7		0	0	-0.4456	-1.0256	0.1344	imprecision: 1 test(s), 47 donor units
+lau2020-C18	region	EC	effect	Inconclusive	Very low	2	2	40.3	36.7	55.4	sun2023	0	0	-0.1097	-0.6437	0.4242	inconsistency: I² 0%, 50% of datasets in the pooled direction; imprecision: CI -0.64 to 0.42 spans trivial and important effects
+lau2020-C18	region	SFG	effect	Inconclusive	Very low	1	1	28.0	28.0	28.0		0	0	-0.6016	-1.9796	0.7764	imprecision: 1 test(s), 10 donor units
+lau2020-C18	region	hippocampus	effect	Inconclusive	Very low	1	1	38.5	38.5	38.5		0	0	-0.1199	-0.6225	0.3827	imprecision: 1 test(s), 64 donor units
+lau2020-C18	region	parietal	effect	Inconclusive	Very low	1	1	27.4	27.4	27.4		0	0	-0.5943	-1.9224	0.7339	imprecision: 1 test(s), 12 donor units
+lau2020-C18	region	putamen	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	imprecision: 1 test(s), 8 donor units
+lau2020-C18	region	temporal cortex	effect	Inconclusive	Low	3	3	59.7	41.6	72.8	sun2023	0	0	0.0502	-0.2542	0.3545	inconsistency: I² 0%, 67% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 188 donor units (< 200)
+lau2020-C18	region	thalamus	effect	Inconclusive	Very low	1	1	35.8	35.8	35.8		0	0	-0.1664	-0.7424	0.4097	imprecision: 1 test(s), 47 donor units
+lau2020-C19	region	EC	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3525	1.3525	imprecision: 1 test(s), 10 donor units
+lau2020-C19	region	SFG	effect	Inconclusive	Very low	1	1	79.9	79.9	79.9		0	0	0.9182	-0.4929	2.3293	imprecision: 1 test(s), 10 donor units
+lau2020-C19	region	putamen	effect	Likely supported	Very low	1	1	82.9	82.9	82.9		0	0	1.1167	-0.3734	2.6067	imprecision: 1 test(s), 8 donor units
+lau2020-C19	region	temporal cortex	effect	Inconclusive	Low	2	2	22.0	30.2	33.5	li2025	0	0	-0.2091	-0.5868	0.1685	imprecision: CI -0.59 to 0.17 spans trivial and important effects
+lau2020-C20	region	EC	effect	Inconclusive	Very low	1	1	38.2	38.2	38.2		0	0	-0.2972	-1.656	1.0616	imprecision: 1 test(s), 10 donor units
+lau2020-C20	region	SFG	effect	Inconclusive	Very low	1	1	79.9	79.9	79.9		0	0	0.9182	-0.4929	2.3293	imprecision: 1 test(s), 10 donor units
+lau2020-C20	region	putamen	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	imprecision: 1 test(s), 8 donor units
+lau2020-C20	region	temporal cortex	effect	Likely supported	Low	2	2	94.1	78.2	89.5	seaad	1	0	0.524	0.1415	0.9066	imprecision: CI 0.14 to 0.91 spans trivial and important effects
+lau2020-C21	region	EC	effect	Likely supported	Very low	1	1	90.7	90.7	90.7		1	0	1.652	0.1179	3.1861	risk of bias: 100% of weight from datasets whose contrast correlates with age (|r| ≥ 0.5) and whose reproduction the covariate-adjusted donor score loses (leng2021); imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+lau2020-C21	region	SFG	effect	Inconclusive	Very low	1	1	79.9	79.9	79.9		0	0	0.9182	-0.4929	2.3293	risk of bias: 100% of weight from datasets whose contrast correlates with age (|r| ≥ 0.5) and whose reproduction the covariate-adjusted donor score loses (leng2021); imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+lau2020-C21	region	putamen	effect	Inconclusive	Very low	1	1	26.6	26.6	26.6		0	0	-0.6707	-2.0951	0.7536	imprecision: 1 test(s), 8 donor units
+lau2020-C21	region	temporal cortex	effect	Likely supported	Low	2	2	85.8	73.8	75.2	li2025	0	0	0.3125	-0.0663	0.6913	imprecision: CI -0.07 to 0.69 spans trivial and important effects
+leng2021-C01	region	PFC	effect	Supported	Low	4	4	96.1	90.6	95.5	lau2020	0	0	0.4369	0.0559	0.818	inconsistency: I² 0%, 100% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI 0.06 to 0.82 spans trivial and important effects
+leng2021-C01	region	SFG	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.6003	1.6003	imprecision: 1 test(s), 6 donor units; dependence: all evidence from the source cohort
+leng2021-C01	region	occipital	effect	Inconclusive	Very low	1	1	65.3	65.3	65.3		0	0	0.2965	-0.6883	1.2812	imprecision: 1 test(s), 18 donor units
+leng2021-C01	region	parietal	effect	Inconclusive	Very low	1	1	64.7	64.7	64.7		0	0	0.3481	-0.8602	1.5564	imprecision: 1 test(s), 12 donor units
+leng2021-C01	region	temporal cortex	effect	Inconclusive	Very low	1	1	77.6	77.6	77.6		0	0	0.3566	-0.1597	0.8728	imprecision: 1 test(s), 69 donor units
+leng2021-C02	region	EC	effect	Likely supported	Very low	1	1	82.4	82.4	82.4		0	0	1.343	-0.4286	3.1146	imprecision: 1 test(s), 6 donor units; dependence: all evidence from the source cohort
+leng2021-C02	region	PFC	effect	Supported	Low	4	4	96.1	90.6	95.5	lau2020	0	0	0.4369	0.0559	0.818	inconsistency: I² 0%, 100% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI 0.06 to 0.82 spans trivial and important effects
+leng2021-C02	region	occipital	effect	Inconclusive	Very low	1	1	65.3	65.3	65.3		0	0	0.2965	-0.6883	1.2812	imprecision: 1 test(s), 18 donor units
+leng2021-C02	region	parietal	effect	Inconclusive	Very low	1	1	64.7	64.7	64.7		0	0	0.3481	-0.8602	1.5564	imprecision: 1 test(s), 12 donor units
+leng2021-C02	region	temporal cortex	effect	Inconclusive	Very low	1	1	77.6	77.6	77.6		0	0	0.3566	-0.1597	0.8728	imprecision: 1 test(s), 69 donor units
+leng2021-C03	region	PFC	effect	Inconclusive	Low	3	3	48.9	30.9	59.4	lau2020	0	0	0.0246	-0.4759	0.525	inconsistency: I² 0%, 33% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.48 to 0.53 spans trivial and important effects
+leng2021-C03	region	SFG	effect	Inconclusive	Very low	1	1	37.1	37.1	37.1		0	0	-0.3695	-1.8789	1.14	imprecision: 1 test(s), 7 donor units; dependence: all evidence from the source cohort
+leng2021-C03	region	occipital	effect	Inconclusive	Very low	1	1	37.9	37.9	37.9		0	0	-0.2644	-1.4564	0.9275	imprecision: 1 test(s), 11 donor units
+leng2021-C03	region	parietal	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.497	1.497	imprecision: 1 test(s), 7 donor units
+leng2021-C03	region	temporal cortex	effect	Inconclusive	Very low	1	1	32.9	32.9	32.9		0	0	-0.2278	-0.8925	0.4369	imprecision: 1 test(s), 36 donor units
+leng2021-C04	region	PFC	effect	Inconclusive	Low	3	3	48.9	30.9	59.4	lau2020	0	0	0.0246	-0.4759	0.525	inconsistency: I² 0%, 33% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.48 to 0.53 spans trivial and important effects
+leng2021-C04	region	SFG	effect	Inconclusive	Very low	1	1	37.1	37.1	37.1		0	0	-0.3695	-1.8789	1.14	imprecision: 1 test(s), 7 donor units; dependence: all evidence from the source cohort
+leng2021-C04	region	occipital	effect	Inconclusive	Very low	1	1	37.9	37.9	37.9		0	0	-0.2644	-1.4564	0.9275	imprecision: 1 test(s), 11 donor units
+leng2021-C04	region	parietal	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.497	1.497	imprecision: 1 test(s), 7 donor units
+leng2021-C04	region	temporal cortex	effect	Inconclusive	Very low	1	1	32.9	32.9	32.9		0	0	-0.2278	-0.8925	0.4369	imprecision: 1 test(s), 36 donor units
+leng2021-C05	region	PFC	effect	Inconclusive	Low	3	3	63.8	41.7	81.6	lau2020	0	0	0.1402	-0.4988	0.7792	inconsistency: I² 31%, 67% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.50 to 0.78 spans trivial and important effects
+leng2021-C05	region	SFG	effect	Inconclusive	Very low	1	1	45.6	45.6	45.6		0	0	-0.1175	-1.6158	1.3807	imprecision: 1 test(s), 7 donor units; dependence: all evidence from the source cohort
+leng2021-C05	region	occipital	effect	Inconclusive	Very low	1	1	47.6	47.6	47.6		0	0	-0.0447	-1.2317	1.1423	imprecision: 1 test(s), 11 donor units
+leng2021-C05	region	parietal	effect	Inconclusive	Very low	1	1	33.6	33.6	33.6		0	0	-0.485	-2.0033	1.0334	imprecision: 1 test(s), 7 donor units
+leng2021-C05	region	temporal cortex	effect	Inconclusive	Very low	1	1	58.0	58.0	58.0		0	0	0.1115	-0.5516	0.7746	imprecision: 1 test(s), 36 donor units
+leng2021-C11	region	PFC	effect	Inconclusive	Low	4	4	21.6	12.9	58.9	dharshini2026	0	1	-0.2567	-0.9519	0.4386	inconsistency: I² 62%, 75% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.95 to 0.44 spans trivial and important effects
+leng2021-C11	region	SFG	effect	Likely supported	Very low	1	1	82.4	82.4	82.4		0	0	1.343	-0.4286	3.1146	imprecision: 1 test(s), 6 donor units; dependence: all evidence from the source cohort
+leng2021-C11	region	occipital	effect	Likely not	Very low	1	1	14.9	14.9	14.9		0	0	-0.8165	-1.8322	0.1991	imprecision: 1 test(s), 18 donor units
+leng2021-C11	region	parietal	effect	Inconclusive	Very low	1	1	72.3	72.3	72.3		0	0	0.5516	-0.6687	1.772	imprecision: 1 test(s), 12 donor units
+leng2021-C11	region	temporal cortex	effect	Likely not	Very low	1	1	18.9	18.9	18.9		0	0	-0.4111	-0.9285	0.1062	imprecision: 1 test(s), 69 donor units
+leng2021-C13	region	EC	effect	Likely supported	Very low	1	1	82.4	82.4	82.4		0	0	1.343	-0.4286	3.1146	imprecision: 1 test(s), 6 donor units; dependence: all evidence from the source cohort
+leng2021-C13	region	PFC	effect	Inconclusive	Moderate	4	4	68.1	52.8	78.1	lau2020	0	0	0.09	-0.2868	0.4668	imprecision: 118 donor units (< 200)
+leng2021-C13	region	occipital	effect	Inconclusive	Very low	1	1	43.4	43.4	43.4		0	0	-0.1137	-1.0944	0.867	imprecision: 1 test(s), 18 donor units
+leng2021-C13	region	parietal	effect	Inconclusive	Very low	1	1	68.8	68.8	68.8		0	0	0.4518	-0.7619	1.6656	imprecision: 1 test(s), 12 donor units
+leng2021-C13	region	temporal cortex	effect	Inconclusive	Very low	1	1	29.3	29.3	29.3		0	0	-0.2371	-0.7515	0.2772	imprecision: 1 test(s), 69 donor units
+leng2021-C15	region	EC	effect	Likely supported	Very low	1	1	90.7	90.7	90.7		1	0	1.652	0.1179	3.1861	imprecision: 1 test(s), 10 donor units; dependence: all evidence from the source cohort
+leng2021-C15	region	SFG	effect	Inconclusive	Very low	1	1	44.0	44.0	44.0		0	0	-0.1452	-1.4992	1.2088	imprecision: 1 test(s), 10 donor units; dependence: all evidence from the source cohort
+leng2021-C15	region	occipital	effect	Inconclusive	Very low	1	1	39.5	39.5	39.5		0	0	-0.178	-1.1102	0.7541	imprecision: 1 test(s), 23 donor units
+leng2021-C15	region	parietal	effect	Inconclusive	Very low	1	1	64.7	64.7	64.7		0	0	0.3304	-0.82	1.4809	imprecision: 1 test(s), 15 donor units
+leng2021-C15	region	putamen	effect	Inconclusive	Very low	1	1	20.8	20.8	20.8		0	0	-0.9062	-2.3615	0.5491	imprecision: 1 test(s), 8 donor units
+leng2021-C15	region	temporal cortex	effect	Inconclusive	Very low	2	2	59.0	28.9	80.3	li2025	0	0	0.0806	-0.5554	0.7165	inconsistency: I² 68%, 50% of datasets in the pooled direction; imprecision: CI -0.56 to 0.72 spans trivial and important effects
+leng2021-C16	region	PFC	effect	Inconclusive	Moderate	4	4	62.4	55.2	66.1	chia2025	0	0	0.0697	-0.3061	0.4454	imprecision: 118 donor units (< 200)
+leng2021-C16	region	SFG	effect	Inconclusive	Very low	1	1	43.0	43.0	43.0		0	0	-0.1917	-1.692	1.3086	imprecision: 1 test(s), 7 donor units; dependence: all evidence from the source cohort
+leng2021-C16	region	occipital	effect	Inconclusive	Very low	1	1	41.0	41.0	41.0		0	0	-0.1584	-1.1398	0.8229	imprecision: 1 test(s), 18 donor units
+leng2021-C16	region	parietal	effect	Inconclusive	Very low	1	1	60.8	60.8	60.8		0	0	0.2539	-0.9506	1.4585	imprecision: 1 test(s), 12 donor units
+leng2021-C16	region	temporal cortex	effect	Inconclusive	Very low	1	1	31.4	31.4	31.4		0	0	-0.2089	-0.7229	0.3051	imprecision: 1 test(s), 69 donor units
+leng2021-C18	region	EC	effect	Likely not	Very low	1	1	16.8	16.8	16.8		1	0	-1.0464	-2.7527	0.66	imprecision: 1 test(s), 6 donor units; dependence: all evidence from the source cohort
+leng2021-C18	region	PFC	effect	Inconclusive	Moderate	4	4	30.1	22.3	39.5	chia2025	4	0	-0.3035	-0.6825	0.0755	imprecision: CI -0.68 to 0.08 spans trivial and important effects
+leng2021-C18	region	SFG	effect	Inconclusive	Very low	1	1	23.4	23.4	23.4		1	0	0.0	-1.6003	1.6003	imprecision: 1 test(s), 6 donor units; dependence: all evidence from the source cohort
+leng2021-C18	region	occipital	effect	Inconclusive	Very low	1	1	28.4	28.4	28.4		1	0	0.2049	-0.7774	1.1872	imprecision: 1 test(s), 18 donor units
+leng2021-C18	region	parietal	effect	Likely not	Very low	1	1	13.6	13.6	13.6		1	0	-1.0989	-2.3772	0.1793	imprecision: 1 test(s), 12 donor units
+leng2021-C18	region	temporal cortex	effect	Inconclusive	Very low	1	1	25.3	25.3	25.3		1	0	-0.4077	-0.925	0.1096	imprecision: 1 test(s), 69 donor units
+leng2021-C20	region	PFC	effect	Likely supported	Low	4	4	84.3	64.2	90.4	seaad	1	0	0.3403	-0.4122	1.0928	inconsistency: I² 69%, 50% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.41 to 1.09 spans trivial and important effects
+leng2021-C20	region	SFG	effect	Inconclusive	Very low	1	1	79.1	79.1	79.1		0	0	0.9046	-0.5295	2.3387	imprecision: 1 test(s), 10 donor units; dependence: all evidence from the source cohort
+leng2021-C20	region	occipital	effect	Inconclusive	Very low	1	1	79.5	79.5	79.5		0	0	0.5624	-0.3058	1.4305	imprecision: 1 test(s), 23 donor units
+leng2021-C20	region	parietal	effect	Inconclusive	Very low	1	1	61.0	61.0	61.0		0	0	0.2254	-0.8289	1.2797	imprecision: 1 test(s), 15 donor units
+leng2021-C20	region	temporal cortex	effect	Inconclusive	Very low	1	1	76.3	76.3	76.3		0	0	0.3031	-0.1321	0.7383	imprecision: 1 test(s), 84 donor units
+leng2021-C22	region	EC	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 10 donor units; dependence: all evidence from the source cohort
+leng2021-C22	region	PFC	pattern	Supported	High	5	5	98.4	96.9	96.9	psychad	5	0				no serious concerns in the domains assessed
+leng2021-C22	region	SFG	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 10 donor units; dependence: all evidence from the source cohort
+leng2021-C22	region	occipital	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 22 donor units
+leng2021-C22	region	parietal	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 15 donor units
+leng2021-C22	region	putamen	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 12 donor units
+leng2021-C22	region	temporal cortex	pattern	Likely supported	Low	2	2	87.5	75.0	75.0	li2025	2	0				imprecision: 140 donor units
+leng2021-C23	region	EC	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 10 donor units; dependence: all evidence from the source cohort
+leng2021-C23	region	PFC	pattern	Supported	High	5	5	98.4	96.9	96.9	psychad	5	0				no serious concerns in the domains assessed
+leng2021-C23	region	occipital	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 22 donor units
+leng2021-C23	region	parietal	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 15 donor units
+leng2021-C23	region	putamen	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 12 donor units
+leng2021-C23	region	temporal cortex	pattern	Likely supported	Low	2	2	87.5	75.0	75.0	li2025	2	0				imprecision: 140 donor units
+leng2021-C24	region	EC	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 10 donor units; dependence: all evidence from the source cohort
+leng2021-C24	region	PFC	pattern	Supported	Moderate	5	5	98.4	96.9	96.9	psychad	2	0				inconsistency: detected in 40% of datasets
+leng2021-C24	region	SFG	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 10 donor units; dependence: all evidence from the source cohort
+leng2021-C24	region	occipital	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 22 donor units
+leng2021-C24	region	parietal	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 15 donor units
+leng2021-C24	region	putamen	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 12 donor units
+leng2021-C24	region	temporal cortex	pattern	Likely supported	Low	2	2	87.5	75.0	75.0	li2025	1	0				imprecision: 140 donor units
+leng2021-C26	region	EC	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 10 donor units; dependence: all evidence from the source cohort
+leng2021-C26	region	SFG	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 10 donor units; dependence: all evidence from the source cohort
+leng2021-C26	region	occipital	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 22 donor units
+leng2021-C26	region	parietal	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 15 donor units
+leng2021-C26	region	putamen	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 12 donor units
+leng2021-C26	region	temporal cortex	pattern	Likely supported	Very low	2	2	87.5	75.0	75.0	li2025	0	0				inconsistency: detected in 0% of datasets; imprecision: 140 donor units
+mathys2019-C01	region	EC	effect	Inconclusive	Very low	1	1	23.3	23.3	23.3		0	0	-0.7665	-2.1601	0.6271	imprecision: 1 test(s), 10 donor units
+mathys2019-C01	region	SFG	effect	Likely not	Very low	1	1	19.7	19.7	19.7		0	0	-0.9182	-2.3293	0.4929	imprecision: 1 test(s), 10 donor units
+mathys2019-C01	region	occipital	effect	Inconclusive	Very low	1	1	48.7	48.7	48.7		0	0	-0.0162	-0.9469	0.9146	imprecision: 1 test(s), 23 donor units
+mathys2019-C01	region	parietal	effect	Inconclusive	Very low	1	1	67.7	67.7	67.7		0	0	0.4036	-0.7498	1.5571	imprecision: 1 test(s), 15 donor units
+mathys2019-C01	region	putamen	effect	Inconclusive	Very low	1	1	39.0	39.0	39.0		0	0	-0.2862	-1.6792	1.1069	imprecision: 1 test(s), 8 donor units
+mathys2019-C01	region	temporal cortex	effect	Likely supported	Very low	2	2	84.0	52.6	87.9	seaad	1	0	0.3221	-0.2301	0.8743	inconsistency: I² 57%, 100% of datasets in the pooled direction; imprecision: CI -0.23 to 0.87 spans trivial and important effects
+mathys2019-C02	region	EC	effect	Likely supported	Very low	1	1	86.3	86.3	86.3		0	0	1.2655	-0.1963	2.7274	imprecision: 1 test(s), 10 donor units
+mathys2019-C02	region	SFG	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3525	1.3525	imprecision: 1 test(s), 10 donor units
+mathys2019-C02	region	occipital	effect	Likely supported	Very low	1	1	93.4	93.4	93.4		1	0	1.425	0.2934	2.5566	imprecision: 1 test(s), 18 donor units
+mathys2019-C02	region	parietal	effect	Likely supported	Very low	1	1	80.7	80.7	80.7		0	0	0.7877	-0.3909	1.9663	imprecision: 1 test(s), 15 donor units
+mathys2019-C02	region	putamen	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	imprecision: 1 test(s), 8 donor units
+mathys2019-C02	region	temporal cortex	effect	Likely supported	Very low	2	2	94.4	74.3	93.9	seaad	1	0	0.6312	0.001	1.2615	inconsistency: I² 66%, 100% of datasets in the pooled direction; imprecision: CI 0.00 to 1.26 spans trivial and important effects
+mathys2019-C03	region	AG	effect	Likely supported	Very low	1	1	94.7	94.7	94.7		0	0	1.0854	0.4719	1.699	imprecision: 1 test(s), 47 donor units
+mathys2019-C03	region	EC	effect	Likely supported	Low	2	2	91.9	62.3	89.9	sun2023	0	0	0.6706	0.1221	1.2191	imprecision: CI 0.12 to 1.22 spans trivial and important effects
+mathys2019-C03	region	SFG	effect	Inconclusive	Very low	1	1	20.1	20.1	20.1		0	0	-0.9016	-2.3107	0.5075	imprecision: 1 test(s), 10 donor units
+mathys2019-C03	region	hippocampus	effect	Likely supported	Very low	1	1	89.0	89.0	89.0		0	0	0.6474	0.1328	1.1619	imprecision: 1 test(s), 64 donor units
+mathys2019-C03	region	parietal	effect	Inconclusive	Very low	1	1	58.0	58.0	58.0		0	0	0.206	-1.1033	1.5153	imprecision: 1 test(s), 12 donor units
+mathys2019-C03	region	putamen	effect	Likely not	Very low	1	1	9.1	9.1	9.1		0	0	-1.7782	-3.4153	-0.1411	imprecision: 1 test(s), 8 donor units
+mathys2019-C03	region	temporal cortex	effect	Supported	Low	3	3	98.6	94.0	97.4	seaad	0	0	0.6226	0.3122	0.9329	inconsistency: I² 0%, 100% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 188 donor units (< 200)
+mathys2019-C03	region	thalamus	effect	Inconclusive	Very low	1	1	69.0	69.0	69.0		0	0	0.2436	-0.3336	0.8208	imprecision: 1 test(s), 47 donor units
+mathys2019-C04	region	EC	effect	Inconclusive	Very low	1	1	45.0	45.0	45.0		0	0	-0.1189	-1.4725	1.2346	imprecision: 1 test(s), 10 donor units
+mathys2019-C04	region	SFG	effect	Inconclusive	Very low	1	1	65.5	65.5	65.5		0	0	0.4174	-0.9475	1.7822	imprecision: 1 test(s), 10 donor units
+mathys2019-C04	region	occipital	effect	Inconclusive	Very low	1	1	22.2	22.2	22.2		0	0	-0.591	-1.6196	0.4376	imprecision: 1 test(s), 20 donor units
+mathys2019-C04	region	parietal	effect	Inconclusive	Very low	1	1	39.9	39.9	39.9		0	0	-0.2107	-1.3576	0.9361	imprecision: 1 test(s), 15 donor units
+mathys2019-C04	region	putamen	effect	Likely supported	Very low	1	1	86.1	86.1	86.1		0	0	1.3215	-0.2083	2.8512	imprecision: 1 test(s), 8 donor units
+mathys2019-C04	region	temporal cortex	effect	Inconclusive	Low	2	2	65.6	53.0	65.5	seaad	0	0	0.1121	-0.2477	0.4718	imprecision: 140 donor units (< 200)
+mathys2019-C06	region	EC	effect	Inconclusive	Very low	1	1	29.8	29.8	29.8		0	0	-0.5412	-1.9144	0.832	imprecision: 1 test(s), 10 donor units
+mathys2019-C06	region	SFG	effect	Inconclusive	Very low	1	1	24.7	24.7	24.7		0	0	-0.7142	-2.1025	0.674	imprecision: 1 test(s), 10 donor units
+mathys2019-C06	region	occipital	effect	Inconclusive	Very low	1	1	70.0	70.0	70.0		0	0	0.3782	-0.5589	1.3154	imprecision: 1 test(s), 23 donor units
+mathys2019-C06	region	parietal	effect	Likely not	Very low	1	1	10.0	10.0	10.0		0	0	-1.2415	-2.469	-0.0139	imprecision: 1 test(s), 15 donor units
+mathys2019-C06	region	putamen	effect	Inconclusive	Very low	1	1	23.1	23.1	23.1		0	0	-0.8051	-2.246	0.6359	imprecision: 1 test(s), 8 donor units
+mathys2019-C06	region	temporal cortex	effect	Inconclusive	Very low	2	2	49.2	44.7	54.0	li2025	0	0	0.0011	-0.3584	0.3606	inconsistency: I² 0%, 50% of datasets in the pooled direction; imprecision: 140 donor units (< 200)
+mathys2019-C07	region	EC	effect	Likely supported	Very low	1	1	84.9	84.9	84.9		0	0	-1.0827	-2.516	0.3507	imprecision: 1 test(s), 10 donor units
+mathys2019-C07	region	SFG	effect	Inconclusive	Very low	1	1	74.7	74.7	74.7		0	0	-0.0	-1.3525	1.3525	imprecision: 1 test(s), 10 donor units
+mathys2019-C07	region	occipital	effect	Inconclusive	Very low	1	1	70.3	70.3	70.3		0	0	0.1456	-0.7861	1.0772	imprecision: 1 test(s), 23 donor units
+mathys2019-C07	region	parietal	effect	Likely supported	Very low	1	1	82.0	82.0	82.0		0	0	-0.7877	-1.9663	0.3909	imprecision: 1 test(s), 15 donor units
+mathys2019-C07	region	putamen	effect	Likely supported	Very low	1	1	82.7	82.7	82.7		0	0	0.9062	-0.5491	2.3615	imprecision: 1 test(s), 8 donor units
+mathys2019-C07	region	temporal cortex	effect	Inconclusive	Low	2	2	76.6	70.9	76.0	seaad	0	0	0.3752	0.0131	0.7374	imprecision: CI 0.01 to 0.74 spans trivial and important effects
+mathys2019-C08	region	EC	effect	Likely supported	Very low	1	1	83.2	83.2	83.2		0	0	1.0827	-0.3507	2.516	risk of bias: 100% of weight from datasets whose contrast correlates with age (|r| ≥ 0.5) and whose reproduction the covariate-adjusted donor score loses (leng2021); imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+mathys2019-C08	region	SFG	effect	Likely supported	Very low	1	1	83.2	83.2	83.2		0	0	1.0827	-0.3507	2.516	risk of bias: 100% of weight from datasets whose contrast correlates with age (|r| ≥ 0.5) and whose reproduction the covariate-adjusted donor score loses (leng2021); imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+mathys2019-C08	region	occipital	effect	Inconclusive	Very low	1	1	37.8	37.8	37.8		0	0	-0.2105	-1.1432	0.7222	imprecision: 1 test(s), 23 donor units
+mathys2019-C08	region	parietal	effect	Likely supported	Very low	1	1	91.5	91.5	91.5		1	0	1.3863	0.139	2.6336	imprecision: 1 test(s), 15 donor units
+mathys2019-C08	region	putamen	effect	Inconclusive	Very low	1	1	51.6	51.6	51.6		0	0	0.05	-1.3361	1.4362	imprecision: 1 test(s), 8 donor units
+mathys2019-C08	region	temporal cortex	effect	Inconclusive	Very low	2	2	35.4	31.5	50.7	li2025	0	0	-0.0918	-0.4517	0.2681	inconsistency: I² 0%, 50% of datasets in the pooled direction; imprecision: 140 donor units (< 200)
+mathys2019-C11	region	EC	effect	Inconclusive	Very low	1	1	37.1	37.1	37.1		0	0	-0.3183	-1.6414	1.0048	imprecision: 1 test(s), 10 donor units
+mathys2019-C11	region	SFG	effect	Inconclusive	Very low	1	1	56.0	56.0	56.0		0	0	0.1567	-1.154	1.4673	imprecision: 1 test(s), 10 donor units
+mathys2019-C11	region	occipital	effect	Likely supported	Very low	1	1	93.4	93.4	93.4		1	0	1.2769	0.2854	2.2685	imprecision: 1 test(s), 23 donor units
+mathys2019-C11	region	parietal	effect	Inconclusive	Very low	1	1	55.7	55.7	55.7		0	0	0.1187	-0.9308	1.1682	imprecision: 1 test(s), 15 donor units
+mathys2019-C11	region	temporal cortex	effect	Likely supported	Very low	1	1	89.6	89.6	89.6		1	0	0.6389	0.1872	1.0906	imprecision: 1 test(s), 84 donor units
+mathys2019-C13	region	EC	effect	Inconclusive	Very low	1	1	43.3	43.3	43.3		0	0	-0.1567	-1.4673	1.154	imprecision: 1 test(s), 10 donor units
+mathys2019-C13	region	SFG	effect	Likely not	Very low	1	1	13.9	13.9	13.9		0	0	-1.3552	-2.9335	0.2232	imprecision: 1 test(s), 10 donor units
+mathys2019-C13	region	occipital	effect	Inconclusive	Very low	1	1	29.4	29.4	29.4		0	0	-0.5887	-2.0334	0.856	imprecision: 1 test(s), 9 donor units
+mathys2019-C13	region	parietal	effect	Inconclusive	Very low	1	1	41.2	41.2	41.2		0	0	-0.1893	-1.3765	0.9979	imprecision: 1 test(s), 12 donor units
+mathys2019-C13	region	temporal cortex	effect	Likely supported	Very low	1	1	89.2	89.2	89.2		1	0	0.6227	0.1721	1.0734	imprecision: 1 test(s), 84 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (seaad)
+mathys2019-C14	region	EC	effect	Inconclusive	Very low	1	1	73.9	73.9	73.9		0	0	0.6819	-0.6986	2.0624	imprecision: 1 test(s), 10 donor units
+mathys2019-C14	region	SFG	effect	Inconclusive	Very low	1	1	25.6	25.6	25.6		0	0	-0.6819	-2.0624	0.6986	imprecision: 1 test(s), 10 donor units
+mathys2019-C14	region	occipital	effect	Inconclusive	Very low	1	1	64.4	64.4	64.4		0	0	0.2716	-0.6879	1.231	imprecision: 1 test(s), 18 donor units
+mathys2019-C14	region	parietal	effect	Inconclusive	Very low	1	1	65.6	65.6	65.6		0	0	0.3245	-0.7369	1.3859	imprecision: 1 test(s), 15 donor units
+mathys2019-C14	region	temporal cortex	effect	Likely supported	Very low	1	1	94.3	94.3	94.3		1	0	0.9721	0.4937	1.4505	imprecision: 1 test(s), 84 donor units
+mathys2019-C17	region	EC	effect	Likely not	Very low	1	1	10.9	10.9	10.9		0	1	-1.4685	-2.9663	0.0294	imprecision: 1 test(s), 10 donor units
+mathys2019-C17	region	SFG	effect	Likely not	Very low	1	1	16.4	16.4	16.4		0	0	-1.0827	-2.516	0.3507	imprecision: 1 test(s), 10 donor units
+mathys2019-C17	region	occipital	effect	Likely supported	Very low	1	1	92.7	92.7	92.7		1	0	1.2254	0.2295	2.2212	imprecision: 1 test(s), 23 donor units
+mathys2019-C17	region	parietal	effect	Inconclusive	Very low	1	1	26.0	26.0	26.0		0	0	-0.5538	-1.7153	0.6076	imprecision: 1 test(s), 15 donor units
+mathys2019-C17	region	putamen	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3859	1.3859	imprecision: 1 test(s), 8 donor units
+mathys2019-C17	region	temporal cortex	effect	Likely supported	Low	2	2	87.3	74.8	77.0	li2025	0	0	0.3248	-0.0367	0.6864	imprecision: CI -0.04 to 0.69 spans trivial and important effects
+mathys2019-C18	region	EC	effect	Inconclusive	Very low	1	1	44.0	44.0	44.0		0	0	-0.1452	-1.4992	1.2088	imprecision: 1 test(s), 10 donor units
+mathys2019-C18	region	SFG	effect	Inconclusive	Very low	1	1	66.5	66.5	66.5		0	0	0.4475	-0.9192	1.8142	imprecision: 1 test(s), 10 donor units
+mathys2019-C18	region	occipital	effect	Inconclusive	Very low	1	1	59.9	59.9	59.9		0	0	0.1931	-0.8057	1.1918	imprecision: 1 test(s), 22 donor units
+mathys2019-C18	region	parietal	effect	Inconclusive	Very low	1	1	67.7	67.7	67.7		0	0	0.4036	-0.7498	1.5571	imprecision: 1 test(s), 15 donor units
+mathys2019-C18	region	putamen	effect	Inconclusive	Very low	1	1	39.0	39.0	39.0		0	0	-0.2862	-1.6792	1.1069	imprecision: 1 test(s), 8 donor units
+mathys2019-C18	region	temporal cortex	effect	Inconclusive	Very low	2	2	36.1	25.8	59.3	seaad	0	0	-0.0956	-0.478	0.2869	inconsistency: I² 11%, 50% of datasets in the pooled direction; imprecision: 140 donor units (< 200)
+mathys2019-C19	region	EC	effect	Inconclusive	Very low	1	1	32.9	32.9	32.9		0	0	-0.4475	-1.8142	0.9192	imprecision: 1 test(s), 10 donor units
+mathys2019-C19	region	SFG	effect	Inconclusive	Very low	1	1	28.0	28.0	28.0		0	0	-0.6016	-1.9796	0.7764	imprecision: 1 test(s), 10 donor units
+mathys2019-C19	region	occipital	effect	Likely supported	Very low	1	1	82.6	82.6	82.6		0	0	0.7587	-0.2804	1.7978	imprecision: 1 test(s), 20 donor units
+mathys2019-C19	region	parietal	effect	Inconclusive	Very low	1	1	76.1	76.1	76.1		0	0	0.631	-0.5355	1.7974	imprecision: 1 test(s), 15 donor units
+mathys2019-C19	region	putamen	effect	Inconclusive	Very low	1	1	39.0	39.0	39.0		0	0	-0.2862	-1.6792	1.1069	imprecision: 1 test(s), 8 donor units
+mathys2019-C19	region	temporal cortex	effect	Inconclusive	Very low	2	2	66.0	32.5	82.5	seaad	0	0	0.1295	-0.5	0.759	inconsistency: I² 67%, 50% of datasets in the pooled direction; imprecision: CI -0.50 to 0.76 spans trivial and important effects
+mathys2019-C20	region	EC	effect	Likely supported	Very low	1	1	90.7	90.7	90.7		1	0	1.652	0.1179	3.1861	imprecision: 1 test(s), 10 donor units
+mathys2019-C20	region	SFG	effect	Inconclusive	Very low	1	1	66.5	66.5	66.5		0	0	0.4475	-0.9192	1.8142	imprecision: 1 test(s), 10 donor units
+mathys2019-C20	region	occipital	effect	Likely supported	Very low	1	1	86.5	86.5	86.5		0	0	0.9357	-0.1401	2.0114	imprecision: 1 test(s), 18 donor units
+mathys2019-C20	region	parietal	effect	Inconclusive	Very low	1	1	47.9	47.9	47.9		0	0	-0.037	-1.1815	1.1075	imprecision: 1 test(s), 15 donor units
+mathys2019-C20	region	putamen	effect	Likely supported	Very low	1	1	88.7	88.7	88.7		1	0	1.5481	-0.0318	3.1281	imprecision: 1 test(s), 8 donor units
+mathys2019-C20	region	temporal cortex	effect	Likely supported	Low	2	2	83.3	59.3	82.6	seaad	0	0	0.2873	-0.0741	0.6486	imprecision: CI -0.07 to 0.65 spans trivial and important effects
+mathys2019-C21	region	AG	effect	Likely supported	Very low	1	1	87.7	87.7	87.7		1	0	0.6388	0.0515	1.2262	imprecision: 1 test(s), 47 donor units
+mathys2019-C21	region	EC	effect	Likely supported	Low	2	2	83.9	49.7	85.2	sun2023	0	0	0.4713	-0.0706	1.0131	imprecision: CI -0.07 to 1.01 spans trivial and important effects
+mathys2019-C21	region	SFG	effect	Inconclusive	Very low	1	1	55.4	55.4	55.4		0	0	0.1452	-1.2088	1.4992	imprecision: 1 test(s), 10 donor units
+mathys2019-C21	region	hippocampus	effect	Inconclusive	Very low	1	1	72.7	72.7	72.7		0	0	0.275	-0.2294	0.7794	imprecision: 1 test(s), 64 donor units
+mathys2019-C21	region	parietal	effect	Inconclusive	Very low	1	1	40.3	40.3	40.3		0	0	-0.2325	-1.5425	1.0775	imprecision: 1 test(s), 12 donor units
+mathys2019-C21	region	putamen	effect	Likely not	Very low	1	1	13.3	13.3	13.3		0	0	-1.3451	-2.8797	0.1896	imprecision: 1 test(s), 8 donor units
+mathys2019-C21	region	temporal cortex	effect	Likely supported	Moderate	3	3	82.1	67.4	84.1	seaad	0	0	0.2004	-0.1042	0.505	imprecision: CI -0.10 to 0.51 spans trivial and important effects
+mathys2019-C21	region	thalamus	effect	Inconclusive	Very low	1	1	65.2	65.2	65.2		0	0	0.1915	-0.3849	0.7678	imprecision: 1 test(s), 47 donor units
+mathys2019-C22	region	EC	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3525	1.3525	imprecision: 1 test(s), 10 donor units
+mathys2019-C22	region	SFG	effect	Inconclusive	Very low	1	1	32.9	32.9	32.9		0	0	-0.4475	-1.8142	0.9192	imprecision: 1 test(s), 10 donor units
+mathys2019-C22	region	occipital	effect	Likely supported	Very low	1	1	83.2	83.2	83.2		0	0	0.9956	-0.3332	2.3244	imprecision: 1 test(s), 14 donor units
+mathys2019-C22	region	parietal	effect	Inconclusive	Very low	1	1	43.6	43.6	43.6		0	0	-0.1327	-1.3117	1.0462	imprecision: 1 test(s), 13 donor units
+mathys2019-C22	region	putamen	effect	Inconclusive	Very low	1	1	67.5	67.5	67.5		0	0	0.493	-0.9139	1.8998	imprecision: 1 test(s), 8 donor units
+mathys2019-C22	region	temporal cortex	effect	Inconclusive	Very low	2	2	72.2	49.5	76.1	seaad	0	0	0.1702	-0.1902	0.5306	inconsistency: I² 0%, 50% of datasets in the pooled direction; imprecision: CI -0.19 to 0.53 spans trivial and important effects
+mathys2019-C23	region	EC	effect	Inconclusive	Very low	1	1	38.2	38.2	38.2		0	0	-0.2972	-1.656	1.0616	imprecision: 1 test(s), 10 donor units
+mathys2019-C23	region	SFG	effect	Inconclusive	Very low	1	1	23.3	23.3	23.3		0	0	-0.7665	-2.1601	0.6271	imprecision: 1 test(s), 10 donor units
+mathys2019-C23	region	occipital	effect	Likely not	Very low	1	1	10.9	10.9	10.9		0	1	-0.9575	-1.9285	0.0135	imprecision: 1 test(s), 23 donor units
+mathys2019-C23	region	parietal	effect	Inconclusive	Very low	1	1	61.5	61.5	61.5		0	0	0.2562	-0.8919	1.4043	imprecision: 1 test(s), 15 donor units
+mathys2019-C23	region	putamen	effect	Inconclusive	Very low	1	1	26.6	26.6	26.6		0	0	-0.6707	-2.0951	0.7536	imprecision: 1 test(s), 8 donor units
+mathys2019-C23	region	temporal cortex	effect	Inconclusive	Very low	2	2	60.3	35.7	74.6	seaad	0	0	0.0792	-0.3686	0.5269	inconsistency: I² 35%, 50% of datasets in the pooled direction; imprecision: CI -0.37 to 0.53 spans trivial and important effects
+mathys2019-C24	region	EC	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 10 donor units
+mathys2019-C24	region	SFG	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 10 donor units
+mathys2019-C24	region	occipital	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 18 donor units
+mathys2019-C24	region	parietal	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 15 donor units
+mathys2019-C24	region	putamen	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 12 donor units
+mathys2019-C24	region	temporal cortex	pattern	Likely supported	Low	2	2	87.5	75.0	75.0	li2025	2	0				imprecision: 140 donor units
+mathys2019-C26	region	EC	effect	Likely supported	Very low	1	1	90.0	90.0	90.0		1	0	1.9819	0.1423	3.8215	imprecision: 1 test(s), 10 donor units
+mathys2019-C26	region	SFG	effect	Likely supported	Very low	1	1	87.9	87.9	87.9		1	0	1.5872	-0.0809	3.2554	imprecision: 1 test(s), 10 donor units
+mathys2019-C26	region	occipital	effect	Likely supported	Very low	1	1	80.9	80.9	80.9		0	0	1.227	-0.5112	2.9653	imprecision: 1 test(s), 8 donor units
+mathys2019-C26	region	parietal	effect	Inconclusive	Very low	1	1	52.1	52.1	52.1		0	0	0.0625	-1.3241	1.4491	imprecision: 1 test(s), 9 donor units
+mathys2019-C26	region	temporal cortex	effect	Inconclusive	Very low	1	1	62.0	62.0	62.0		0	0	0.1729	-0.5226	0.8685	imprecision: 1 test(s), 33 donor units
+mathys2019-C27	region	temporal cortex	effect	Inconclusive	Very low	1	1	75.4	75.4	75.4		0	0	0.3379	-0.2243	0.9001	imprecision: 1 test(s), 51 donor units
+mathys2019-C28	region	occipital	effect	Inconclusive	Very low	1	1	29.0	29.0	29.0		0	0	-0.6574	-2.217	0.9022	imprecision: 1 test(s), 8 donor units
+mathys2019-C28	region	temporal cortex	effect	Likely supported	Very low	1	1	82.4	82.4	82.4		0	0	0.477	-0.0929	1.047	imprecision: 1 test(s), 51 donor units
+mathys2023-C02	region	EC	effect	Inconclusive	Very low	1	1	22.9	22.9	22.9		0	0	-0.7882	-2.1927	0.6163	imprecision: 1 test(s), 10 donor units
+mathys2023-C02	region	SFG	effect	Inconclusive	Very low	1	1	31.1	31.1	31.1		0	0	-0.4907	-1.8361	0.8547	imprecision: 1 test(s), 10 donor units
+mathys2023-C02	region	occipital	effect	Inconclusive	Very low	1	1	78.2	78.2	78.2		0	0	0.53	-0.3346	1.3946	imprecision: 1 test(s), 23 donor units
+mathys2023-C02	region	parietal	effect	Inconclusive	Very low	1	1	49.6	49.6	49.6		0	0	0.0	-1.0477	1.0477	imprecision: 1 test(s), 15 donor units
+mathys2023-C02	region	temporal cortex	effect	Likely supported	Very low	1	1	94.1	94.1	94.1		1	0	0.9465	0.4705	1.4226	imprecision: 1 test(s), 84 donor units
+mathys2023-C03	region	EC	effect	Inconclusive	Very low	1	1	34.1	34.1	34.1		0	0	-0.4027	-1.7356	0.9302	imprecision: 1 test(s), 10 donor units
+mathys2023-C03	region	SFG	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3067	1.3067	imprecision: 1 test(s), 10 donor units
+mathys2023-C03	region	occipital	effect	Inconclusive	Very low	1	1	31.6	31.6	31.6		0	0	-0.3007	-1.1459	0.5444	imprecision: 1 test(s), 23 donor units
+mathys2023-C03	region	parietal	effect	Inconclusive	Very low	1	1	73.6	73.6	73.6		0	0	0.5199	-0.5626	1.6023	imprecision: 1 test(s), 15 donor units
+mathys2023-C03	region	temporal cortex	effect	Likely supported	Very low	1	1	87.9	87.9	87.9		1	0	0.57	0.1226	1.0174	imprecision: 1 test(s), 84 donor units
+mathys2023-C04	region	EC	effect	Inconclusive	Very low	1	1	25.6	25.6	25.6		0	0	-0.6819	-2.0624	0.6986	imprecision: 1 test(s), 10 donor units
+mathys2023-C04	region	SFG	effect	Inconclusive	Very low	1	1	28.3	28.3	28.3		0	0	-0.5833	-1.9444	0.7778	imprecision: 1 test(s), 10 donor units
+mathys2023-C04	region	occipital	effect	Likely supported	Very low	1	1	88.5	88.5	88.5		1	0	0.8978	-0.0183	1.8139	imprecision: 1 test(s), 23 donor units
+mathys2023-C04	region	parietal	effect	Likely supported	Very low	1	1	91.6	91.6	91.6		1	0	1.4496	0.1557	2.7435	imprecision: 1 test(s), 15 donor units
+mathys2023-C04	region	temporal cortex	effect	Likely supported	Very low	1	1	94.0	94.0	94.0		1	0	0.9359	0.4608	1.4109	imprecision: 1 test(s), 84 donor units
+mathys2023-C05	region	EC	effect	Inconclusive	Very low	1	1	73.9	73.9	73.9		0	0	0.6819	-0.6986	2.0624	imprecision: 1 test(s), 10 donor units
+mathys2023-C05	region	SFG	effect	Inconclusive	Very low	1	1	65.3	65.3	65.3		0	0	0.4027	-0.9302	1.7356	imprecision: 1 test(s), 10 donor units
+mathys2023-C05	region	occipital	effect	Likely supported	Very low	1	1	83.1	83.1	83.1		0	0	0.6735	-0.2084	1.5554	imprecision: 1 test(s), 23 donor units
+mathys2023-C05	region	parietal	effect	Likely supported	Very low	1	1	87.2	87.2	87.2		0	0	1.0622	-0.1241	2.2485	imprecision: 1 test(s), 15 donor units
+mathys2023-C05	region	temporal cortex	effect	Likely supported	Very low	1	1	89.1	89.1	89.1		1	0	0.6188	0.1684	1.0692	imprecision: 1 test(s), 84 donor units
+mathys2023-C06	region	EC	effect	Inconclusive	Very low	1	1	53.9	53.9	53.9		0	0	0.1027	-1.2057	1.4111	imprecision: 1 test(s), 10 donor units
+mathys2023-C06	region	SFG	effect	Inconclusive	Very low	1	1	77.8	77.8	77.8		0	0	0.8392	-0.5778	2.2562	imprecision: 1 test(s), 10 donor units
+mathys2023-C06	region	occipital	effect	Likely supported	Very low	1	1	89.2	89.2	89.2		0	0	1.0083	0.0011	2.0154	imprecision: 1 test(s), 20 donor units
+mathys2023-C06	region	parietal	effect	Inconclusive	Very low	1	1	52.9	52.9	52.9		0	0	0.0633	-0.9849	1.1115	imprecision: 1 test(s), 15 donor units
+mathys2023-C06	region	temporal cortex	effect	Likely supported	Very low	1	1	80.1	80.1	80.1		0	0	0.3686	-0.0689	0.8061	imprecision: 1 test(s), 84 donor units
+mathys2023-C07	region	EC	effect	Inconclusive	Very low	1	1	75.5	75.5	75.5		0	0	0.7417	-0.6519	2.1354	imprecision: 1 test(s), 10 donor units
+mathys2023-C07	region	SFG	effect	Inconclusive	Very low	1	1	73.3	73.3	73.3		0	0	0.6584	-0.7172	2.0341	imprecision: 1 test(s), 10 donor units
+mathys2023-C07	region	occipital	effect	Inconclusive	Very low	1	1	70.9	70.9	70.9		0	0	0.3633	-0.4861	1.2128	imprecision: 1 test(s), 23 donor units
+mathys2023-C07	region	parietal	effect	Inconclusive	Very low	1	1	78.9	78.9	78.9		0	0	0.6811	-0.4257	1.7878	imprecision: 1 test(s), 15 donor units
+mathys2023-C07	region	temporal cortex	effect	Likely supported	Very low	1	1	90.1	90.1	90.1		0	0	0.6621	0.2089	1.1153	imprecision: 1 test(s), 84 donor units
+mathys2023-C08	region	EC	effect	Inconclusive	Very low	1	1	57.1	57.1	57.1		0	0	0.1842	-1.128	1.4964	imprecision: 1 test(s), 10 donor units
+mathys2023-C08	region	SFG	effect	Inconclusive	Very low	1	1	53.7	53.7	53.7		0	0	0.0977	-1.2105	1.406	imprecision: 1 test(s), 10 donor units
+mathys2023-C08	region	occipital	effect	Likely supported	Very low	1	1	90.8	90.8	90.8		0	0	1.0372	0.0957	1.9786	imprecision: 1 test(s), 23 donor units
+mathys2023-C08	region	parietal	effect	Inconclusive	Very low	1	1	59.4	59.4	59.4		0	0	0.1931	-0.8595	1.2456	imprecision: 1 test(s), 15 donor units
+mathys2023-C08	region	temporal cortex	effect	Likely supported	Very low	1	1	85.9	85.9	85.9		0	0	0.503	0.0594	0.9467	imprecision: 1 test(s), 84 donor units
+mathys2023-C09	region	EC	effect	Inconclusive	Very low	1	1	43.3	43.3	43.3		0	0	-0.1567	-1.4673	1.154	imprecision: 1 test(s), 10 donor units
+mathys2023-C09	region	SFG	effect	Inconclusive	Very low	1	1	62.3	62.3	62.3		0	0	0.3183	-1.0048	1.6414	imprecision: 1 test(s), 10 donor units
+mathys2023-C09	region	occipital	effect	Inconclusive	Very low	1	1	79.7	79.7	79.7		0	0	0.5682	-0.3006	1.437	imprecision: 1 test(s), 23 donor units
+mathys2023-C09	region	parietal	effect	Likely supported	Very low	1	1	88.8	88.8	88.8		1	0	1.176	-0.0394	2.3913	imprecision: 1 test(s), 15 donor units
+mathys2023-C09	region	temporal cortex	effect	Likely supported	Very low	1	1	95.4	95.4	95.4		1	0	1.1058	0.6141	1.5974	imprecision: 1 test(s), 84 donor units
+mathys2023-C12	region	EC	effect	Likely supported	Very low	1	1	83.7	83.7	83.7		0	0	1.2956	-0.348	2.9393	imprecision: 1 test(s), 7 donor units
+mathys2023-C12	region	SFG	effect	Inconclusive	Very low	1	1	73.6	73.6	73.6		0	0	0.7666	-0.7833	2.3165	imprecision: 1 test(s), 7 donor units
+mathys2023-C12	region	temporal cortex	effect	Likely supported	Very low	1	1	88.2	88.2	88.2		0	0	0.7153	0.0324	1.3982	imprecision: 1 test(s), 36 donor units
+mathys2023-C20	region	temporal cortex	effect	Likely supported	Very low	1	1	93.0	93.0	93.0		1	0	0.8307	0.3849	1.2764	imprecision: 1 test(s), 84 donor units
+mathys2023-C22	region	temporal cortex	effect	Likely supported	Very low	1	1	93.1	93.1	93.1		1	0	0.8385	0.3924	1.2846	imprecision: 1 test(s), 84 donor units
+mathys2023-C23	region	temporal cortex	effect	Likely supported	Very low	1	1	89.4	89.4	89.4		1	0	0.6237	0.1857	1.0617	imprecision: 1 test(s), 84 donor units
+mathys2023-C24	region	temporal cortex	effect	Likely supported	Very low	1	1	95.8	95.8	95.8		1	0	1.1508	0.6891	1.6126	imprecision: 1 test(s), 84 donor units
+mathys2023-C25	region	EC	effect	Likely supported	Very low	1	1	90.7	90.7	90.7		1	0	2.2086	0.2619	4.1553	imprecision: 1 test(s), 10 donor units
+mathys2023-C25	region	SFG	effect	Inconclusive	Very low	1	1	79.1	79.1	79.1		0	0	0.9046	-0.5295	2.3387	imprecision: 1 test(s), 10 donor units
+mathys2023-C25	region	occipital	effect	Inconclusive	Very low	1	1	79.5	79.5	79.5		0	0	0.5624	-0.3058	1.4305	imprecision: 1 test(s), 23 donor units
+mathys2023-C25	region	parietal	effect	Inconclusive	Very low	1	1	61.0	61.0	61.0		0	0	0.2254	-0.8289	1.2797	imprecision: 1 test(s), 15 donor units
+mathys2023-C25	region	temporal cortex	effect	Inconclusive	Very low	1	1	76.3	76.3	76.3		0	0	0.3031	-0.1321	0.7383	imprecision: 1 test(s), 84 donor units
+mathys2023-C26	region	EC	effect	Inconclusive	Very low	1	1	46.5	46.5	46.5		0	0	-0.078	-1.3857	1.2296	imprecision: 1 test(s), 10 donor units
+mathys2023-C26	region	SFG	effect	Inconclusive	Very low	1	1	46.5	46.5	46.5		0	0	-0.078	-1.3857	1.2296	imprecision: 1 test(s), 10 donor units
+mathys2023-C26	region	occipital	effect	Inconclusive	Very low	1	1	67.0	67.0	67.0		0	0	0.2941	-0.5705	1.1588	imprecision: 1 test(s), 22 donor units
+mathys2023-C26	region	parietal	effect	Inconclusive	Very low	1	1	78.1	78.1	78.1		0	0	0.6557	-0.4468	1.7582	imprecision: 1 test(s), 15 donor units
+mathys2023-C26	region	temporal cortex	effect	Likely supported	Very low	1	1	81.6	81.6	81.6		0	0	0.3983	-0.0404	0.837	imprecision: 1 test(s), 84 donor units
+mathys2023-C27	region	EC	effect	Inconclusive	Very low	1	1	57.9	57.9	57.9		0	0	0.2046	-1.1089	1.5181	imprecision: 1 test(s), 10 donor units
+mathys2023-C27	region	SFG	effect	Inconclusive	Very low	1	1	52.6	52.6	52.6		0	0	0.0715	-1.236	1.379	imprecision: 1 test(s), 10 donor units
+mathys2023-C27	region	occipital	effect	Likely supported	Very low	1	1	86.5	86.5	86.5		0	0	0.8207	-0.104	1.7453	imprecision: 1 test(s), 22 donor units
+mathys2023-C27	region	parietal	effect	Likely supported	Very low	1	1	81.9	81.9	81.9		0	0	0.7934	-0.3337	1.9205	imprecision: 1 test(s), 15 donor units
+mathys2023-C27	region	temporal cortex	effect	Inconclusive	Very low	1	1	78.0	78.0	78.0		0	0	0.3305	-0.1056	0.7666	imprecision: 1 test(s), 84 donor units
+mathys2023-C28	region	temporal cortex	effect	Likely supported	Very low	1	1	87.5	87.5	87.5		1	0	0.5508	0.1151	0.9865	imprecision: 1 test(s), 84 donor units
+mathys2023-C29	region	temporal cortex	effect	Inconclusive	Very low	1	1	26.5	26.5	26.5		0	0	-0.2489	-0.6783	0.1805	imprecision: 1 test(s), 84 donor units
+mathys2023-C30	region	temporal cortex	effect	Inconclusive	Very low	1	1	71.3	71.3	71.3		0	0	0.2313	-0.1978	0.6605	imprecision: 1 test(s), 84 donor units
+mathys2023-C31	region	temporal cortex	effect	Inconclusive	Very low	1	1	26.5	26.5	26.5		0	0	-0.2489	-0.6783	0.1805	imprecision: 1 test(s), 84 donor units
+mathys2023-C32	region	temporal cortex	effect	Likely supported	Very low	1	1	87.5	87.5	87.5		1	0	0.5508	0.1151	0.9865	imprecision: 1 test(s), 84 donor units
+sun2023-C02	region	AG	effect	Inconclusive	Very low	1	1	69.3	69.3	69.3		0	0	0.2499	-0.3309	0.8307	imprecision: 1 test(s), 46 donor units; dependence: all evidence from the source cohort
+sun2023-C02	region	EC	effect	Likely supported	Very low	2	2	94.2	82.2	90.7	leng2021	1	0	0.844	-0.2145	1.9026	imprecision: CI -0.21 to 1.90 spans trivial and important effects; dependence: 69% of weight from the source cohort; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+sun2023-C02	region	SFG	effect	Likely supported	Very low	1	1	86.3	86.3	86.3		0	0	1.2655	-0.1963	2.7274	risk of bias: 100% of weight from datasets whose contrast correlates with age (|r| ≥ 0.5) and whose reproduction the covariate-adjusted donor score loses (leng2021); imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+sun2023-C02	region	hippocampus	effect	Inconclusive	Very low	1	1	66.9	66.9	66.9		0	0	0.1972	-0.3087	0.7031	imprecision: 1 test(s), 63 donor units; dependence: all evidence from the source cohort
+sun2023-C02	region	parietal	effect	Inconclusive	Very low	1	1	67.9	67.9	67.9		0	0	0.4689	-0.8511	1.789	imprecision: 1 test(s), 12 donor units
+sun2023-C02	region	putamen	effect	Inconclusive	Very low	1	1	78.8	78.8	78.8		0	0	0.9062	-0.5491	2.3615	imprecision: 1 test(s), 8 donor units
+sun2023-C02	region	temporal cortex	effect	Supported	Low	3	3	99.0	96.1	97.6	li2025	2	0	0.6646	0.3534	0.9758	inconsistency: I² 0%, 100% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 188 donor units (< 200)
+sun2023-C02	region	thalamus	effect	Likely not	Very low	1	1	12.2	12.2	12.2		0	1	-0.6309	-1.22	-0.0419	imprecision: 1 test(s), 47 donor units; dependence: all evidence from the source cohort
+sun2023-C03	region	AG	effect	Inconclusive	Very low	1	1	65.6	65.6	65.6		0	0	0.198	-0.382	0.7779	imprecision: 1 test(s), 46 donor units; dependence: all evidence from the source cohort
+sun2023-C03	region	EC	effect	Inconclusive	Very low	2	2	79.3	63.9	79.9	leng2021	0	0	0.2839	-0.2536	0.8214	imprecision: CI -0.25 to 0.82 spans trivial and important effects; dependence: 85% of weight from the source cohort
+sun2023-C03	region	SFG	effect	Inconclusive	Very low	1	1	79.9	79.9	79.9		0	0	0.9182	-0.4929	2.3293	imprecision: 1 test(s), 10 donor units
+sun2023-C03	region	hippocampus	effect	Likely not	Very low	1	1	19.1	19.1	19.1		0	0	-0.4034	-0.913	0.1062	imprecision: 1 test(s), 63 donor units; dependence: all evidence from the source cohort
+sun2023-C03	region	parietal	effect	Inconclusive	Very low	1	1	78.9	78.9	78.9		0	0	0.8374	-0.5116	2.1863	imprecision: 1 test(s), 12 donor units
+sun2023-C03	region	putamen	effect	Inconclusive	Very low	1	1	67.5	67.5	67.5		0	0	0.493	-0.9139	1.8998	imprecision: 1 test(s), 8 donor units
+sun2023-C03	region	temporal cortex	effect	Likely supported	Low	3	3	84.5	51.0	90.6	seaad	1	0	0.3136	-0.2979	0.9251	inconsistency: I² 75%, 67% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.30 to 0.93 spans trivial and important effects
+sun2023-C03	region	thalamus	effect	Inconclusive	Very low	1	1	40.8	40.8	40.8		0	0	-0.1036	-0.679	0.4718	imprecision: 1 test(s), 47 donor units; dependence: all evidence from the source cohort
+sun2023-C04	region	AG	effect	Likely supported	Very low	1	1	85.9	85.9	85.9		1	0	0.5809	-0.0096	1.1715	imprecision: 1 test(s), 46 donor units; dependence: all evidence from the source cohort
+sun2023-C04	region	EC	effect	Inconclusive	Very low	2	2	59.5	42.4	76.2	leng2021	0	0	0.0954	-0.5863	0.7771	inconsistency: I² 18%, 50% of datasets in the pooled direction; imprecision: CI -0.59 to 0.78 spans trivial and important effects; dependence: 79% of weight from the source cohort; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+sun2023-C04	region	SFG	effect	Likely supported	Very low	1	1	88.9	88.9	88.9		1	0	1.4685	-0.0294	2.9663	risk of bias: 100% of weight from datasets whose contrast correlates with age (|r| ≥ 0.5) and whose reproduction the covariate-adjusted donor score loses (leng2021); imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+sun2023-C04	region	hippocampus	effect	Inconclusive	Very low	1	1	58.0	58.0	58.0		0	0	0.0923	-0.4127	0.5972	imprecision: 1 test(s), 63 donor units; dependence: all evidence from the source cohort
+sun2023-C04	region	parietal	effect	Inconclusive	Very low	1	1	45.0	45.0	45.0		0	0	-0.1145	-1.422	1.193	imprecision: 1 test(s), 12 donor units
+sun2023-C04	region	putamen	effect	Inconclusive	Very low	1	1	39.0	39.0	39.0		0	0	-0.2862	-1.6792	1.1069	imprecision: 1 test(s), 8 donor units
+sun2023-C04	region	temporal cortex	effect	Inconclusive	Low	3	3	46.3	26.0	64.0	seaad	0	0	-0.0159	-0.3339	0.302	inconsistency: I² 8%, 67% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 188 donor units (< 200)
+sun2023-C04	region	thalamus	effect	Inconclusive	Very low	1	1	24.3	24.3	24.3		0	0	-0.3359	-0.9149	0.2432	imprecision: 1 test(s), 47 donor units; dependence: all evidence from the source cohort
+sun2023-C08	region	AG	effect	Inconclusive	Very low	1	1	76.3	76.3	76.3		0	0	0.3594	-0.2182	0.9369	imprecision: 1 test(s), 47 donor units; dependence: all evidence from the source cohort
+sun2023-C08	region	EC	effect	Inconclusive	Very low	2	2	76.7	40.6	82.1	sun2023	0	0	0.3669	-0.1729	0.9067	inconsistency: I² 0%, 50% of datasets in the pooled direction; imprecision: CI -0.17 to 0.91 spans trivial and important effects; dependence: 84% of weight from the source cohort
+sun2023-C08	region	SFG	effect	Inconclusive	Very low	1	1	33.8	33.8	33.8		0	0	-0.4228	-1.7879	0.9424	imprecision: 1 test(s), 10 donor units
+sun2023-C08	region	hippocampus	effect	Inconclusive	Very low	1	1	78.6	78.6	78.6		0	0	0.3703	-0.1359	0.8766	imprecision: 1 test(s), 64 donor units; dependence: all evidence from the source cohort
+sun2023-C08	region	putamen	effect	Inconclusive	Very low	1	1	33.4	33.4	33.4		0	0	-0.448	-1.8512	0.9552	imprecision: 1 test(s), 8 donor units
+sun2023-C08	region	temporal cortex	effect	Supported	Low	3	3	95.6	88.8	90.9	seaad	0	0	0.387	0.0808	0.6932	inconsistency: I² 0%, 100% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI 0.08 to 0.69 spans trivial and important effects
+sun2023-C08	region	thalamus	effect	Likely supported	Very low	1	1	80.8	80.8	80.8		0	0	0.4481	-0.134	1.0303	imprecision: 1 test(s), 47 donor units; dependence: all evidence from the source cohort
+sun2023-C09	region	AG	effect	Inconclusive	Very low	1	1	78.0	78.0	78.0		0	0	0.3895	-0.1888	0.9679	imprecision: 1 test(s), 47 donor units; dependence: all evidence from the source cohort
+sun2023-C09	region	EC	effect	Likely supported	Very low	2	2	80.9	55.4	79.6	sun2023	0	0	0.3802	-0.1581	0.9185	imprecision: CI -0.16 to 0.92 spans trivial and important effects; dependence: 84% of weight from the source cohort
+sun2023-C09	region	SFG	effect	Inconclusive	Very low	1	1	79.9	79.9	79.9		0	0	0.9182	-0.4929	2.3293	imprecision: 1 test(s), 10 donor units
+sun2023-C09	region	hippocampus	effect	Inconclusive	Very low	1	1	72.0	72.0	72.0		0	0	0.2644	-0.2398	0.7687	imprecision: 1 test(s), 64 donor units; dependence: all evidence from the source cohort
+sun2023-C09	region	parietal	effect	Likely not	Very low	1	1	17.8	17.8	17.8		0	0	-0.9621	-2.3243	0.4001	imprecision: 1 test(s), 12 donor units
+sun2023-C09	region	putamen	effect	Likely supported	Very low	1	1	88.7	88.7	88.7		1	0	1.5481	-0.0318	3.1281	imprecision: 1 test(s), 8 donor units
+sun2023-C09	region	temporal cortex	effect	Likely supported	Moderate	3	3	89.1	74.9	86.6	sun2023	0	0	0.2651	-0.0402	0.5704	imprecision: CI -0.04 to 0.57 spans trivial and important effects
+sun2023-C09	region	thalamus	effect	Inconclusive	Very low	1	1	35.3	35.3	35.3		0	0	-0.1726	-0.7488	0.4035	imprecision: 1 test(s), 47 donor units; dependence: all evidence from the source cohort
+sun2023-C10	region	AG	effect	Likely supported	Very low	1	1	86.6	86.6	86.6		1	0	0.6014	0.0157	1.1871	imprecision: 1 test(s), 47 donor units; dependence: all evidence from the source cohort
+sun2023-C10	region	EC	effect	Likely supported	Very low	2	2	81.0	66.4	79.9	leng2021	0	0	0.3119	-0.2259	0.8497	imprecision: CI -0.23 to 0.85 spans trivial and important effects; dependence: 85% of weight from the source cohort
+sun2023-C10	region	SFG	effect	Likely supported	Very low	1	1	83.2	83.2	83.2		0	0	1.0827	-0.3507	2.516	risk of bias: 100% of weight from datasets whose contrast correlates with age (|r| ≥ 0.5) and whose reproduction the covariate-adjusted donor score loses (leng2021); imprecision: 1 test(s), 10 donor units; robustness: the covariate-adjusted donor score reproduces the claim in none of the datasets where the primary test does (leng2021)
+sun2023-C10	region	hippocampus	effect	Inconclusive	Very low	1	1	41.0	41.0	41.0		0	0	-0.0917	-0.5941	0.4108	imprecision: 1 test(s), 64 donor units; dependence: all evidence from the source cohort
+sun2023-C10	region	parietal	effect	Likely supported	Very low	1	1	88.2	88.2	88.2		0	0	1.328	-0.0826	2.7385	imprecision: 1 test(s), 12 donor units
+sun2023-C10	region	putamen	effect	Likely supported	Very low	1	1	82.9	82.9	82.9		0	0	1.1167	-0.3734	2.6067	imprecision: 1 test(s), 8 donor units
+sun2023-C10	region	temporal cortex	effect	Likely supported	Low	3	3	91.1	71.0	95.3	seaad	1	0	0.3755	-0.0964	0.8475	inconsistency: I² 57%, 67% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.10 to 0.85 spans trivial and important effects
+sun2023-C10	region	thalamus	effect	Inconclusive	Very low	1	1	56.6	56.6	56.6		0	0	0.0848	-0.4906	0.6601	imprecision: 1 test(s), 47 donor units; dependence: all evidence from the source cohort
+sun2023-C12	region	AG	effect	Inconclusive	Very low	1	1	31.7	31.7	31.7		1	0	0.2694	-0.3118	0.8505	imprecision: 1 test(s), 46 donor units; dependence: all evidence from the source cohort
+sun2023-C12	region	EC	effect	Inconclusive	Very low	1	1	37.0	37.0	37.0		1	0	-0.1306	-0.7113	0.4502	imprecision: 1 test(s), 46 donor units; dependence: all evidence from the source cohort
+sun2023-C12	region	hippocampus	effect	Inconclusive	Very low	1	1	39.1	39.1	39.1		1	0	0.1176	-0.3876	0.6227	imprecision: 1 test(s), 63 donor units; dependence: all evidence from the source cohort
+sun2023-C12	region	temporal cortex	effect	Inconclusive	Very low	1	1	20.2	20.2	20.2		1	0	-0.5275	-1.105	0.05	imprecision: 1 test(s), 48 donor units; dependence: all evidence from the source cohort
+sun2023-C12	region	thalamus	effect	Inconclusive	Very low	1	1	35.4	35.4	35.4		1	0	0.1789	-0.3973	0.7551	imprecision: 1 test(s), 47 donor units; dependence: all evidence from the source cohort
+sun2023-C25	region	AG	effect	Inconclusive	Very low	1	1	38.5	38.5	38.5		1	0	0.0357	-0.5429	0.6143	imprecision: 1 test(s), 46 donor units; dependence: all evidence from the source cohort
+sun2023-C25	region	EC	effect	Inconclusive	Very low	1	1	30.3	30.3	30.3		1	0	-0.3133	-0.897	0.2704	imprecision: 1 test(s), 46 donor units; dependence: all evidence from the source cohort
+sun2023-C25	region	hippocampus	effect	Inconclusive	Very low	1	1	25.3	25.3	25.3		1	0	-0.407	-0.9167	0.1027	imprecision: 1 test(s), 63 donor units; dependence: all evidence from the source cohort
+sun2023-C25	region	temporal cortex	effect	Inconclusive	Very low	1	1	36.8	36.8	36.8		1	0	0.1409	-0.4276	0.7093	imprecision: 1 test(s), 48 donor units; dependence: all evidence from the source cohort
+sun2023-C25	region	thalamus	effect	Inconclusive	Very low	1	1	37.9	37.9	37.9		1	0	-0.0973	-0.6727	0.4781	imprecision: 1 test(s), 47 donor units; dependence: all evidence from the source cohort
+green2024-C14	species	mouse: 5xFAD and PS19, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				indirectness: 100% of weight with other region; imprecision: 1 test(s), 16 donor units
+green2024-C14	species	mouse: 5xFAD, within cases	pattern	Likely supported	Very low	3	3	93.8	87.5	87.5	adbxd2023	0	0				inconsistency: detected in 0% of datasets; indirectness: 100% of weight with other region; imprecision: 125 donor units
+green2024-C14	species	mouse: PS2APP, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				indirectness: 100% of weight with other region; imprecision: 1 test(s), 23 donor units
+grubman2019-C02	species	mouse: 5xFAD (6 months and older)	effect	Likely supported	Very low	4	4	80.2	61.0	94.9	park2026	0	0	0.3936	-0.3431	1.1303	inconsistency: I² 61%, 75% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI -0.34 to 1.13 spans trivial and important effects
+grubman2019-C02	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	35.5	35.5	35.5		0	0	-0.3844	-1.7831	1.0143	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+grubman2019-C02	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	31.2	31.2	31.2		0	0	-0.5162	-1.925	0.8926	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+grubman2019-C02	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	77.3	77.3	77.3		0	0	0.5211	-0.3702	1.4124	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+grubman2019-C03	species	mouse: 5xFAD (6 months and older)	effect	Contradicted	Low	4	4	0.3	0.6	2.2	adbxd2023	0	1	-0.9498	-1.344	-0.5557	indirectness: 100% of weight with other region; imprecision: 111 donor units (< 200)
+grubman2019-C03	species	mouse: 5xFAD x PS19	effect	Likely not	Very low	1	1	7.1	7.1	7.1		0	0	-2.1364	-3.8733	-0.3996	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+grubman2019-C03	species	mouse: PS19 (tau P301S)	effect	Likely not	Very low	1	1	18.6	18.6	18.6		0	0	-1.0087	-2.4802	0.4627	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+grubman2019-C03	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	29.3	29.3	29.3		0	0	-0.3591	-1.2427	0.5245	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+grubman2019-C04	species	mouse: 5xFAD (6 months and older)	effect	Supported	Moderate	4	4	100.0	99.8	99.9	gse288295	3	0	1.6899	1.2277	2.1522	indirectness: 100% of weight with other region; imprecision: 112 donor units (< 200); upgrade: large effect (SMD 1.69, CI 1.23 to 2.15)
+grubman2019-C04	species	mouse: 5xFAD x PS19	effect	Likely supported	Very low	1	1	94.1	94.1	94.1		1	0	2.5463	0.6815	4.4112	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+grubman2019-C04	species	mouse: PS19 (tau P301S)	effect	Likely supported	Very low	1	1	85.8	85.8	85.8		0	0	1.3028	-0.2231	2.8287	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+grubman2019-C04	species	mouse: PS2APP	effect	Likely supported	Very low	1	1	98.3	98.3	98.3		1	0	3.0	1.7222	4.2778	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+grubman2019-C05	species	mouse: 5xFAD (6 months and older)	effect	Supported	Moderate	4	4	100.0	99.8	99.9	gse288295	3	0	1.6899	1.2277	2.1522	indirectness: 100% of weight with other region; imprecision: 112 donor units (< 200); upgrade: large effect (SMD 1.69, CI 1.23 to 2.15)
+grubman2019-C05	species	mouse: 5xFAD x PS19	effect	Likely supported	Very low	1	1	94.1	94.1	94.1		1	0	2.5463	0.6815	4.4112	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+grubman2019-C05	species	mouse: PS19 (tau P301S)	effect	Likely supported	Very low	1	1	85.8	85.8	85.8		0	0	1.3028	-0.2231	2.8287	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+grubman2019-C05	species	mouse: PS2APP	effect	Likely supported	Very low	1	1	98.3	98.3	98.3		1	0	3.0	1.7222	4.2778	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+grubman2019-C06	species	mouse: 5xFAD (6 months and older)	effect	Supported	Moderate	4	4	99.0	94.8	98.6	adbxd2023	1	0	0.9498	0.5557	1.344	indirectness: 100% of weight with other region; imprecision: 111 donor units (< 200); upgrade: large effect (SMD 0.95, CI 0.56 to 1.34)
+grubman2019-C06	species	mouse: 5xFAD x PS19	effect	Likely supported	Very low	1	1	92.8	92.8	92.8		0	0	2.1364	0.3996	3.8733	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+grubman2019-C06	species	mouse: PS19 (tau P301S)	effect	Likely supported	Very low	1	1	84.0	84.0	84.0		0	0	1.0087	-0.4627	2.4802	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+grubman2019-C06	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	73.4	73.4	73.4		0	0	0.3591	-0.5245	1.2427	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+grubman2019-C08	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Low	3	3	59.5	66.1	77.6	zhou2020	0	0	-0.1043	-0.7923	0.5837	indirectness: 100% of weight with other region; imprecision: CI -0.79 to 0.58 spans trivial and important effects
+grubman2019-C08	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	79.6	79.6	79.6		0	0	0.644	-0.7774	2.0654	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+grubman2019-C08	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	77.0	77.0	77.0		0	0	0.4043	-0.9957	1.8043	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+grubman2019-C08	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	71.1	71.1	71.1		0	0	0.2484	-0.6315	1.1283	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C01	species	mouse: 5xFAD (6 months and older)	effect	Supported	Very low	3	3	97.4	89.5	96.8	adbxd2023	2	0	0.6607	0.265	1.0565	inconsistency: I² 0%, 100% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: 104 donor units (< 200)
+lau2020-C01	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	27.9	27.9	27.9		0	0	-0.3888	-1.2736	0.496	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C02	species	mouse: 5xFAD (6 months and older)	effect	Contradicted	Low	4	4	0.3	0.6	1.6	gse288295	1	3	-1.2023	-1.6067	-0.798	indirectness: 100% of weight with other region; imprecision: 112 donor units (< 200)
+lau2020-C02	species	mouse: 5xFAD x PS19	effect	Likely not	Very low	1	1	10.9	10.9	10.9		0	1	-1.5481	-3.1281	0.0318	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C02	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	22.3	22.3	22.3		1	0	-0.493	-1.8998	0.9139	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C02	species	mouse: PS2APP	effect	Likely not	Very low	1	1	7.6	7.6	7.6		0	1	-1.2677	-2.2283	-0.3072	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C04	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Very low	4	4	64.8	50.5	77.0	zhou2020	0	0	0.0952	-0.3756	0.566	inconsistency: I² 23%, 50% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI -0.38 to 0.57 spans trivial and important effects
+lau2020-C04	species	mouse: 5xFAD x PS19	effect	Likely supported	Very low	1	1	82.9	82.9	82.9		0	0	1.1167	-0.3734	2.6067	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C04	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C04	species	mouse: PS2APP	effect	Likely supported	Very low	1	1	84.0	84.0	84.0		0	0	0.7316	-0.1986	1.6617	indirectness: 100% of weight with other region; imprecision: 1 test(s), 19 donor units
+lau2020-C05	species	mouse: 5xFAD (6 months and older)	effect	Likely supported	Very low	4	4	86.4	52.1	91.5	gse288295	1	0	0.3852	-0.3952	1.1657	inconsistency: I² 66%, 75% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI -0.40 to 1.17 spans trivial and important effects
+lau2020-C05	species	mouse: 5xFAD x PS19	effect	Likely not	Very low	1	1	11.0	11.0	11.0		0	1	-1.5481	-3.1281	0.0318	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C05	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	20.8	20.8	20.8		0	0	-0.9062	-2.3615	0.5491	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C05	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	56.7	56.7	56.7		0	0	0.1183	-0.759	0.9956	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C06	species	mouse: 5xFAD (6 months and older)	effect	Likely supported	Very low	4	4	85.8	56.6	88.4	gse288295	1	0	0.335	-0.0972	0.7673	inconsistency: I² 14%, 50% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI -0.10 to 0.77 spans trivial and important effects
+lau2020-C06	species	mouse: 5xFAD x PS19	effect	Likely supported	Very low	1	1	86.4	86.4	86.4		0	0	1.3451	-0.1896	2.8797	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C06	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C06	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	58.3	58.3	58.3		0	0	0.1455	-0.7322	1.0232	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C07	species	mouse: 5xFAD (6 months and older)	effect	Supported	Moderate	4	4	99.9	99.5	99.8	gse288295	3	0	1.2609	0.8542	1.6676	indirectness: 100% of weight with other region; imprecision: 112 donor units (< 200); upgrade: large effect (SMD 1.26, CI 0.85 to 1.67)
+lau2020-C07	species	mouse: 5xFAD x PS19	effect	Likely supported	Very low	1	1	88.7	88.7	88.7		1	0	1.5481	-0.0318	3.1281	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C07	species	mouse: PS19 (tau P301S)	effect	Likely supported	Very low	1	1	88.7	88.7	88.7		1	0	1.5481	-0.0318	3.1281	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C07	species	mouse: PS2APP	effect	Likely not	Very low	1	1	17.2	17.2	17.2		0	0	-0.6592	-1.5593	0.2408	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C08	species	mouse: 5xFAD (6 months and older)	effect	Likely supported	Very low	3	3	85.3	71.5	85.8	adbxd2023	0	0	0.3406	-0.1049	0.7861	inconsistency: I² 0%, 67% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI -0.10 to 0.79 spans trivial and important effects
+lau2020-C08	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	29.5	29.5	29.5		0	0	-0.355	-1.2384	0.5284	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C10	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Low	4	4	58.6	48.5	80.8	park2026	0	0	0.0093	-0.3655	0.3842	indirectness: 100% of weight with other region; imprecision: 111 donor units (< 200)
+lau2020-C10	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3859	1.3859	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C10	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3859	1.3859	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C10	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	69.8	69.8	69.8		0	0	0.355	-0.5284	1.2384	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C11	species	mouse: 5xFAD (6 months and older)	effect	Supported	Very low	4	4	95.9	84.9	95.9	adbxd2023	2	0	0.7445	0.3599	1.1291	inconsistency: I² 0%, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: 112 donor units (< 200)
+lau2020-C11	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	79.9	79.9	79.9		0	0	0.6707	-0.7536	2.0951	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C11	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	76.1	76.1	76.1		0	0	0.2862	-1.1069	1.6792	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C11	species	mouse: PS2APP	effect	Likely supported	Very low	1	1	81.8	81.8	81.8		0	0	-0.693	-1.5955	0.2094	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C13	species	mouse: 5xFAD (6 months and older)	effect	Supported	Very low	4	4	95.5	83.4	95.8	adbxd2023	1	0	0.5161	0.1368	0.8955	inconsistency: I² 0%, 75% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI 0.14 to 0.90 spans trivial and important effects
+lau2020-C13	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	31.9	31.9	31.9		0	0	-0.493	-1.8998	0.9139	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C13	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	31.9	31.9	31.9		0	0	-0.493	-1.8998	0.9139	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C13	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	54.7	54.7	54.7		0	0	0.0845	-0.7924	0.9614	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C14	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Very low	4	4	76.8	34.7	89.2	gse288295	1	0	0.2441	-0.4496	0.9379	inconsistency: I² 59%, 50% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI -0.45 to 0.94 spans trivial and important effects
+lau2020-C14	species	mouse: 5xFAD x PS19	effect	Likely not	Very low	1	1	11.0	11.0	11.0		0	1	-1.5481	-3.1281	0.0318	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C14	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	26.6	26.6	26.6		0	0	-0.6707	-2.0951	0.7536	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C14	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	62.6	62.6	62.6		0	0	0.2197	-0.6594	1.0989	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C15	species	mouse: 5xFAD (6 months and older)	effect	Supported	Very low	4	4	95.5	83.4	95.8	adbxd2023	1	0	0.5161	0.1368	0.8955	inconsistency: I² 0%, 75% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI 0.14 to 0.90 spans trivial and important effects
+lau2020-C15	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	31.9	31.9	31.9		0	0	-0.493	-1.8998	0.9139	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C15	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	31.9	31.9	31.9		0	0	-0.493	-1.8998	0.9139	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C15	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	54.7	54.7	54.7		0	0	0.0845	-0.7924	0.9614	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C16	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Very low	4	4	28.0	18.8	61.2	adbxd2023	0	0	-0.1807	-0.6502	0.2887	inconsistency: I² 23%, 50% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI -0.65 to 0.29 spans trivial and important effects
+lau2020-C16	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	53.6	53.6	53.6		0	0	0.1016	-1.2852	1.4885	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C16	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	67.5	67.5	67.5		0	0	0.493	-0.9139	1.8998	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C16	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	49.6	49.6	49.6		0	0	0.0	-0.8765	0.8765	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C17	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Very low	4	4	69.9	45.4	75.8	gse288295	0	0	0.1404	-0.2338	0.5146	inconsistency: I² 0%, 25% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI -0.23 to 0.51 spans trivial and important effects
+lau2020-C17	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	67.5	67.5	67.5		0	0	0.493	-0.9139	1.8998	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C17	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C17	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	31.2	31.2	31.2		0	0	-0.3212	-1.2033	0.561	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C18	species	mouse: 5xFAD (6 months and older)	effect	Likely not	Low	4	4	5.0	1.9	19.0	gse288295	0	1	-0.5732	-1.1506	0.0042	indirectness: 100% of weight with other region; imprecision: CI -1.15 to 0.00 spans trivial and important effects
+lau2020-C18	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	45.8	45.8	45.8		0	0	-0.1016	-1.4885	1.2852	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C18	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3859	1.3859	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+lau2020-C18	species	mouse: PS2APP	effect	Likely not	Very low	1	1	13.5	13.5	13.5		0	0	-0.7944	-1.7049	0.116	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C19	species	mouse: 5xFAD (6 months and older)	effect	Likely supported	Very low	3	3	84.4	66.6	85.0	gse288295	0	0	0.3146	-0.1315	0.7606	inconsistency: I² 0%, 67% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI -0.13 to 0.76 spans trivial and important effects
+lau2020-C19	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	48.6	48.6	48.6		0	0	-0.0169	-0.8935	0.8597	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C20	species	mouse: 5xFAD (6 months and older)	effect	Likely supported	Low	3	3	83.9	69.4	81.9	gse288295	0	0	0.2925	-0.1526	0.7376	indirectness: 100% of weight with other region; imprecision: CI -0.15 to 0.74 spans trivial and important effects
+lau2020-C20	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	62.6	62.6	62.6		0	0	0.2197	-0.6594	1.0989	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+lau2020-C21	species	mouse: 5xFAD (6 months and older)	effect	Likely supported	Low	3	3	88.5	80.1	87.3	zhou2020	0	0	0.341	-0.106	0.7881	indirectness: 100% of weight with other region; imprecision: CI -0.11 to 0.79 spans trivial and important effects
+lau2020-C21	species	mouse: PS2APP	effect	Likely supported	Very low	1	1	92.0	92.0	92.0		0	0	1.119	0.1764	2.0617	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+leng2021-C01	species	mouse: 5xFAD (6 months and older)	effect	Supported	Very low	4	4	95.6	88.6	95.9	gse288295	0	0	0.4621	0.0854	0.8388	inconsistency: I² 0%, 75% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI 0.09 to 0.84 spans trivial and important effects
+leng2021-C01	species	mouse: 5xFAD x PS19	effect	Likely supported	Very low	1	1	88.7	88.7	88.7		1	0	1.5481	-0.0318	3.1281	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+leng2021-C01	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+leng2021-C01	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	36.6	36.6	36.6		0	0	-0.2197	-1.0989	0.6594	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+leng2021-C02	species	mouse: 5xFAD (6 months and older)	effect	Supported	Very low	4	4	95.6	88.6	95.9	gse288295	0	0	0.4621	0.0854	0.8388	inconsistency: I² 0%, 75% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI 0.09 to 0.84 spans trivial and important effects
+leng2021-C02	species	mouse: 5xFAD x PS19	effect	Likely supported	Very low	1	1	88.7	88.7	88.7		1	0	1.5481	-0.0318	3.1281	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+leng2021-C02	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+leng2021-C02	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	36.6	36.6	36.6		0	0	-0.2197	-1.0989	0.6594	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+leng2021-C03	species	mouse: 5xFAD, under 6 months	effect	Likely not	Very low	1	1	15.1	15.1	15.1		0	0	-0.8108	-1.8303	0.2087	indirectness: 100% of weight with other region; imprecision: 1 test(s), 16 donor units
+leng2021-C04	species	mouse: 5xFAD, under 6 months	effect	Likely not	Very low	1	1	15.1	15.1	15.1		0	0	-0.8108	-1.8303	0.2087	indirectness: 100% of weight with other region; imprecision: 1 test(s), 16 donor units
+leng2021-C05	species	mouse: 5xFAD, under 6 months	effect	Inconclusive	Very low	1	1	50.5	50.5	50.5		0	0	0.0154	-0.9646	0.9954	indirectness: 100% of weight with other region; imprecision: 1 test(s), 16 donor units
+leng2021-C11	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Very low	4	4	73.2	56.8	82.4	gse288295	0	0	0.14	-0.2329	0.5129	inconsistency: I² 0%, 50% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI -0.23 to 0.51 spans trivial and important effects
+leng2021-C11	species	mouse: 5xFAD x PS19	effect	Likely supported	Very low	1	1	82.9	82.9	82.9		0	0	1.1167	-0.3734	2.6067	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+leng2021-C11	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	78.8	78.8	78.8		0	0	0.9062	-0.5491	2.3615	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+leng2021-C11	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	65.7	65.7	65.7		0	0	0.2814	-0.6236	1.1864	indirectness: 100% of weight with other region; imprecision: 1 test(s), 19 donor units
+leng2021-C13	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Very low	4	4	54.7	44.4	63.3	park2026	0	0	0.0075	-0.3646	0.3796	inconsistency: I² 0%, 50% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: 112 donor units (< 200)
+leng2021-C13	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+leng2021-C13	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+leng2021-C13	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	76.2	76.2	76.2		0	0	0.5065	-0.4084	1.4213	indirectness: 100% of weight with other region; imprecision: 1 test(s), 19 donor units
+leng2021-C15	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Very low	4	4	54.7	44.4	63.3	park2026	0	0	0.0075	-0.3646	0.3796	inconsistency: I² 0%, 50% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: 112 donor units (< 200)
+leng2021-C15	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+leng2021-C15	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+leng2021-C15	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	76.2	76.2	76.2		0	0	0.5065	-0.4084	1.4213	indirectness: 100% of weight with other region; imprecision: 1 test(s), 19 donor units
+leng2021-C18	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Low	4	4	59.3	46.1	57.2	adbxd2023	4	0	0.0665	-0.3049	0.4379	indirectness: 100% of weight with other region; imprecision: 112 donor units (< 200)
+leng2021-C18	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	20.3	20.3	20.3		1	0	-0.6707	-2.0951	0.7536	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+leng2021-C18	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	24.9	24.9	24.9		1	0	-0.1016	-1.4885	1.2852	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+leng2021-C22	species	mouse: 5xFAD and PS19, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				indirectness: 100% of weight with other region; imprecision: 1 test(s), 16 donor units
+leng2021-C22	species	mouse: 5xFAD, within cases	pattern	Likely supported	Very low	3	3	93.8	87.5	87.5	adbxd2023	0	0				inconsistency: detected in 0% of datasets; indirectness: 100% of weight with other region; imprecision: 126 donor units
+leng2021-C22	species	mouse: PS2APP, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				indirectness: 100% of weight with other region; imprecision: 1 test(s), 23 donor units
+leng2021-C23	species	mouse: 5xFAD and PS19, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				indirectness: 100% of weight with other region; imprecision: 1 test(s), 16 donor units
+leng2021-C23	species	mouse: 5xFAD, within cases	pattern	Likely supported	Very low	3	3	93.8	87.5	87.5	adbxd2023	0	0				inconsistency: detected in 0% of datasets; indirectness: 100% of weight with other region; imprecision: 126 donor units
+leng2021-C23	species	mouse: PS2APP, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				indirectness: 100% of weight with other region; imprecision: 1 test(s), 23 donor units
+leng2021-C24	species	mouse: 5xFAD and PS19, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				indirectness: 100% of weight with other region; imprecision: 1 test(s), 16 donor units
+leng2021-C24	species	mouse: 5xFAD, within cases	pattern	Likely supported	Very low	3	3	93.8	87.5	87.5	adbxd2023	0	0				inconsistency: detected in 0% of datasets; indirectness: 100% of weight with other region; imprecision: 126 donor units
+leng2021-C24	species	mouse: PS2APP, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				indirectness: 100% of weight with other region; imprecision: 1 test(s), 23 donor units
+leng2021-C26	species	mouse: 5xFAD and PS19, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				indirectness: 100% of weight with other region; imprecision: 1 test(s), 16 donor units
+leng2021-C26	species	mouse: 5xFAD, within cases	pattern	Likely supported	Very low	3	3	93.8	87.5	87.5	adbxd2023	0	0				inconsistency: detected in 0% of datasets; indirectness: 100% of weight with other region; imprecision: 126 donor units
+leng2021-C26	species	mouse: PS2APP, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				indirectness: 100% of weight with other region; imprecision: 1 test(s), 23 donor units
+mathys2019-C01	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Very low	4	4	52.6	37.6	72.3	zhou2020	0	0	-0.0054	-0.4365	0.4256	inconsistency: I² 14%, 50% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: 112 donor units (< 200)
+mathys2019-C01	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	45.8	45.8	45.8		0	0	-0.1016	-1.4885	1.2852	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C01	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	45.8	45.8	45.8		0	0	-0.1016	-1.4885	1.2852	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C01	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	35.6	35.6	35.6		0	0	-0.2439	-1.1477	0.66	indirectness: 100% of weight with other region; imprecision: 1 test(s), 19 donor units
+mathys2019-C02	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Very low	4	4	40.2	32.1	53.8	park2026	0	0	-0.0226	-0.3966	0.3514	inconsistency: I² 0%, 50% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: 111 donor units (< 200)
+mathys2019-C02	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	60.4	60.4	60.4		0	0	0.2862	-1.1069	1.6792	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C02	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	53.6	53.6	53.6		0	0	0.1016	-1.2852	1.4885	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C02	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	60.7	60.7	60.7		0	0	0.1859	-0.6925	1.0644	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+mathys2019-C03	species	mouse: 5xFAD (6 months and older)	effect	Supported	Moderate	4	4	100.0	99.8	99.9	gse288295	3	0	1.6899	1.2277	2.1522	indirectness: 100% of weight with other region; imprecision: 112 donor units (< 200); upgrade: large effect (SMD 1.69, CI 1.23 to 2.15)
+mathys2019-C03	species	mouse: 5xFAD x PS19	effect	Likely supported	Very low	1	1	94.1	94.1	94.1		1	0	2.5463	0.6815	4.4112	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C03	species	mouse: PS19 (tau P301S)	effect	Likely supported	Very low	1	1	85.8	85.8	85.8		0	0	1.3028	-0.2231	2.8287	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C03	species	mouse: PS2APP	effect	Likely supported	Very low	1	1	98.3	98.3	98.3		1	0	3.0	1.7222	4.2778	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+mathys2019-C04	species	mouse: 5xFAD (6 months and older)	effect	Contradicted	Low	4	4	0.3	0.6	2.2	adbxd2023	0	1	-0.9498	-1.344	-0.5557	indirectness: 100% of weight with other region; imprecision: 111 donor units (< 200)
+mathys2019-C04	species	mouse: 5xFAD x PS19	effect	Likely not	Very low	1	1	7.1	7.1	7.1		0	0	-2.1364	-3.8733	-0.3996	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C04	species	mouse: PS19 (tau P301S)	effect	Likely not	Very low	1	1	18.6	18.6	18.6		0	0	-1.0087	-2.4802	0.4627	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C04	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	29.3	29.3	29.3		0	0	-0.3591	-1.2427	0.5245	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+mathys2019-C06	species	mouse: 5xFAD (6 months and older)	effect	Likely not	Very low	4	4	6.9	1.3	26.6	gse288295	0	0	-0.6186	-1.4463	0.2092	inconsistency: I² 69%, 75% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI -1.45 to 0.21 spans trivial and important effects
+mathys2019-C06	species	mouse: 5xFAD x PS19	effect	Likely not	Very low	1	1	7.6	7.6	7.6		0	0	-2.0319	-3.7384	-0.3254	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C06	species	mouse: PS19 (tau P301S)	effect	Likely not	Very low	1	1	12.6	12.6	12.6		0	0	-1.3992	-2.9455	0.147	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C06	species	mouse: PS2APP	effect	Likely not	Very low	1	1	11.2	11.2	11.2		0	0	-0.9222	-1.8693	0.0248	indirectness: 100% of weight with other region; imprecision: 1 test(s), 19 donor units
+mathys2019-C07	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Very low	4	4	54.0	49.9	84.7	zhou2020	0	0	-0.2347	-0.9216	0.4521	inconsistency: I² 58%, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI -0.92 to 0.45 spans trivial and important effects
+mathys2019-C07	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	75.0	75.0	75.0		0	0	0.0	-1.3859	1.3859	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C07	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	77.7	77.7	77.7		0	0	-0.493	-1.8998	0.9139	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C07	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	69.6	69.6	69.6		0	0	-0.1313	-1.0328	0.7702	indirectness: 100% of weight with other region; imprecision: 1 test(s), 19 donor units
+mathys2019-C08	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Low	4	4	78.3	62.7	88.9	gse288295	0	0	0.1676	-0.2062	0.5415	indirectness: 100% of weight with other region; imprecision: CI -0.21 to 0.54 spans trivial and important effects
+mathys2019-C08	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	53.6	53.6	53.6		0	0	0.1016	-1.2852	1.4885	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C08	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C08	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	50.7	50.7	50.7		0	0	0.0188	-0.8818	0.9193	indirectness: 100% of weight with other region; imprecision: 1 test(s), 19 donor units
+mathys2019-C17	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Low	4	4	31.3	11.0	45.4	zhou2020	0	0	-0.1513	-0.6892	0.3865	indirectness: 100% of weight with other region; imprecision: CI -0.69 to 0.39 spans trivial and important effects
+mathys2019-C17	species	mouse: 5xFAD x PS19	effect	Likely not	Very low	1	1	16.7	16.7	16.7		0	0	-1.1167	-2.6067	0.3734	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C17	species	mouse: PS19 (tau P301S)	effect	Likely not	Very low	1	1	16.7	16.7	16.7		0	0	-1.1167	-2.6067	0.3734	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C17	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	41.9	41.9	41.9		0	0	-0.1313	-1.0328	0.7702	indirectness: 100% of weight with other region; imprecision: 1 test(s), 19 donor units
+mathys2019-C18	species	mouse: 5xFAD (6 months and older)	effect	Likely not	Very low	4	4	17.1	7.5	42.5	gse288295	0	0	-0.2582	-0.737	0.2206	inconsistency: I² 25%, 50% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI -0.74 to 0.22 spans trivial and important effects
+mathys2019-C18	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	31.9	31.9	31.9		0	0	-0.493	-1.8998	0.9139	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C18	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	45.8	45.8	45.8		0	0	-0.1016	-1.4885	1.2852	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C19	species	mouse: 5xFAD (6 months and older)	effect	Likely supported	Very low	4	4	81.5	34.2	93.0	adbxd2023	1	0	0.3153	-0.5524	1.183	inconsistency: I² 73%, 50% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI -0.55 to 1.18 spans trivial and important effects
+mathys2019-C19	species	mouse: 5xFAD x PS19	effect	Likely supported	Very low	1	1	86.4	86.4	86.4		0	0	1.3451	-0.1896	2.8797	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C19	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C19	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	78.8	78.8	78.8		0	0	0.5578	-0.3356	1.4512	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+mathys2019-C20	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Low	4	4	25.2	8.9	37.8	zhou2020	0	0	-0.1911	-0.7116	0.3293	indirectness: 100% of weight with other region; imprecision: CI -0.71 to 0.33 spans trivial and important effects
+mathys2019-C20	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C20	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	60.4	60.4	60.4		0	0	0.2862	-1.1069	1.6792	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C20	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	32.9	32.9	32.9		0	0	-0.2874	-1.1684	0.5937	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+mathys2019-C21	species	mouse: 5xFAD (6 months and older)	effect	Supported	Very low	4	4	96.7	87.5	99.1	adbxd2023	2	0	0.706	0.179	1.2329	inconsistency: I² 32%, 75% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI 0.18 to 1.23 spans trivial and important effects
+mathys2019-C21	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C21	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	53.6	53.6	53.6		0	0	0.1016	-1.2852	1.4885	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C21	species	mouse: PS2APP	effect	Likely supported	Very low	1	1	92.6	92.6	92.6		1	0	1.1663	0.2182	2.1144	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+mathys2019-C22	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Low	4	4	27.3	9.2	48.3	gse288295	0	0	-0.162	-0.6565	0.3325	indirectness: 100% of weight with other region; imprecision: CI -0.66 to 0.33 spans trivial and important effects
+mathys2019-C22	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3859	1.3859	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C22	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	45.8	45.8	45.8		0	0	-0.1016	-1.4885	1.2852	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C22	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	60.7	60.7	60.7		0	0	0.1859	-0.6925	1.0644	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+mathys2019-C23	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Very low	4	4	56.1	41.0	76.6	zhou2020	0	0	0.0301	-0.43	0.4902	inconsistency: I² 21%, 50% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: 112 donor units (< 200)
+mathys2019-C23	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	67.5	67.5	67.5		0	0	0.493	-0.9139	1.8998	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C23	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	67.5	67.5	67.5		0	0	0.493	-0.9139	1.8998	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+mathys2019-C23	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	46.3	46.3	46.3		0	0	-0.0563	-0.957	0.8445	indirectness: 100% of weight with other region; imprecision: 1 test(s), 19 donor units
+mathys2019-C24	species	mouse: 5xFAD and PS19, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				indirectness: 100% of weight with other region; imprecision: 1 test(s), 16 donor units
+mathys2019-C24	species	mouse: 5xFAD, within cases	pattern	Likely supported	Low	3	3	93.8	87.5	87.5	adbxd2023	2	0				indirectness: 100% of weight with other region; imprecision: 125 donor units
+mathys2019-C24	species	mouse: PS2APP, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				indirectness: 100% of weight with other region; imprecision: 1 test(s), 23 donor units
+mathys2023-C12	species	mouse: 5xFAD, under 6 months	effect	Inconclusive	Very low	1	1	75.9	75.9	75.9		0	0	0.613	-0.529	1.7549	indirectness: 100% of weight with other region; imprecision: 1 test(s), 13 donor units
+sun2023-C02	species	mouse: 5xFAD (6 months and older)	effect	Supported	Moderate	4	4	99.9	99.6	99.8	gse288295	3	0	1.3579	0.946	1.7699	indirectness: 100% of weight with other region; imprecision: 112 donor units (< 200); upgrade: large effect (SMD 1.36, CI 0.95 to 1.77)
+sun2023-C02	species	mouse: 5xFAD x PS19	effect	Likely supported	Very low	1	1	88.7	88.7	88.7		1	0	1.5481	-0.0318	3.1281	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+sun2023-C02	species	mouse: PS19 (tau P301S)	effect	Likely supported	Very low	1	1	82.9	82.9	82.9		0	0	1.1167	-0.3734	2.6067	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+sun2023-C02	species	mouse: PS2APP	effect	Inconclusive	Very low	1	1	76.1	76.1	76.1		0	0	0.4902	-0.3994	1.3798	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+sun2023-C03	species	mouse: 5xFAD (6 months and older)	effect	Inconclusive	Very low	4	4	70.5	40.0	77.5	gse288295	0	0	0.1572	-0.2166	0.531	inconsistency: I² 0%, 25% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: CI -0.22 to 0.53 spans trivial and important effects
+sun2023-C03	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+sun2023-C03	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	72.9	72.9	72.9		0	0	0.6707	-0.7536	2.0951	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+sun2023-C03	species	mouse: PS2APP	effect	Likely not	Very low	1	1	4.2	4.2	4.2		0	1	-1.572	-2.5748	-0.5692	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+sun2023-C04	species	mouse: 5xFAD (6 months and older)	effect	Likely not	Low	4	4	14.7	9.2	24.3	gse288295	0	0	-0.2188	-0.5932	0.1556	indirectness: 100% of weight with other region; imprecision: CI -0.59 to 0.16 spans trivial and important effects
+sun2023-C04	species	mouse: 5xFAD x PS19	effect	Likely not	Very low	1	1	13.3	13.3	13.3		0	0	-1.3451	-2.8797	0.1896	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+sun2023-C04	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	20.8	20.8	20.8		0	0	-0.9062	-2.3615	0.5491	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+sun2023-C04	species	mouse: PS2APP	effect	Likely supported	Very low	1	1	81.2	81.2	81.2		0	0	0.6254	-0.2723	1.5231	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+sun2023-C08	species	mouse: 5xFAD (6 months and older)	effect	Supported	Moderate	4	4	100.0	99.8	100.0	gse288295	3	0	1.9658	1.5115	2.42	indirectness: 100% of weight with other region; imprecision: 112 donor units (< 200); upgrade: large effect (SMD 1.97, CI 1.51 to 2.42)
+sun2023-C08	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	34.1	34.1	34.1		0	0	-0.4259	-1.8274	0.9757	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+sun2023-C08	species	mouse: PS19 (tau P301S)	effect	Likely not	Very low	1	1	15.3	15.3	15.3		0	0	-1.2018	-2.7076	0.3041	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+sun2023-C08	species	mouse: PS2APP	effect	Likely supported	Very low	1	1	97.7	97.7	97.7		1	0	2.3145	1.1819	3.4471	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+sun2023-C09	species	mouse: 5xFAD (6 months and older)	effect	Contradicted	Very low	4	4	0.0	0.0	0.4	gse288295	0	3	-1.8804	-2.5186	-1.2421	inconsistency: I² 36%, 100% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with other region; imprecision: 112 donor units (< 200)
+sun2023-C09	species	mouse: 5xFAD x PS19	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3859	1.3859	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+sun2023-C09	species	mouse: PS19 (tau P301S)	effect	Likely supported	Very low	1	1	88.7	88.7	88.7		1	0	1.5481	-0.0318	3.1281	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+sun2023-C09	species	mouse: PS2APP	effect	Likely not	Very low	1	1	2.2	2.2	2.2		0	1	-2.3145	-3.4471	-1.1819	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+sun2023-C10	species	mouse: 5xFAD (6 months and older)	effect	Contradicted	Low	4	4	0.2	0.4	1.0	gse288295	0	2	-1.076	-1.4733	-0.6786	indirectness: 100% of weight with other region; imprecision: 112 donor units (< 200)
+sun2023-C10	species	mouse: 5xFAD x PS19	effect	Likely not	Very low	1	1	11.0	11.0	11.0		0	1	-1.5481	-3.1281	0.0318	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+sun2023-C10	species	mouse: PS19 (tau P301S)	effect	Inconclusive	Very low	1	1	78.8	78.8	78.8		0	0	0.9062	-0.5491	2.3615	indirectness: 100% of weight with other region; imprecision: 1 test(s), 8 donor units
+sun2023-C10	species	mouse: PS2APP	effect	Likely not	Very low	1	1	3.8	3.8	3.8		0	1	-1.6734	-2.6919	-0.6549	indirectness: 100% of weight with other region; imprecision: 1 test(s), 20 donor units
+sun2023-C18	species	mouse: 5xFAD, under 6 months	effect	Likely supported	Very low	1	1	87.0	87.0	87.0		0	0	1.0509	-0.1372	2.2391	imprecision: 1 test(s), 13 donor units
+sun2023-C22	species	mouse: 5xFAD, under 6 months	effect	Inconclusive	Very low	1	1	75.1	75.1	75.1		0	0	0.367	-0.7593	1.4932	imprecision: 1 test(s), 13 donor units
+sun2023-C27	species	mouse: 5xFAD (6 months and older)	pattern	Likely supported	Low	4	4	81.2	68.8	93.8	adbxd2023	0	0				inconsistency: detected in 0% of datasets; imprecision: 112 donor units
+sun2023-C27	species	mouse: 5xFAD x PS19	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	1				imprecision: 1 test(s), 8 donor units
+sun2023-C27	species	mouse: PS19 (tau P301S)	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 8 donor units
+sun2023-C27	species	mouse: PS2APP	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 20 donor units
+sun2023-C28	species	mouse: 5xFAD, under 6 months	effect	Likely supported	Very low	1	1	85.3	85.3	85.3		0	0	0.9569	-0.2194	2.1333	imprecision: 1 test(s), 13 donor units
