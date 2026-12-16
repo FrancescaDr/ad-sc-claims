@@ -6,12 +6,15 @@ A claim store for one field: published conclusions extracted as structured claim
 in every harmonised dataset, rated for certainty (`claims/RATING.md`) and served to people and AI tools. Created from
 the claim-store template of the PD single-cell claim store (https://github.com/sergiomarco25/pd-sc-claims) on
 2026-11-16. The engine is the `oktopy` package (https://github.com/sergiomarco25/oktopy), pinned in
-`requirements.txt` and `[project] oktopy` (0.3.0 since 2026-11-30: rating rules 2.1.0 and `oktopy perturb`; 0.1.0 from
-2026-11-21; before, a copy lived in `src/claimstore/`).
+`requirements.txt` and `[project] oktopy` (0.7.0 since 2026-12-12: rating rules 2.2.0, support score, claimed-region
+rating and tests in the other species; 0.3.0 from 2026-11-30; 0.1.0 from 2026-11-21; before, a copy lived in
+`src/claimstore/`).
 
 - Browse: the atlas at https://sergiomarco25.github.io/ad-sc-claims/ (`docs/index.html`): every claim with its
-  rating and its re-tests in five datasets (SEA-AD, PsychAD, Leng 2021, Lau 2020 and the microglia of Sun 2023), the
-  datasets, genes and a knowledge graph.
+  rating and its re-tests in 14 datasets: nine of human cortex (SEA-AD, PsychAD, Leng 2021, Lau 2020, the microglia of
+  Sun 2023, Xu 2023, Chia 2025, Li 2025, Dharshini 2026) and five of mouse models (5xFAD, 5xFAD/Trem2, 5xFAD/PS19,
+  5xFAD on BXD backgrounds, PS2APP), rated apart from the human evidence; a regional summary, the datasets, genes and
+  a knowledge graph.
 - Ask: open an issue with the question form; answers enter the evidence base as rated findings.
 - Results and the effort it took to add this field: `EFFORT.md`. Data paths: `data_root` in `config/project.toml`
   (`data/`, usually a link to the data area) or `AD_SC_CLAIMS_DATA_ROOT`.
