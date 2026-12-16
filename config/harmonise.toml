@@ -13,9 +13,10 @@ obs = ["dataset", "donor", "sample", "region", "disease", "disease_raw", "sex", 
 # Donor-level columns beyond the schema that the pseudobulk unit table carries when a dataset has them
 # adnc: NIA-AA AD neuropathologic change (Not AD / Low / Intermediate / High); cps: SEA-AD continuous
 # pseudo-progression score; comorbidity: other diagnoses of the donor
+# apoe: APOE genotype (e.g. 3/4); rin: RNA integrity number (added 2026-12-16 for the atlas's donor metadata)
 # pair: units compared within pairs in the DE cache (e.g. littermates or one BXD strain), where a study allows
 donor_extras = ["pair", "adnc", "thal_phase", "cerad", "apoe4", "cognitive_status", "lewy_body_pathology", "late_nc", "cps",
-                "comorbidity", "age_censored"]
+                "comorbidity", "age_censored", "apoe", "rin"]
 # Values a loader may use (the claim vocabularies are config/schema.toml)
 # temporal / parietal: human temporal cortex (li2025) and BA7 (dharshini2026); cortex: mouse cortex (2026-12-12)
 regions = ["PFC", "DLPFC", "SFG", "MTG", "EC", "hippocampus", "AG", "thalamus", "occipital", "putamen", "temporal",

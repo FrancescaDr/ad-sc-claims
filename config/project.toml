@@ -98,6 +98,29 @@ examples = ["Do disease-associated microglia expand in AD?", "Which claims about
 ask_placeholder = "Ask a question about the AD brain, e.g. what happens to microglia?"
 stop_words = ["ad", "alzheimer", "alzheimers"]
 
+[atlas.donors]
+# Donor metadata on the dataset pages and the Datasets page (oktopy.donors): the stage column and the donor_extras of
+# config/harmonise.toml, summarised per diagnosis group
+hide = ["pair", "age_censored"]
+table = ["sex", "age", "braak_nft", "apoe", "apoe4", "cerad", "cognitive_status"]
+
+[atlas.donors.labels]
+sex = "Sex"
+age = "Age (years)"
+pmi = "PMI (h)"
+braak_nft = "Braak NFT stage"
+apoe = "APOE genotype"
+apoe4 = "APOE e4"
+cerad = "CERAD score"
+adnc = "ADNC"
+thal_phase = "Thal phase"
+cognitive_status = "Cognitive status"
+lewy_body_pathology = "Lewy body pathology"
+late_nc = "LATE-NC"
+cps = "Continuous pseudo-progression score"
+comorbidity = "Comorbidity"
+rin = "RIN"
+
 [paths]
 # The data area (large, not in git): `data/` in the repository, a link to wherever the data live, or
 # AD_SC_CLAIMS_DATA_ROOT
