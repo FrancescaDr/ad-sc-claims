@@ -402,6 +402,557 @@
     DQ and DR; recorded as HLA-DRB1, the Mic1 marker it covers. IBA1 counterstain recorded as AIF1. The legend places the
     images in BA10 white matter, the text says only "samples from AD-pathology individuals"; region coded PFC. Methods do
     not name the tissue source.'
+- id: mathys2023-E01
+  paper: mathys2023
+  claims:
+  - mathys2023-C04
+  statement: RT-qPCR on FACS-sorted NeuN+ neuronal nuclei found lower SYT12 expression in individuals with a pathologic diagnosis
+    of AD than in those without.
+  quote: a finding that was further supported by cell type-specific RT-qPCR (Data S1, page 6A)
+  figure: Data S1 page 6A
+  figure_url: https://doi.org/10.1016/j.cell.2023.08.039
+  assay: RT-qPCR
+  readout: mRNA
+  targets:
+  - SYT12
+  counterstain:
+  - RBFOX3
+  region: PFC
+  cell_type: Excitatory neurons; Inhibitory neurons
+  cell_state: NeuN+ nuclei
+  comparison: pathologic AD vs non-AD
+  direction: down
+  n_case: 6
+  n_ref: 6
+  unit_of_analysis: donors
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: 'Student''s two-tailed t-test, * in Data S1 page 6A (legend: * p < 0.05)'
+  notes: 'no claim states that synaptic genes are negatively associated with AD pathology; the text says SYT12 is one of the
+    ''genes negatively associated with multiple measures of AD pathology across multiple excitatory neuron subtypes'', i.e.
+    a member of the negative consensus signature of mathys2023-C04, whose claim is about tRNA and lipid metabolism. Comparison
+    differs: pathologic AD (modified NIA-Reagan) vs non-AD here, continuous global AD pathology in mathys2023-C04. Same RT-qPCR
+    run as mathys2023-E03 and mathys2023-E05. NeuN+ nuclei include inhibitory neurons. The gene is named only in the Data
+    S1 panel title. The only cohort in the Methods is ROSMAP; whether these donors were sequenced is not stated.'
+- id: mathys2023-E02
+  paper: mathys2023
+  claims:
+  - mathys2023-C04
+  statement: Multiplexed RNAscope in SLC17A7+ CBLN2+ layer 2-3 excitatory neurons of Brodmann area 10 found fewer RPH3A transcripts
+    per cell in individuals with high than with low AD pathology.
+  quote: and multiplex RNA in situ hybridization (Data S1, page 7A-7C)
+  figure: Data S1 page 7A-C
+  figure_url: https://doi.org/10.1016/j.cell.2023.08.039
+  assay: HiPlex RNAscope
+  readout: mRNA
+  targets:
+  - RPH3A
+  counterstain:
+  - SLC17A7
+  - CBLN2
+  region: PFC
+  cell_type: Excitatory neurons
+  cell_state: Exc L2-3 CBLN2 LINC02306 (SLC17A7+ CBLN2+)
+  comparison: high vs low AD pathology
+  direction: down
+  n_case: at least 3
+  n_ref: at least 3
+  n_units: not stated; the plot shows roughly 100 cells per group
+  unit_of_analysis: cells
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: 'Student''s two-tailed t-test on RNAscope dots per cell, *** in Data S1 page 7C (legend: *** p < 0.001)'
+  notes: 'no claim states that RPH3A is lower with AD pathology. RPH3A is positively associated with cognition in mathys2023-C22
+    and with resilience in mathys2023-C24, but those claims are about cognition, and the record''s direction (down with pathology)
+    has the opposite sign to theirs, so the check rejects that link. Linked to mathys2023-C04 as a member of the negative
+    consensus signature, as for mathys2023-E01. Comparison differs: high vs low AD pathology groups, not defined in the legend;
+    mathys2023-C04 is along continuous global AD pathology. The test treats cells as independent; the legend says only ''at
+    least 3 subjects in each group''. Assay recorded as HiPlex RNAscope from the Methods section ''RNAscope and HiPlex'';
+    the legend says RNAscope with further multiplexing. The only cohort in the Methods is ROSMAP; whether these donors were
+    sequenced is not stated.'
+- id: mathys2023-E03
+  paper: mathys2023
+  claims:
+  - mathys2023-C03
+  statement: RT-qPCR on FACS-sorted NeuN+ neuronal nuclei found higher HNRNPA2B1 and HNRNPH3 expression in individuals with
+    a pathologic diagnosis of AD than in those without.
+  quote: A significant upregulation of HNRNPA2B1 in individuals with a pathologic diagnosis of AD was corroborated using RT-qPCR
+    (Data S1, page 6B and 6C)
+  figure: Data S1 page 6B-C
+  figure_url: https://doi.org/10.1016/j.cell.2023.08.039
+  assay: RT-qPCR
+  readout: mRNA
+  targets:
+  - HNRNPA2B1
+  - HNRNPH3
+  counterstain:
+  - RBFOX3
+  region: PFC
+  cell_type: Excitatory neurons; Inhibitory neurons
+  cell_state: NeuN+ nuclei
+  comparison: pathologic AD vs non-AD
+  direction: up
+  n_case: 6
+  n_ref: 6
+  unit_of_analysis: donors
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: Student's two-tailed t-test; HNRNPA2B1 * (page 6B), HNRNPH3 ** (page 6C)
+  notes: 'Comparison differs: pathologic AD (modified NIA-Reagan) vs non-AD here, continuous global AD pathology in mathys2023-C03.
+    The text names only HNRNPA2B1; panel 6C shows HNRNPH3, also significant. NeuN+ nuclei include inhibitory neurons. The
+    only cohort in the Methods is ROSMAP; whether these donors were sequenced is not stated.'
+- id: mathys2023-E04
+  paper: mathys2023
+  claims:
+  - mathys2023-C03
+  statement: Multiplexed RNAscope in SLC17A7+ CBLN2+ layer 2-3 excitatory neurons of Brodmann area 10 found more HNRNPA2B1
+    transcripts per cell in individuals with high than with low AD pathology.
+  quote: and multiplexed RNA in situ hybridization (Data S1, page 7D and 7E)
+  figure: Data S1 page 7D-E
+  figure_url: https://doi.org/10.1016/j.cell.2023.08.039
+  assay: HiPlex RNAscope
+  readout: mRNA
+  targets:
+  - HNRNPA2B1
+  counterstain:
+  - SLC17A7
+  - CBLN2
+  region: PFC
+  cell_type: Excitatory neurons
+  cell_state: Exc L2-3 CBLN2 LINC02306 (SLC17A7+ CBLN2+)
+  comparison: high vs low AD pathology
+  direction: up
+  n_case: at least 3
+  n_ref: at least 3
+  n_units: 16 high-pathology and 9 low-pathology cells (read from the figure)
+  unit_of_analysis: cells
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: 'Student''s two-tailed t-test on RNAscope dots per cell, * in Data S1 page 7E (legend: * p < 0.05)'
+  notes: 'Comparison differs: high vs low AD pathology groups, not defined in the legend; mathys2023-C03 is along continuous
+    global AD pathology. The test treats 25 cells as independent; the legend says only ''at least 3 subjects in each group''.
+    Assay recorded as HiPlex RNAscope from the Methods section ''RNAscope and HiPlex''. The only cohort in the Methods is
+    ROSMAP; whether these donors were sequenced is not stated.'
+- id: mathys2023-E05
+  paper: mathys2023
+  claims:
+  - mathys2023-C05
+  statement: RT-qPCR on FACS-sorted NeuN+ neuronal nuclei found lower BDH1 and GPCPD1 expression in individuals with a pathologic
+    diagnosis of AD than in those without.
+  quote: RT-qPCR on neuronal nuclei confirmed a significant downregulation of BDH1 and GPCPD1 in individuals with a pathologic
+    diagnosis of AD
+  figure: Data S1 page 6D-E
+  figure_url: https://doi.org/10.1016/j.cell.2023.08.039
+  assay: RT-qPCR
+  readout: mRNA
+  targets:
+  - BDH1
+  - GPCPD1
+  counterstain:
+  - RBFOX3
+  region: PFC
+  cell_type: Excitatory neurons; Inhibitory neurons
+  cell_state: NeuN+ nuclei
+  comparison: pathologic AD vs non-AD
+  direction: down
+  n_case: 6
+  n_ref: 6
+  unit_of_analysis: donors
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: Student's two-tailed t-test; BDH1 * (page 6D), GPCPD1 ** (page 6E)
+  notes: 'Comparison differs: pathologic AD (modified NIA-Reagan) vs non-AD here, AD pathology measures in mathys2023-C05.
+    MECR and TM7SF2 were not tested. NeuN+ nuclei include inhibitory neurons. The only cohort in the Methods is ROSMAP; whether
+    these donors were sequenced is not stated.'
+- id: mathys2023-E06
+  paper: mathys2023
+  claims:
+  - mathys2023-C05
+  - mathys2023-C06
+  statement: Immunostaining of Brodmann area 10 found less BDH1 protein within GFAP+ astrocytes in individuals with high than
+    with low AD pathology.
+  quote: an observation that was further supported by immunohistochemical analysis of postmortem prefrontal cortex tissue
+    (Data S1, page 8A-8C)
+  figure: Data S1 page 8A-C
+  figure_url: https://doi.org/10.1016/j.cell.2023.08.039
+  assay: IHC
+  readout: protein
+  targets:
+  - BDH1
+  counterstain:
+  - GFAP
+  region: PFC
+  cell_type: Astrocytes
+  cell_state: GFAP+ astrocytes
+  comparison: high vs low AD pathology
+  direction: down
+  n_case: 5
+  n_ref: 5
+  n_units: 1 image per individual
+  unit_of_analysis: donors
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: Student's two-tailed t-test; BDH1 total volume ** (page 8B), average volume within GFAP+ astrocytes ****
+    (page 8C)
+  notes: 'Comparison differs: high vs low AD pathology groups, not defined in the legend; mathys2023-C05 and mathys2023-C06
+    are along AD pathology measures. BDH1 is a lipid (ketone body) metabolism gene, not a cholesterol biosynthesis gene, so
+    for mathys2023-C06 it checks the lipid metabolism part only. One image per individual. Fluorescent detection, called immunohistochemistry
+    by the authors. The only cohort in the Methods is ROSMAP; whether these donors were sequenced is not stated.'
+- id: mathys2023-E07
+  paper: mathys2023
+  claims:
+  - mathys2023-C07
+  statement: Immunostaining of Brodmann area 10 found less CHCHD6 protein, a component of the mitochondrial intermembrane
+    space bridging complex, within NeuN+ neurons in individuals with high than with low AD pathology.
+  quote: a complex that is of central importance for the maintenance of mitochondrial inner membrane architecture (Figures
+    3G, 3H, and Data S1, page 8D)
+  figure: Data S1 page 8D
+  figure_url: https://doi.org/10.1016/j.cell.2023.08.039
+  assay: IHC
+  readout: protein
+  targets:
+  - CHCHD6
+  counterstain:
+  - RBFOX3
+  region: PFC
+  cell_type: Excitatory neurons; Inhibitory neurons
+  cell_state: NeuN+ neurons
+  comparison: high vs low AD pathology
+  direction: down
+  n_case: 5
+  n_ref: 5
+  n_units: 1 image per individual
+  unit_of_analysis: donors
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: Student's two-tailed t-test; CHCHD6 total volume ** (page 8D c), average volume within NeuN+ neurons * (page
+    8D d)
+  notes: 'Comparison differs: high vs low AD pathology groups, not defined in the legend; mathys2023-C07 is along continuous
+    global AD pathology. The claim is about layer 4/5 excitatory neurons; the staining gates all NeuN+ neurons. One image
+    per individual. The only cohort in the Methods is ROSMAP; whether these donors were sequenced is not stated.'
+- id: mathys2023-E08
+  paper: mathys2023
+  claims:
+  - mathys2023-C08
+  statement: RT-qPCR on FACS-sorted NeuN+ neuronal nuclei found higher expression of the cohesin genes STAG1 and RAD21 in
+    individuals with a pathologic diagnosis of AD than in those without.
+  quote: RT-qPCR validation of genes associated with the cohesin complex. NeuN-positive nuclei were isolated by FACS
+  figure: Fig. S4D
+  figure_url: https://doi.org/10.1016/j.cell.2023.08.039
+  assay: RT-qPCR
+  readout: mRNA
+  targets:
+  - STAG1
+  - RAD21
+  counterstain:
+  - RBFOX3
+  region: PFC
+  cell_type: Excitatory neurons; Inhibitory neurons
+  cell_state: NeuN+ nuclei; cohesin complex
+  comparison: pathologic AD vs non-AD
+  direction: up
+  n_case: 6 (5 for STAG1)
+  n_ref: 6
+  unit_of_analysis: donors
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: Student's two-tailed t-test; STAG1 * and RAD21 * in Fig. S4D (significance read from the figure)
+  notes: 'Comparison differs: pathologic AD (modified NIA-Reagan) vs non-AD here, continuous global AD pathology in mathys2023-C08.
+    Gene names and significance read from the figure; the legend names no genes. NeuN+ nuclei include inhibitory neurons.
+    Fig. S4 has no PMC figure page. The only cohort in the Methods is ROSMAP; whether these donors were sequenced is not stated.'
+- id: mathys2023-E09
+  paper: mathys2023
+  claims:
+  - mathys2023-C22
+  statement: RNAscope in prefrontal cortex grey matter found fewer NPTX2-expressing cells in individuals with a cognitive
+    diagnosis of AD than in individuals without cognitive impairment.
+  quote: Examination of prefrontal cortex tissue using RNA in situ hybridization (Figure 6F) and immunohistochemistry (Figure
+    6G) confirmed a significant reduction in NPTX2 expression among individuals with cognitive impairment
+  figure: Fig. 6F
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10601493/figure/F6/
+  assay: RNAscope
+  readout: mRNA
+  targets:
+  - NPTX2
+  region: PFC
+  cell_type: All
+  comparison: no cognitive impairment vs cognitive diagnosis of AD
+  direction: up
+  n_case: 6
+  n_ref: 6
+  n_units: 4 images per individual
+  unit_of_analysis: donors
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: Student's two-tailed t-test, ** p = 0.0031
+  notes: Chromogenic RNAscope with haematoxylin counterstain; NPTX2+ cells counted without a cell-type gate. The legend does
+    not say whether the individuals had pathologic AD. The only cohort in the Methods is ROSMAP; whether these donors were
+    sequenced is not stated.
+- id: mathys2023-E10
+  paper: mathys2023
+  claims:
+  - mathys2023-C22
+  statement: Immunostaining of prefrontal cortex grey matter found a smaller fraction of NPTX2+ cells and lower NPTX2 signal
+    in individuals with a cognitive diagnosis of AD than in individuals without cognitive impairment, with no difference in
+    the number of nuclei.
+  quote: Immunohistochemistry with an anti-NPTX2 (turquoise) antibody in the grey matter of the prefrontal cortex
+  figure: Fig. 6G
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10601493/figure/F6/
+  assay: IHC
+  readout: protein
+  targets:
+  - NPTX2
+  region: PFC
+  cell_type: All
+  comparison: no cognitive impairment vs cognitive diagnosis of AD
+  direction: up
+  n_case: 6
+  n_ref: 6
+  n_units: 2 images per individual
+  unit_of_analysis: donors
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: Student's two-tailed t-test, * p = 0.0142 (legend); the figure marks ** on the fraction of NPTX2+ cells,
+    * on intensity, ns on the nuclei count
+  notes: The legend gives one P value (* p = 0.0142) for three plots; the figure marks the fraction ** and the intensity *.
+    Read as significant either way. Fluorescent detection, called immunohistochemistry by the authors. The only cohort in
+    the Methods is ROSMAP; whether these donors were sequenced is not stated.
+- id: mathys2023-E11
+  paper: mathys2023
+  claims:
+  - mathys2023-C22
+  statement: RT-qPCR on FACS-sorted NeuN+ neuronal nuclei found lower VGF expression in individuals with a cognitive diagnosis
+    of AD than in individuals without cognitive impairment.
+  quote: a finding that was further corroborated through RT-qPCR (Data S1, page 11 A)
+  figure: Data S1 page 11A
+  figure_url: https://doi.org/10.1016/j.cell.2023.08.039
+  assay: RT-qPCR
+  readout: mRNA
+  targets:
+  - VGF
+  counterstain:
+  - RBFOX3
+  region: PFC
+  cell_type: Excitatory neurons; Inhibitory neurons
+  cell_state: NeuN+ nuclei
+  comparison: no cognitive impairment vs cognitive diagnosis of AD
+  direction: up
+  n_case: 6
+  n_ref: 6
+  unit_of_analysis: donors
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: Student's two-tailed t-test, * in Data S1 page 11A (significance read from the figure)
+  notes: The text says NUMB and VGF were corroborated by RT-qPCR, but Data S1 page 11 shows VGF only and Table S1 lists no
+    NUMB primers; NUMB is not recorded as tested. NeuN+ nuclei include inhibitory neurons. The only cohort in the Methods
+    is ROSMAP; whether these donors were sequenced is not stated.
+- id: mathys2023-E12
+  paper: mathys2023
+  claims:
+  - mathys2023-C22
+  statement: Immunostaining of prefrontal cortex grey matter found fewer VGF puncta in individuals with cognitive impairment
+    than in individuals without.
+  quote: and immunohistochemical analysis (Data S1, page 11B and 11C)
+  figure: Data S1 page 11B-C
+  figure_url: https://doi.org/10.1016/j.cell.2023.08.039
+  assay: IHC
+  readout: protein
+  targets:
+  - VGF
+  region: PFC
+  cell_type: All
+  comparison: no cognitive impairment vs cognitive impairment
+  direction: up
+  n_case: 4
+  n_ref: 4
+  n_units: 2 images per individual
+  unit_of_analysis: donors
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: Student's two-tailed t-test, * p = 0.0437
+  notes: VGF puncta counted without a cell-type gate. Fluorescent detection, called immunohistochemistry by the authors. The
+    only cohort in the Methods is ROSMAP; whether these donors were sequenced is not stated.
+- id: mathys2023-E13
+  paper: mathys2023
+  claims:
+  - mathys2023-C24
+  statement: RT-qPCR on prefrontal cortex tissue of individuals with pathologic AD found higher HES4, PDE10A and ST6GAL2 expression
+    in those without cognitive impairment than in those with a cognitive diagnosis of AD.
+  quote: RT-qPCR analysis of RNA isolated from PFC post-mortem tissue (Methods S1, page 5P)
+  figure: Methods S1 page 5P
+  figure_url: https://doi.org/10.1016/j.cell.2023.08.039
+  assay: RT-qPCR
+  readout: mRNA
+  targets:
+  - HES4
+  - PDE10A
+  - ST6GAL2
+  region: PFC
+  cell_type: All
+  comparison: 'within pathologic AD: no cognitive impairment vs cognitive diagnosis of AD'
+  direction: up
+  n_case: 9 (5 for PDE10A)
+  n_ref: 9
+  unit_of_analysis: donors
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: unpaired two-tailed t-test (mean ± s.d.); HES4 *, PDE10A **, ST6GAL2 * in Methods S1 page 5P
+  notes: Bulk tissue RNA, not sorted neurons. RPH3A and UST were not tested. The groups (cognitively intact vs AD dementia,
+    all with pathologic AD) stand for the resilience scores of mathys2023-C24. The only cohort in the Methods is ROSMAP; whether
+    these donors were sequenced is not stated.
+- id: mathys2023-E14
+  paper: mathys2023
+  claims:
+  - mathys2023-C30
+  statement: RNAscope for GAD2 in prefrontal cortex of individuals with pathologic AD found a larger fraction of GAD2+ inhibitory
+    neurons in those without cognitive impairment than in those with a cognitive diagnosis of AD.
+  quote: RNA in situ hybridization with an RNAscope probe for the inhibitory neuron marker gene GAD2 (red)
+  figure: Fig. 7L
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10601493/figure/F7/
+  assay: RNAscope
+  readout: mRNA
+  targets:
+  - GAD2
+  region: PFC
+  cell_type: Inhibitory neurons
+  cell_state: GAD2+ cells
+  comparison: 'within pathologic AD: no cognitive impairment vs cognitive diagnosis of AD'
+  direction: enriched
+  n_case: 5
+  n_ref: 5
+  n_units: 4 images per individual
+  unit_of_analysis: donors
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: Student's two-tailed t-test, * p = 0.0178
+  notes: Chromogenic RNAscope; GAD2+ cells counted with ImageJ. The only cohort in the Methods is ROSMAP; whether these donors
+    were sequenced is not stated.
+- id: mathys2023-E15
+  paper: mathys2023
+  claims:
+  - mathys2023-C30
+  - mathys2023-C31
+  - mathys2023-C32
+  statement: RT-qPCR on prefrontal cortex tissue of individuals with pathologic AD found higher expression of the inhibitory
+    marker GAD2 and the subclass markers LAMP5 and SST in those without cognitive impairment than in those with a cognitive
+    diagnosis of AD.
+  quote: These findings were further supported by quasi-binomial regression analysis (Data S1, page 17A-17C), RT-qPCR (Data
+    S1, page 17D)
+  figure: Data S1 page 17D
+  figure_url: https://doi.org/10.1016/j.cell.2023.08.039
+  assay: RT-qPCR
+  readout: mRNA
+  targets:
+  - GAD2
+  - LAMP5
+  - SST
+  region: PFC
+  cell_type: Inhibitory neurons
+  cell_state: GAD2 (inhibitory neurons); LAMP5 subclass; SST subclass
+  comparison: 'within pathologic AD: no cognitive impairment vs cognitive diagnosis of AD'
+  direction: up
+  n_case: 9
+  n_ref: 9
+  unit_of_analysis: donors
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: unpaired two-tailed t-test (mean ± s.d.); GAD2 *, LAMP5 **, SST * in Data S1 page 17D
+  notes: 'Bulk tissue RNA: marker expression stands for the abundance of inhibitory neurons (GAD2, mathys2023-C30), the LAMP5
+    subclass (LAMP5, mathys2023-C31) and the SST subclass (SST, mathys2023-C32). LAMP5 marks the whole LAMP5 subclass, not
+    only the LAMP5 RELN group. The only cohort in the Methods is ROSMAP; whether these donors were sequenced is not stated.'
+- id: mathys2023-E16
+  paper: mathys2023
+  claims:
+  - mathys2023-C31
+  - mathys2023-C32
+  statement: Chromogenic RNAscope in prefrontal cortex of individuals with pathologic AD found larger fractions of LAMP5+
+    and of SST+ cells in those without cognitive impairment than in those with a cognitive diagnosis of AD.
+  quote: chromogenic RNA in situ hybridization (Data S1, page 17E-17G)
+  figure: Data S1 page 17E-G
+  figure_url: https://doi.org/10.1016/j.cell.2023.08.039
+  assay: RNAscope
+  readout: mRNA
+  targets:
+  - LAMP5
+  - SST
+  region: PFC
+  cell_type: Inhibitory neurons
+  cell_state: LAMP5+ cells; SST+ cells
+  comparison: 'within pathologic AD: no cognitive impairment vs cognitive diagnosis of AD'
+  direction: enriched
+  n_case: 4
+  n_ref: 4
+  n_units: 4 images per individual
+  unit_of_analysis: donors
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: Student's two-tailed t-test; LAMP5 * (page 17F), SST * (page 17G)
+  notes: Duplex chromogenic RNAscope; positive cells counted by hand. LAMP5 marks the whole LAMP5 subclass, not only the LAMP5
+    RELN group of mathys2023-C31. The only cohort in the Methods is ROSMAP; whether these donors were sequenced is not stated.
+- id: mathys2023-E17
+  paper: mathys2023
+  claims:
+  - mathys2023-C32
+  statement: Immunostaining for somatostatin in prefrontal cortex of individuals with pathologic AD found a larger fraction
+    of SST+ cells in those without cognitive impairment than in those with a cognitive diagnosis of AD.
+  quote: immunohistochemical analysis (Data S1, page 18A-18C)
+  figure: Data S1 page 18A-C
+  figure_url: https://doi.org/10.1016/j.cell.2023.08.039
+  assay: IHC
+  readout: protein
+  targets:
+  - SST
+  region: PFC
+  cell_type: Inhibitory neurons
+  cell_state: SST+ cells
+  comparison: 'within pathologic AD: no cognitive impairment vs cognitive diagnosis of AD'
+  direction: enriched
+  n_case: 4
+  n_ref: 4
+  n_units: 2 images per individual
+  unit_of_analysis: donors
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: Student's two-tailed t-test, * p = 0.0235
+  notes: Fluorescent detection, called immunohistochemistry by the authors. The only cohort in the Methods is ROSMAP; whether
+    these donors were sequenced is not stated.
+- id: mathys2023-E18
+  paper: mathys2023
+  claims:
+  - mathys2023-C31
+  - mathys2023-C32
+  statement: Multiplexed RNAscope in prefrontal cortex of individuals with pathologic AD found more GAD2+ SST+ CUX2+ neurons
+    (the vulnerable Inh CUX2 MSR1 subtype) and more GAD2+ RELN+ LAMP5+ neurons (Inh LAMP5 RELN) in those without cognitive
+    impairment.
+  quote: multiplex RNA in situ hybridization analysis of post-mortem prefrontal cortex tissue (Data S1, page 19)
+  figure: Data S1 page 19
+  figure_url: https://doi.org/10.1016/j.cell.2023.08.039
+  assay: RNAscope
+  readout: mRNA
+  targets:
+  - SST
+  - CUX2
+  - RELN
+  - LAMP5
+  counterstain:
+  - GAD2
+  region: PFC
+  cell_type: Inhibitory neurons
+  cell_state: Inh CUX2 MSR1 (GAD2+ SST+ CUX2+); Inh LAMP5 RELN (GAD2+ RELN+ LAMP5+)
+  comparison: 'within pathologic AD: no cognitive impairment vs cognitive impairment'
+  direction: enriched
+  n_case: 3 (SST/CUX2); 4 (RELN/LAMP5, from the plot)
+  n_ref: 3 (SST/CUX2); 5 (RELN/LAMP5, from the plot)
+  n_units: 1 image per individual
+  unit_of_analysis: donors
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: Student's two-tailed t-test; GAD2+ SST+ CUX2+ * (page 19B), GAD2+ RELN+ LAMP5+ ** (page 19G)
+  notes: for panels E-G the legend gives n = 5 cognitively intact and n = 4 cognitively impaired individuals, but the plot
+    in panel G shows 4 resilient and 5 non-resilient points; n is recorded from the plot. The figure labels the groups resilient
+    and non-resilient. Panels A-D test the SST/CUX2 pair in 3 vs 3 individuals. Fluorescent multiplex RNAscope; whether HiPlex
+    rounds were used is not stated. One image per individual. The only cohort in the Methods is ROSMAP; whether these donors
+    were sequenced is not stated.
 - id: sun2023-E01
   paper: sun2023
   claims:

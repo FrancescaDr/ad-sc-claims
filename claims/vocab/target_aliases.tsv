@@ -7,3 +7,5 @@ CP13	MAPT	antibody: tau phosphorylated at S202
 PHF1	MAPT	antibody: tau phosphorylated at S396/S404
 NGFRAP1	BEX3	old symbol used as primer name
 MHC class II (CR3/43)	HLA-DRB1	antibody against HLA-DP, DQ and DR; mapped to the Mic1 marker it covers
+VGLUT1	SLC17A7	vesicular glutamate transporter 1 (Methods S1)
+Somatostatin	SST	protein name used in Data S1

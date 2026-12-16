@@ -140,9 +140,9 @@ mathys2019-C27	mathys2019	mathys2019		Excitatory neurons; Inhibitory neurons		se
 mathys2019-C28	mathys2019	mathys2019		OPCs		sex	associated_neg	pathology_association	pathology_correlation	no dataset	female vs male, gene-trait correlation with AD pathology	False
 mathys2023-C01	mathys2023	mathys2023		Excitatory neurons	14 excitatory neuron subtypes	ad_pathology	NA	de_gene	de_pseudobulk	no dataset	along global AD pathology (gpath), 427 donors	False
 mathys2023-C02	mathys2023	mathys2023		Excitatory neurons	consensus signature (up in >=3 Exc subtypes)	ad_pathology	up	de_pathway	geneset_shift	no dataset	along global AD pathology (gpath)	False
-mathys2023-C03	mathys2023	mathys2023		Excitatory neurons		ad_pathology	up	de_gene	de_pseudobulk	no dataset	along global AD pathology (gpath); pathologic AD vs non-AD for validation	False
+mathys2023-C03	mathys2023	mathys2023		Excitatory neurons		ad_pathology	up	de_gene	de_pseudobulk	no dataset	along global AD pathology (gpath)	False
 mathys2023-C04	mathys2023	mathys2023		Excitatory neurons	consensus signature (down in >=3 Exc subtypes)	ad_pathology	down	de_pathway	geneset_shift	no dataset	along global AD pathology (gpath)	False
-mathys2023-C05	mathys2023	mathys2023		Excitatory neurons; Astrocytes		ad_pathology	down	de_gene	de_pseudobulk	no dataset	along AD pathology measures (gpath, plaques, NFT); pathologic AD vs non-AD (RT-qPCR)	False
+mathys2023-C05	mathys2023	mathys2023		Excitatory neurons; Astrocytes		ad_pathology	down	de_gene	de_pseudobulk	no dataset	along AD pathology measures (gpath, plaques, NFT)	False
 mathys2023-C06	mathys2023	mathys2023		Astrocytes	cholesterol biosynthesis genes	ad_pathology	down	de_pathway	geneset_shift	no dataset	along global AD pathology (gpath)	False
 mathys2023-C07	mathys2023	mathys2023		Excitatory neurons	Exc L4-5 RORB IL1RAPL2	ad_pathology	down	de_pathway	geneset_shift	no dataset	along global AD pathology (gpath)	False
 mathys2023-C08	mathys2023	mathys2023		Excitatory neurons	Cohesin-SA1 / Cohesin-SA2 complex module score	ad_pathology	up	de_pathway	geneset_shift	no dataset	along global AD pathology (gpath)	False
@@ -159,7 +159,7 @@ mathys2023-C18	mathys2023	mathys2023		Excitatory neurons; Inhibitory neurons; As
 mathys2023-C19	mathys2023	mathys2023		Excitatory neurons; Astrocytes	lipid metabolism / cholesterol biosynthesis genes	cognition	associated_pos	clinical_association	geneset_shift	no dataset	along global cognitive function	False
 mathys2023-C20	mathys2023	mathys2023		Excitatory neurons	consensus signature (negatively associated with cognition)	cognition	associated_neg	clinical_association	geneset_shift	no dataset	along global cognitive function	False
 mathys2023-C21	mathys2023	mathys2023		Oligodendrocytes	cholesterol biosynthesis genes	cognition	associated_neg	clinical_association	geneset_shift	no dataset	along global cognitive function	False
-mathys2023-C22	mathys2023	mathys2023		Excitatory neurons		cognition	associated_pos	clinical_association	de_pseudobulk	no dataset	along global cognitive function; no cognitive impairment vs AD dementia (validation)	False
+mathys2023-C22	mathys2023	mathys2023		Excitatory neurons		cognition	associated_pos	clinical_association	de_pseudobulk	no dataset	along global cognitive function	False
 mathys2023-C23	mathys2023	mathys2023		Excitatory neurons		cognition	associated_pos	clinical_association	de_pseudobulk	no dataset	along cognition measures (global and domains)	False
 mathys2023-C24	mathys2023	mathys2023		Excitatory neurons		cognition	associated_pos	clinical_association	de_pseudobulk	no dataset	along cognitive resilience (CR/CDR scores: cognition given AD pathology)	False
 mathys2023-C25	mathys2023	mathys2023		Microglia		ad_pathology	up	composition	composition_donor	no dataset	highest vs lowest quartile of gpath, neuritic plaque and amyloid	False
