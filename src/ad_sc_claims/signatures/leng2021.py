@@ -21,7 +21,7 @@ def main():
     s = Signatures(PAPER)
     t1 = pd.read_excel(F, sheet_name="Supplementary Table 1")
     up = top(t1[(t1.FDR < 0.05) & (t1.logFC > 0)], "logFC")
-    s.add("RORB_vulnerable_markers", ["C03", "C04", "C13", "C15", "C16"], "state_markers", EXC, up, stat="logFC",
+    s.add("RORB_vulnerable_markers", ["C03", "C04", "C13", "C15"], "state_markers", EXC, up, stat="logFC",
           padj="FDR", cell_state="EC:Exc.s2; EC:Exc.s4 (RORB+)", source=f"{F.name}|Supplementary Table 1",
           selection="higher in EC:Exc.s2/s4 than other EC excitatory neurons, FDR < 0.05, top 100 by logFC")
     t2 = pd.read_excel(F, sheet_name="Supplementary Table 2")

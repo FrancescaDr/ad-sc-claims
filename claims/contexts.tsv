@@ -43,8 +43,6 @@ green2024-C11	green2024	green2024		Astrocytes	Ast.10	ad_pathology	associated_pos
 green2024-C12	green2024	green2024		Microglia; Astrocytes	Mic.13; Ast.10	within	associated_pos	other	pathology_correlation	no dataset	Mic.13 vs Ast.10 proportions across individuals, adjusted for tau	False
 green2024-C13	green2024	green2024		Microglia; Astrocytes; Oligodendrocytes	Mic.12; Mic.13; Ast.10; Oli.7	within	NA	other	pathology_correlation	no dataset	SEM across older individuals	False
 green2024-C14	green2024	green2024		Microglia	Mic.12; Mic.13	within	exists	state_existence	state_signature	no dataset	Mic.13 vs Mic.12 vs other microglia	False
-green2024-C15	green2024	green2024		Microglia	Mic.12 (CPM+); Mic.13 (TPRG1+)	ad_pathology	associated_pos	pathology_association	pathology_correlation	no dataset	association with AT8 tau burden (continuous)	False
-green2024-C16	green2024	green2024		Microglia	Mic.12; Mic.13	within	down	other	not_testable	no dataset	Mic.12/Mic.13 vs other microglia (morphology)	False
 green2024-C17	green2024	green2024		Microglia	Mic.12; Mic.13	ad_pathology	associated_pos	pathology_association	pathology_correlation	no dataset	association with PAM score (midfrontal cortex)	False
 green2024-C18	green2024	green2024		ALL		ad_pathology	NA	trajectory	trajectory	no dataset	prAD vs ABA trajectories along pseudotime	False
 green2024-C19	green2024	green2024		Microglia; Astrocytes; Oligodendrocytes	Mic.12; Mic.13; Ast.10; Oli.7	ad_pathology	up	trajectory	trajectory	no dataset	along prAD pseudotime	False
@@ -103,8 +101,6 @@ leng2021-C12	leng2021	leng2021	EC	Excitatory neurons	EC:Exc.s2 (RORB+)	ADlate_vs
 leng2021-C13	leng2021	leng2021	SFG	Excitatory neurons	SFG:Exc.s2; SFG:Exc.s4 (RORB+)	ADlate_vs_control	depleted	composition	composition_donor	ok	Braak 6 vs Braak 0	False
 leng2021-C14	leng2021	leng2021	EC;SFG	Excitatory neurons	SFG:Exc.s2/s4 ~ EC:Exc.s2/s4	within	exists	state_existence	state_signature	ok	within all donors (SFG vs EC subpopulations)	False
 leng2021-C15	leng2021	leng2021	EC;SFG	Excitatory neurons	Mathys:Exc.s4 (RORB-high)	AD_vs_control	depleted	composition	composition_donor	ok	AD vs control (males)	False
-leng2021-C16	leng2021	leng2021	EC	Excitatory neurons	RORB+ TBR1+ neurons	ADearly_vs_control+ADlate_vs_control	depleted	composition	composition_donor	ok	Braak 2-4 and Braak 5-6 vs Braak 0-1	False
-leng2021-C17	leng2021	leng2021	EC	Excitatory neurons	RORB+ TBR1+ neurons		enriched	pathology_association	not_testable	not_testable	RORB+ vs RORB- excitatory neurons (Braak 2-4 and 5-6)	False
 leng2021-C18	leng2021	leng2021	EC;SFG	Inhibitory neurons		ADlate_vs_control	NA	composition	composition_donor	ok	Braak 2 and Braak 6 vs Braak 0	True
 leng2021-C19	leng2021	leng2021	EC;SFG	Inhibitory neurons		sex	NA	composition	composition_donor	ok	AD vs control (males and females separately)	True
 leng2021-C20	leng2021	leng2021	EC	Microglia		ad_pathology	enriched	composition	composition_donor	ok	across Braak stages 0, 2, 6	False
@@ -181,9 +177,6 @@ sun2023-C04	sun2023	sun2023	PFC	Microglia	MG1 neuronal surveillance (high neurot
 sun2023-C05	sun2023	sun2023	PFC	Microglia	MG4 lipid-processing	ad_pathology	associated_pos	pathology_association	pathology_correlation	ok	within all donors (continuous pathology and cognition)	False
 sun2023-C06	sun2023	sun2023	PFC	Microglia	MG8 inflammatory II	ad_pathology	associated_pos	pathology_association	pathology_correlation	ok	within all donors (continuous pathology)	False
 sun2023-C07	sun2023	sun2023	PFC	Microglia	MG5 phagocytic	ad_pathology	associated_pos	pathology_association	pathology_correlation	ok	within all donors (continuous pathology)	False
-sun2023-C08	sun2023	sun2023	PFC	Microglia	P2RY12+ (homeostatic marker)	AD_vs_control	depleted	composition	composition_donor	ok	AD vs non-AD	False
-sun2023-C09	sun2023	sun2023	PFC	Microglia	MG4 lipid-processing (PPARG+)	AD_vs_control	enriched	composition	composition_donor	ok	AD vs non-AD	False
-sun2023-C10	sun2023	sun2023	PFC	Microglia	MG8 inflammatory II (FOXP1+LRRK2+)	AD_vs_control	enriched	composition	composition_donor	ok	AD vs non-AD	False
 sun2023-C11	sun2023	sun2023	AG;EC;MTG;PFC;hippocampus;thalamus	Microglia	MG3 ribosome biogenesis; MG4 lipid-processing; MG10 inflammatory III		NA	other	state_signature	no contrast	all donors (signature enrichment across states)	False
 sun2023-C12	sun2023	sun2023	PFC	Microglia	MG3 ribosome biogenesis	AD_vs_control	NA	composition	composition_donor	ok	AD (early and late) vs non-AD	True
 sun2023-C13	sun2023	sun2023	AG;EC;MTG;PFC;hippocampus;thalamus	Microglia	MG2 inflammatory I; MG8 inflammatory II; MG10 inflammatory III	within	NA	trajectory	trajectory	ok	within donors (AD subjects for RNAscope)	False

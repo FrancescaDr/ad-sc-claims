@@ -1,0 +1,217 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/sergiomarco25/ad-sc-claims/blob/main/claims/schema/experiment.schema.json",
+  "title": "Experiment",
+  "description": "An orthogonal experiment the authors ran to check one or more of their claims (schema 1.0.0). Shown with the claims, never rated. Field meanings: claims/SCHEMA.md.",
+  "version": "1.0.0",
+  "type": "object",
+  "required": [
+    "id",
+    "paper",
+    "claims",
+    "statement",
+    "quote",
+    "figure",
+    "assay",
+    "readout",
+    "targets",
+    "region",
+    "cell_type",
+    "comparison",
+    "direction",
+    "unit_of_analysis",
+    "tissue_source",
+    "result"
+  ],
+  "properties": {
+    "id": {
+      "description": "<paper_id>-E<nn>, numbered in order of appearance",
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-E[0-9]{2}$"
+    },
+    "paper": {
+      "description": "paper id (inventory/papers.tsv); the file name without .yaml",
+      "type": "string",
+      "minLength": 1
+    },
+    "claims": {
+      "description": "ids of the claims of this paper that the experiment checks (at least one)",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z][a-z0-9]*-C[0-9]{2}$"
+      },
+      "minItems": 1
+    },
+    "statement": {
+      "description": "what the experiment showed, in one sentence",
+      "type": "string",
+      "minLength": 1
+    },
+    "quote": {
+      "description": "verbatim from the paper, at most 40 words",
+      "type": "string",
+      "minLength": 1
+    },
+    "figure": {
+      "description": "panel(s), e.g. 'Fig. 1F'; supplementary as 'Fig. S5'",
+      "type": "string",
+      "minLength": 1
+    },
+    "figure_url": {
+      "description": "DOI, or the PMC figure page if one exists; figures are linked, never copied",
+      "type": "string"
+    },
+    "assay": {
+      "description": "the experiment's method",
+      "type": "string",
+      "enum": [
+        "RNAscope",
+        "HiPlex RNAscope",
+        "smFISH",
+        "IHC",
+        "IF",
+        "multiplex IF",
+        "RT-qPCR",
+        "western blot",
+        "ELISA",
+        "flow cytometry",
+        "iPSC",
+        "organoid",
+        "mouse model",
+        "other"
+      ]
+    },
+    "readout": {
+      "description": "what was measured: mRNA or protein",
+      "type": "string",
+      "enum": [
+        "mRNA",
+        "protein"
+      ]
+    },
+    "targets": {
+      "description": "official gene symbols of what was measured (protein and antibody names mapped through claims/vocab/target_aliases.tsv)",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "counterstain": {
+      "description": "gene symbols of markers used to gate cells, e.g. a cell-type marker",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "marker_check": {
+      "description": "an experiment that checked the marker itself, e.g. its specificity",
+      "type": "string"
+    },
+    "region": {
+      "description": "region(s) or tissue(s), as in claims",
+      "type": "string",
+      "pattern": "^(PFC|DLPFC|SFG|MTG|EC|hippocampus|AG|thalamus|occipital|multiple)(\\s*[;,]\\s*(PFC|DLPFC|SFG|MTG|EC|hippocampus|AG|thalamus|occipital|multiple))*$"
+    },
+    "cell_type": {
+      "description": "broad cell class(es), as in claims",
+      "type": "string",
+      "pattern": "^(Excitatory\\ neurons|Inhibitory\\ neurons|Neurons\\ \\(other\\)|Astrocytes|Microglia|Oligodendrocytes|OPCs|Endothelial|Pericytes|Fibroblasts|T\\ cells|Immune\\ \\(other\\)|All)(\\s*[;,]\\s*(Excitatory\\ neurons|Inhibitory\\ neurons|Neurons\\ \\(other\\)|Astrocytes|Microglia|Oligodendrocytes|OPCs|Endothelial|Pericytes|Fibroblasts|T\\ cells|Immune\\ \\(other\\)|All))*$"
+    },
+    "cell_state": {
+      "description": "named subpopulation, as in claims",
+      "type": "string"
+    },
+    "comparison": {
+      "description": "groups compared, as in claims; 'none' without a group contrast",
+      "type": "string",
+      "minLength": 1
+    },
+    "direction": {
+      "description": "direction found, as in claims; NA when comparison is none",
+      "type": "string",
+      "enum": [
+        "up",
+        "down",
+        "enriched",
+        "depleted",
+        "exists",
+        "associated_pos",
+        "associated_neg",
+        "NA"
+      ]
+    },
+    "n_case": {
+      "description": "donors in the case group",
+      "type": [
+        "integer",
+        "string"
+      ]
+    },
+    "n_ref": {
+      "description": "donors in the reference group",
+      "type": [
+        "integer",
+        "string"
+      ]
+    },
+    "n_units": {
+      "description": "cells, ROIs or images, if reported",
+      "type": [
+        "integer",
+        "string"
+      ]
+    },
+    "unit_of_analysis": {
+      "description": "what the authors' test treated as independent",
+      "type": "string",
+      "enum": [
+        "donors",
+        "cells",
+        "ROIs",
+        "images",
+        "unclear"
+      ]
+    },
+    "tissue_source": {
+      "description": "whose tissue: the sequenced donors, their cohort, an independent cohort, or unknown",
+      "type": "string",
+      "enum": [
+        "same_donors",
+        "same_cohort",
+        "independent_cohort",
+        "unknown"
+      ]
+    },
+    "result": {
+      "description": "confirms (significant, same direction), direction_only (same direction, no or failed test), not_significant, contradicts, no_contrast",
+      "type": "string",
+      "enum": [
+        "confirms",
+        "direction_only",
+        "not_significant",
+        "contradicts",
+        "no_contrast"
+      ]
+    },
+    "reported_stat": {
+      "description": "test, statistic and P, as reported",
+      "type": "string"
+    },
+    "former_claim_id": {
+      "description": "the claim id this record replaced, if it was converted from a claim",
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-C[0-9]{2}$"
+    },
+    "notes": {
+      "description": "caveats: legend and text disagree, unclear units, small n, a comparison other than the claim's ('comparison differs: ...')",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

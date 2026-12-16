@@ -1,0 +1,9 @@
+alias	symbol	note
+IBA1	AIF1	microglia and macrophage marker (protein name)
+NeuN	RBFOX3	neuronal nuclei marker (protein name)
+AT8	MAPT	antibody: tau phosphorylated at S202/T205
+CP13	MAPT	antibody: tau phosphorylated at S202
+6E10	APP	antibody: amyloid-beta residues 1-16 (APP)
+PHF1	MAPT	antibody: tau phosphorylated at S396/S404
+NGFRAP1	BEX3	old symbol used as primer name
+MHC class II (CR3/43)	HLA-DRB1	antibody against HLA-DP, DQ and DR; mapped to the Mic1 marker it covers

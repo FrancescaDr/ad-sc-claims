@@ -1,0 +1,93 @@
+# Experiments of Green et al. 2024 (Nature, doi 10.1038/s41586-024-07871-6, PMC11877878): the in situ experiments the
+# authors ran to check their snRNA-seq claims. Shown with the claims, never rated. Format: claims/SCHEMA.md "Experiments".
+- id: green2024-E01
+  paper: green2024
+  claims: [green2024-C14]
+  statement: By RNAscope with IBA1 immunofluorescence in DLPFC of 15 independent donors, IBA1+ cells with high CPM (Mic.12 marker) were separate from IBA1+ cells with high TPRG1 (Mic.13 marker), matching the snRNA-seq marker distributions.
+  quote: we found that DAPI+IBA1+ cells expressing high levels of the Mic.12 marker CPM are distinct from those with high expression of the Mic.13 marker TPRG1
+  figure: Fig. 4d-e; Extended Data Fig. 7c-d
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11877878/figure/F4/
+  assay: RNAscope
+  readout: mRNA
+  targets: [CPM, TPRG1, MRC1]
+  counterstain: [AIF1]
+  region: DLPFC
+  cell_type: Microglia
+  cell_state: Mic.12 (CPM-high); Mic.13 (TPRG1-high); macrophages (MRC1-high)
+  comparison: none
+  direction: NA
+  n_case: 15
+  n_units: 27,892 images (Fig. 4d legend)
+  unit_of_analysis: cells
+  tissue_source: independent_cohort
+  result: no_contrast
+  reported_stat: no test; bivariate CPM-TPRG1 dot distributions of IBA1+ cells in smFISH against snRNA-seq (Fig. 4e, Extended Data Fig. 7d)
+  notes: 'The paper calls the assay smFISH; it used the RNAscope Multiplex Fluorescent v2 kit with IBA1 (AIF1) co-detection. 15 New York Brain Bank donors of all diagnoses (8 AD, 1 MCI, 6 non-impaired), no group contrast; n_case counts all of them. Cells were assigned to states by thresholds on dot counts that are mutually exclusive for CPM and TPRG1 (Mic.13 TPRG1 > 5; Mic.12 TPRG1 < 2 and CPM > 5), so the separation is shown by the dot distributions, not tested. The Fig. 4d legend counts 27,892 images; the Methods say about 30 images per donor. MRC1 marks macrophages and was used to exclude them.'
+- id: green2024-E02
+  paper: green2024
+  claims: [green2024-C01]
+  statement: In DLPFC of 15 independent donors, the proportion of CPM+ IBA1+ cells (Mic.12) measured by RNAscope rose with AT8 tau-tangle load measured on a sister section.
+  quote: we found that it was associated with the proportion of Mic.12 (CPM+IBA1+ cells; t = 3.2, P = 0.0066)
+  figure: Fig. 4f
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11877878/figure/F4/
+  assay: RNAscope
+  readout: mRNA
+  targets: [CPM]
+  counterstain: [AIF1]
+  region: DLPFC
+  cell_type: Microglia
+  cell_state: Mic.12 (CPM+)
+  comparison: association with AT8 tau-tangle load (continuous)
+  direction: associated_pos
+  n_case: 15
+  unit_of_analysis: donors
+  tissue_source: independent_cohort
+  result: confirms
+  reported_stat: linear regression of RNAscope Mic.12 proportion on AT8 area, t = 3.2, P = 0.0066 (n = 15)
+  former_claim_id: green2024-C15
+  notes: 'green2024-C15 covered Mic.12 and Mic.13 together; it is split into this record (Mic.12, linked to green2024-C01) and green2024-E03 (Mic.13, linked to green2024-C02) because each state has its own statistic and its own snRNA-seq claim. Tests the tau part of green2024-C01 only; amyloid was not measured. Continuous association across 15 New York Brain Bank donors (8 AD, 1 MCI, 6 non-impaired); n_case counts all of them. AT8 (MAPT) immunohistochemistry was done on a sister section and quantified as area occupied. Covariates and multiple-testing correction are not stated. Proportions are of IBA1+ cells and small (at most about 0.7%, read from Fig. 4f).'
+- id: green2024-E03
+  paper: green2024
+  claims: [green2024-C02]
+  statement: In DLPFC of 15 independent donors, the proportion of TPRG1+ IBA1+ cells (Mic.13) measured by RNAscope rose with AT8 tau-tangle load measured on a sister section.
+  quote: Mic.13 (TPRG1+IBA1+ cells; t = 2.8, P = 0.014) (Fig. 4f and Methods), consistent with our transcriptomic results (Fig. 3)
+  figure: Fig. 4f
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11877878/figure/F4/
+  assay: RNAscope
+  readout: mRNA
+  targets: [TPRG1]
+  counterstain: [AIF1]
+  region: DLPFC
+  cell_type: Microglia
+  cell_state: Mic.13 (TPRG1+)
+  comparison: association with AT8 tau-tangle load (continuous)
+  direction: associated_pos
+  n_case: 15
+  unit_of_analysis: donors
+  tissue_source: independent_cohort
+  result: confirms
+  reported_stat: linear regression of RNAscope Mic.13 proportion on AT8 area, t = 2.8, P = 0.014 (n = 15)
+  notes: 'Split from green2024-C15 together with green2024-E02, which carries the former claim id. Tests the tau part of green2024-C02 only; amyloid and cognitive decline were not measured. Continuous association across 15 New York Brain Bank donors (8 AD, 1 MCI, 6 non-impaired); n_case counts all of them. AT8 (MAPT) immunohistochemistry on a sister section, quantified as area occupied. Covariates and multiple-testing correction are not stated. Proportions are of IBA1+ cells and small (at most about 0.25%); two non-impaired donors have higher Mic.13 proportions than most AD donors (read from Fig. 4f).'
+- id: green2024-E04
+  paper: green2024
+  claims: [green2024-C14]
+  statement: The text reports that, in the same RNAscope and IBA1 images, CPM+ (Mic.12) and TPRG1+ (Mic.13) IBA1+ cells had lower compactness than all other microglia and only Mic.12 cells had higher eccentricity, so the two states differed in one shape measure.
+  quote: We observed significantly reduced compactness—a measure of cell membrane ramification—among both the Mic.12 and Mic.13 subpopulations compared with all other microglia
+  figure: Fig. 4g
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11877878/figure/F4/
+  assay: RNAscope
+  readout: protein
+  targets: [AIF1]
+  counterstain: [CPM, TPRG1, MRC1]
+  region: DLPFC
+  cell_type: Microglia
+  cell_state: Mic.12 (CPM+); Mic.13 (TPRG1+)
+  comparison: none
+  direction: NA
+  n_case: 15
+  unit_of_analysis: unclear
+  tissue_source: independent_cohort
+  result: no_contrast
+  reported_stat: 'CellProfiler shape measures of IBA1+DAPI+ cells: compactness, Mic.12 and Mic.13 vs all other microglia FDR < 1e-4; eccentricity, Mic.12 FDR < 0.05, Mic.13 not significant (Fig. 4g)'
+  former_claim_id: green2024-C16
+  notes: 'Converted from claim green2024-C16 (imaging only); linked to green2024-C14 (Mic.12 and Mic.13 are distinct states). A cell-type contrast (Mic.12 or Mic.13 vs other microglia) cannot confirm a state_existence claim, so the record is no_contrast and the contrast is kept in statement and reported_stat. Shape was measured on the IBA1 (AIF1) immunofluorescence outline; CPM, TPRG1 and MRC1 dots assign the states, so readout is recorded as protein. Legend and figure disagree with the text on sign: the text says reduced compactness, but Fig. 4g shows positive t (purple, scale to +40) for Mic.12 and Mic.13 and negative t for other microglia; the eccentricity and Fig. 4h scales put purple at negative t although the text calls those associations positive. The legend describes the test as an association of RNAscope proportions with morphology, the text as a comparison of cells; the Methods give no test, so the unit is unclear (t of about 40 suggests cells). Values read from the figure.'

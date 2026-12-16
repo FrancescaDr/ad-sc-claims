@@ -1,0 +1,591 @@
+- id: green2024-E01
+  paper: green2024
+  claims:
+  - green2024-C14
+  statement: By RNAscope with IBA1 immunofluorescence in DLPFC of 15 independent donors, IBA1+ cells with high CPM (Mic.12
+    marker) were separate from IBA1+ cells with high TPRG1 (Mic.13 marker), matching the snRNA-seq marker distributions.
+  quote: we found that DAPI+IBA1+ cells expressing high levels of the Mic.12 marker CPM are distinct from those with high
+    expression of the Mic.13 marker TPRG1
+  figure: Fig. 4d-e; Extended Data Fig. 7c-d
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11877878/figure/F4/
+  assay: RNAscope
+  readout: mRNA
+  targets:
+  - CPM
+  - TPRG1
+  - MRC1
+  counterstain:
+  - AIF1
+  region: DLPFC
+  cell_type: Microglia
+  cell_state: Mic.12 (CPM-high); Mic.13 (TPRG1-high); macrophages (MRC1-high)
+  comparison: none
+  direction: NA
+  n_case: 15
+  n_units: 27,892 images (Fig. 4d legend)
+  unit_of_analysis: cells
+  tissue_source: independent_cohort
+  result: no_contrast
+  reported_stat: no test; bivariate CPM-TPRG1 dot distributions of IBA1+ cells in smFISH against snRNA-seq (Fig. 4e, Extended
+    Data Fig. 7d)
+  notes: The paper calls the assay smFISH; it used the RNAscope Multiplex Fluorescent v2 kit with IBA1 (AIF1) co-detection.
+    15 New York Brain Bank donors of all diagnoses (8 AD, 1 MCI, 6 non-impaired), no group contrast; n_case counts all of
+    them. Cells were assigned to states by thresholds on dot counts that are mutually exclusive for CPM and TPRG1 (Mic.13
+    TPRG1 > 5; Mic.12 TPRG1 < 2 and CPM > 5), so the separation is shown by the dot distributions, not tested. The Fig. 4d
+    legend counts 27,892 images; the Methods say about 30 images per donor. MRC1 marks macrophages and was used to exclude
+    them.
+- id: green2024-E02
+  paper: green2024
+  claims:
+  - green2024-C01
+  statement: In DLPFC of 15 independent donors, the proportion of CPM+ IBA1+ cells (Mic.12) measured by RNAscope rose with
+    AT8 tau-tangle load measured on a sister section.
+  quote: we found that it was associated with the proportion of Mic.12 (CPM+IBA1+ cells; t = 3.2, P = 0.0066)
+  figure: Fig. 4f
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11877878/figure/F4/
+  assay: RNAscope
+  readout: mRNA
+  targets:
+  - CPM
+  counterstain:
+  - AIF1
+  region: DLPFC
+  cell_type: Microglia
+  cell_state: Mic.12 (CPM+)
+  comparison: association with AT8 tau-tangle load (continuous)
+  direction: associated_pos
+  n_case: 15
+  unit_of_analysis: donors
+  tissue_source: independent_cohort
+  result: confirms
+  reported_stat: linear regression of RNAscope Mic.12 proportion on AT8 area, t = 3.2, P = 0.0066 (n = 15)
+  former_claim_id: green2024-C15
+  notes: green2024-C15 covered Mic.12 and Mic.13 together; it is split into this record (Mic.12, linked to green2024-C01)
+    and green2024-E03 (Mic.13, linked to green2024-C02) because each state has its own statistic and its own snRNA-seq claim.
+    Tests the tau part of green2024-C01 only; amyloid was not measured. Continuous association across 15 New York Brain Bank
+    donors (8 AD, 1 MCI, 6 non-impaired); n_case counts all of them. AT8 (MAPT) immunohistochemistry was done on a sister
+    section and quantified as area occupied. Covariates and multiple-testing correction are not stated. Proportions are of
+    IBA1+ cells and small (at most about 0.7%, read from Fig. 4f).
+- id: green2024-E03
+  paper: green2024
+  claims:
+  - green2024-C02
+  statement: In DLPFC of 15 independent donors, the proportion of TPRG1+ IBA1+ cells (Mic.13) measured by RNAscope rose with
+    AT8 tau-tangle load measured on a sister section.
+  quote: Mic.13 (TPRG1+IBA1+ cells; t = 2.8, P = 0.014) (Fig. 4f and Methods), consistent with our transcriptomic results
+    (Fig. 3)
+  figure: Fig. 4f
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11877878/figure/F4/
+  assay: RNAscope
+  readout: mRNA
+  targets:
+  - TPRG1
+  counterstain:
+  - AIF1
+  region: DLPFC
+  cell_type: Microglia
+  cell_state: Mic.13 (TPRG1+)
+  comparison: association with AT8 tau-tangle load (continuous)
+  direction: associated_pos
+  n_case: 15
+  unit_of_analysis: donors
+  tissue_source: independent_cohort
+  result: confirms
+  reported_stat: linear regression of RNAscope Mic.13 proportion on AT8 area, t = 2.8, P = 0.014 (n = 15)
+  notes: Split from green2024-C15 together with green2024-E02, which carries the former claim id. Tests the tau part of green2024-C02
+    only; amyloid and cognitive decline were not measured. Continuous association across 15 New York Brain Bank donors (8
+    AD, 1 MCI, 6 non-impaired); n_case counts all of them. AT8 (MAPT) immunohistochemistry on a sister section, quantified
+    as area occupied. Covariates and multiple-testing correction are not stated. Proportions are of IBA1+ cells and small
+    (at most about 0.25%); two non-impaired donors have higher Mic.13 proportions than most AD donors (read from Fig. 4f).
+- id: green2024-E04
+  paper: green2024
+  claims:
+  - green2024-C14
+  statement: The text reports that, in the same RNAscope and IBA1 images, CPM+ (Mic.12) and TPRG1+ (Mic.13) IBA1+ cells had
+    lower compactness than all other microglia and only Mic.12 cells had higher eccentricity, so the two states differed in
+    one shape measure.
+  quote: We observed significantly reduced compactness—a measure of cell membrane ramification—among both the Mic.12 and Mic.13
+    subpopulations compared with all other microglia
+  figure: Fig. 4g
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11877878/figure/F4/
+  assay: RNAscope
+  readout: protein
+  targets:
+  - AIF1
+  counterstain:
+  - CPM
+  - TPRG1
+  - MRC1
+  region: DLPFC
+  cell_type: Microglia
+  cell_state: Mic.12 (CPM+); Mic.13 (TPRG1+)
+  comparison: none
+  direction: NA
+  n_case: 15
+  unit_of_analysis: unclear
+  tissue_source: independent_cohort
+  result: no_contrast
+  reported_stat: 'CellProfiler shape measures of IBA1+DAPI+ cells: compactness, Mic.12 and Mic.13 vs all other microglia FDR
+    < 1e-4; eccentricity, Mic.12 FDR < 0.05, Mic.13 not significant (Fig. 4g)'
+  former_claim_id: green2024-C16
+  notes: 'Converted from claim green2024-C16 (imaging only); linked to green2024-C14 (Mic.12 and Mic.13 are distinct states).
+    A cell-type contrast (Mic.12 or Mic.13 vs other microglia) cannot confirm a state_existence claim, so the record is no_contrast
+    and the contrast is kept in statement and reported_stat. Shape was measured on the IBA1 (AIF1) immunofluorescence outline;
+    CPM, TPRG1 and MRC1 dots assign the states, so readout is recorded as protein. Legend and figure disagree with the text
+    on sign: the text says reduced compactness, but Fig. 4g shows positive t (purple, scale to +40) for Mic.12 and Mic.13
+    and negative t for other microglia; the eccentricity and Fig. 4h scales put purple at negative t although the text calls
+    those associations positive. The legend describes the test as an association of RNAscope proportions with morphology,
+    the text as a comparison of cells; the Methods give no test, so the unit is unclear (t of about 40 suggests cells). Values
+    read from the figure.'
+- id: leng2021-E01
+  paper: leng2021
+  claims:
+  - leng2021-C01
+  statement: By multiplex immunofluorescence of the superficial layers of the caudal EC, the proportion of TBR1+ excitatory
+    neurons among all cells was lower at Braak stages 2-4 and 5-6 than at Braak stages 0-1, with no significant difference
+    shown.
+  quote: Proportion of TBR1+ cells among all cells (d) or proportion of RORB+ cells among TBR1+ cells (e) averaged across
+    ROIs for each individual across groups of Braak stages
+  figure: Fig. 3d
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7854528/figure/F3/
+  assay: multiplex IF
+  readout: protein
+  targets:
+  - TBR1
+  region: EC
+  cell_type: Excitatory neurons
+  cell_state: TBR1+ neurons, EC layers I-III
+  comparison: Braak 2-4 and Braak 5-6 vs Braak 0-1
+  direction: depleted
+  n_case: '20 (Braak 2-4: 12; Braak 5-6: 8)'
+  n_ref: 6
+  n_units: 4 ROIs (500 x 500 um) per donor
+  unit_of_analysis: donors
+  tissue_source: independent_cohort
+  result: direction_only
+  reported_stat: beta regression on per-donor proportions, no multiple-testing adjustment; no P value shown in Fig. 3d (Fig.
+    3e shows P values for its significant contrasts)
+  notes: 'Comparison differs: Braak 2-4 (12 donors) and Braak 5-6 (8 donors) vs Braak 0-1 (6 donors) here; Braak 2 and Braak
+    6 vs Braak 0 (3/4/3 donors) in leng2021-C01. Direction and the lack of significance were read from the figure: group means
+    about 0.64, 0.59 and 0.50, and no P value over the panel; the text does not report this panel. Counts are restricted to
+    layers I-III (above dissecans-1), while the snRNA-seq claim covers the whole EC sample. 5 of the 26 donors (cases 5-9,
+    Table 1) were also sequenced, 3 in Braak 2-4 and 2 in Braak 5-6; none of the Braak 0-1 donors was. The cohort includes
+    females and APOE e4 carriers.'
+- id: leng2021-E02
+  paper: leng2021
+  claims:
+  - leng2021-C03
+  - leng2021-C04
+  statement: By multiplex immunofluorescence of the superficial layers of the caudal EC, the proportion of RORB+ neurons among
+    TBR1+ excitatory neurons was lower at Braak stages 2-4 and 5-6 than at Braak stages 0-1, with no further drop from 2-4
+    to 5-6.
+  quote: We observed a substantial reduction in the proportion of RORB+ neurons among excitatory neurons in Braak stages 2–4
+    and 5–6 compared to Braak stages 0–1
+  figure: Fig. 3e
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7854528/figure/F3/
+  assay: multiplex IF
+  readout: protein
+  targets:
+  - RORB
+  counterstain:
+  - TBR1
+  region: EC
+  cell_type: Excitatory neurons
+  cell_state: RORB+ TBR1+ neurons (EC:Exc.s2 and EC:Exc.s4 marker), EC layers I-III
+  comparison: Braak 2-4 and Braak 5-6 vs Braak 0-1
+  direction: depleted
+  n_case: '20 (Braak 2-4: 12; Braak 5-6: 8)'
+  n_ref: 6
+  n_units: 4 ROIs (500 x 500 um) per donor
+  unit_of_analysis: donors
+  tissue_source: independent_cohort
+  result: confirms
+  reported_stat: beta regression on per-donor proportions, no multiple-testing adjustment; Braak 2-4 vs 0-1 P = 0.0004; Braak
+    5-6 vs 0-1 P = 0.002 (Fig. 3e)
+  former_claim_id: leng2021-C16
+  notes: 'Comparison differs: the immunofluorescence groups Braak 2-4 (12 donors) and Braak 5-6 (8 donors) vs Braak 0-1 (6
+    donors); the snRNA-seq claims leng2021-C03 and C04 compare Braak 2 with Braak 0 (4 vs 3 donors). Both contrasts are significant,
+    and the group means (about 0.83, 0.55 and 0.55, read from the figure) show no further drop at Braak 5-6, as C03 states
+    for Braak 6. The P values appear only in the figure. RORB protein marks EC:Exc.s2 and EC:Exc.s4 together, so the two subpopulations
+    are not separated. Counts are restricted to layers I-III (above dissecans-1), quantified blinded to diagnosis. 5 of the
+    26 donors (cases 5-9, Table 1) were also sequenced, 3 in Braak 2-4 and 2 in Braak 5-6; none of the Braak 0-1 donors was.
+    The cohort includes females and APOE e4 carriers, while all sequenced donors are male APOE e3/e3. In a subset of 10 donors,
+    CP13 phospho-tau inclusions were more frequent in RORB+ than in RORB- TBR1+ neurons (Fig. 3f-g; Fisher tests on pooled
+    cells, Braak 2-4 P = 0.001, Braak 5-6 P = 2 x 10^-16); this was claim leng2021-C17, which no sequencing claim states,
+    so it has no record of its own.'
+- id: mathys2019-E01
+  paper: mathys2019
+  claims:
+  - mathys2019-C01
+  statement: By RT-qPCR in FACS-sorted NeuN+ nuclei from prefrontal cortex, the neuronal DEGs BEX1, STMN1 and NGFRAP1 were
+    expressed at lower levels in AD-pathology than in no-pathology individuals.
+  quote: Quantitative reverse transcription PCR (RT-qPCR) in NeuN-positive nuclei isolated by fluorescence-activated cell
+    sorting corroborated significant differential expression for five of the six genes tested, including up- and down-regulated
+    genes
+  figure: Fig. 1c
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6865822/figure/F1/
+  assay: RT-qPCR
+  readout: mRNA
+  targets:
+  - BEX1
+  - STMN1
+  - BEX3
+  counterstain:
+  - RBFOX3
+  region: PFC
+  cell_type: Excitatory neurons; Inhibitory neurons
+  cell_state: NeuN+ nuclei (FACS)
+  comparison: AD-pathology vs no-pathology
+  direction: down
+  n_case: 8
+  n_ref: 8
+  unit_of_analysis: donors
+  tissue_source: unknown
+  result: confirms
+  reported_stat: 'Student''s two-tailed t-test per gene, read from Fig. 1c: BEX1 * (P < 0.05), STMN1 ** (P < 0.01), NGFRAP1
+    *** (P < 0.001); normalised to RPL13'
+  notes: Significance per gene read from the figure; the text says only that five of six genes were corroborated. Checks three
+    downregulated neuronal DEGs, not the share of downregulated DEGs (75% in Ex, 95% in In) that mathys2019-C01 states. NeuN+
+    nuclei pool excitatory and inhibitory neurons. The same panel tested MTRNR2L8 (up, **) and DHFR (up, ns; the one gene
+    not corroborated); no claim states either gene. NGFRAP1 (paper name) recorded as BEX3; NeuN gate recorded as RBFOX3. One
+    point per donor is plotted. Methods do not name the tissue source.
+- id: mathys2019-E02
+  paper: mathys2019
+  claims:
+  - mathys2019-C06
+  statement: By RT-qPCR in FACS-sorted NeuN+ nuclei from prefrontal cortex, LINGO1 was expressed at higher levels in AD-pathology
+    than in no-pathology individuals.
+  quote: RT-qPCR validation. snRNA-seq differential scores for Ex and In DEGs (z-score, Poisson mixed-model) (left) and qPCR
+    validation (right), FACS-sorted NeuN-positive nuclei (no-pathology n=8, pathology n=8 individuals)
+  figure: Fig. 1c
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6865822/figure/F1/
+  assay: RT-qPCR
+  readout: mRNA
+  targets:
+  - LINGO1
+  counterstain:
+  - RBFOX3
+  region: PFC
+  cell_type: Excitatory neurons; Inhibitory neurons
+  cell_state: NeuN+ nuclei (FACS)
+  comparison: AD-pathology vs no-pathology
+  direction: up
+  n_case: 8
+  n_ref: 8
+  unit_of_analysis: donors
+  tissue_source: unknown
+  result: confirms
+  reported_stat: Student's two-tailed t-test, LINGO1 * (P < 0.05), read from Fig. 1c; normalised to RPL13
+  notes: 'Significance read from the figure. Tests only the neuronal part of mathys2019-C06: NeuN+ nuclei pool excitatory
+    and inhibitory neurons, and oligodendrocytes were not tested. NeuN gate recorded as RBFOX3. One point per donor is plotted.
+    Methods do not name the tissue source.'
+- id: mathys2019-E03
+  paper: mathys2019
+  claims:
+  - mathys2019-C08
+  statement: By RNAscope in Brodmann area 10 grey matter, a smaller fraction of SLC17A7+ excitatory neurons had detectable
+    NTNG1 in AD-pathology than in no-pathology individuals.
+  quote: RNA in situ hybridization revealed significantly fewer Ex, marked by expression of SLC17A7, with detectable NTNG1
+    expression in brain sections from AD-pathology individuals, compared to no-pathology individuals
+  figure: Extended Data Fig. 4b
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6865822/figure/F8/
+  assay: RNAscope
+  readout: mRNA
+  targets:
+  - NTNG1
+  counterstain:
+  - SLC17A7
+  region: PFC
+  cell_type: Excitatory neurons
+  cell_state: SLC17A7+ neurons
+  comparison: AD-pathology vs no-pathology
+  direction: down
+  n_case: 4
+  n_ref: 4
+  n_units: 5-6 images per donor
+  unit_of_analysis: donors
+  tissue_source: unknown
+  result: confirms
+  reported_stat: Student's two-tailed t-test, P = 0.047; mean ± s.e.m.
+  notes: Methods call the groups four low-amyloid and four high-amyloid individuals; the text and legend call them no-pathology
+    and AD-pathology, the snRNA-seq groups, which were selected on amyloid. About 33% vs 8% of SLC17A7+ cells were NTNG1+,
+    read from the figure. Four points per group are plotted, so the test is read as on donors. Chromogenic duplex RNAscope,
+    counted manually by a blinded researcher. Methods do not name the tissue source.
+- id: mathys2019-E04
+  paper: mathys2019
+  claims:
+  - mathys2019-C20
+  statement: Immunohistochemistry of Brodmann area 10 white matter showed more OLIG2+ oligodendrocyte-lineage cells with high
+    CRYAB in an AD-pathology individual than in a no-pathology individual.
+  quote: Immunohistochemistry confirmed that subsets of oligodendrocyte lineage cells (Oli and Opc) express high levels of
+    CRYAB or QDPR in the white matter of AD-pathology individuals
+  figure: Fig. 3g; Extended Data Fig. 9a
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6865822/figure/F3/
+  assay: IHC
+  readout: protein
+  targets:
+  - CRYAB
+  counterstain:
+  - OLIG2
+  region: PFC
+  cell_type: Oligodendrocytes; OPCs
+  cell_state: Oli0 (CRYAB-high)
+  comparison: AD-pathology vs no-pathology
+  direction: enriched
+  n_case: 1
+  n_ref: 1
+  unit_of_analysis: images
+  tissue_source: unknown
+  result: direction_only
+  reported_stat: none; representative images without quantification, experiment performed once
+  notes: 'Qualitative: one donor per group; the direction is read from the images. White matter of BA10, while the snRNA-seq
+    sampled cortex; region coded PFC. OLIG2 marks oligodendrocytes and OPCs, so the stained cells are not limited to Oli0.
+    Fluorescent IHC with tyramide signal amplification. Methods do not name the tissue source.'
+- id: mathys2019-E05
+  paper: mathys2019
+  claims:
+  - mathys2019-C20
+  statement: Immunohistochemistry of Brodmann area 10 white matter showed more OLIG2+ oligodendrocyte-lineage cells with high
+    QDPR in an AD-pathology individual than in a no-pathology individual.
+  quote: Immunohistochemistry with anti-OLIG2 (red) and anti-QDPR (green) antibodies in the white matter of Brodmann area
+    10 of a no-pathology and a pathology individual
+  figure: Fig. 3h; Extended Data Fig. 9b
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6865822/figure/F3/
+  assay: IHC
+  readout: protein
+  targets:
+  - QDPR
+  counterstain:
+  - OLIG2
+  region: PFC
+  cell_type: Oligodendrocytes; OPCs
+  cell_state: Oli0 (QDPR-high)
+  comparison: AD-pathology vs no-pathology
+  direction: enriched
+  n_case: 1
+  n_ref: 1
+  unit_of_analysis: images
+  tissue_source: unknown
+  result: direction_only
+  reported_stat: none; representative images without quantification, experiment performed once
+  notes: 'Qualitative: one donor per group; the direction is read from the images. White matter of BA10, while the snRNA-seq
+    sampled cortex; region coded PFC. OLIG2 marks oligodendrocytes and OPCs, so the stained cells are not limited to Oli0.
+    Fluorescent IHC with tyramide signal amplification. Methods do not name the tissue source.'
+- id: mathys2019-E06
+  paper: mathys2019
+  claims:
+  - mathys2019-C21
+  statement: Immunohistochemistry of Brodmann area 10 white matter showed IBA1+ microglia with high MHC class II in an AD-pathology
+    individual and little MHC class II signal in a no-pathology individual.
+  quote: Immunohistochemistry confirmed the presence of a Mic subpopulation expressing high levels of MHC class II in samples
+    from AD-pathology individuals
+  figure: Extended Data Fig. 9c
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6865822/figure/F13/
+  assay: IHC
+  readout: protein
+  targets:
+  - HLA-DRB1
+  counterstain:
+  - AIF1
+  region: PFC
+  cell_type: Microglia
+  cell_state: Mic1 (MHC class II-high)
+  comparison: AD-pathology vs no-pathology
+  direction: enriched
+  n_case: 1
+  n_ref: 1
+  unit_of_analysis: images
+  tissue_source: unknown
+  result: direction_only
+  reported_stat: none; representative images without quantification, experiment performed once
+  notes: 'Qualitative: one donor per group; the direction is read from the images. The antibody (clone CR3/43) detects HLA-DP,
+    DQ and DR; recorded as HLA-DRB1, the Mic1 marker it covers. IBA1 counterstain recorded as AIF1. The legend places the
+    images in BA10 white matter, the text says only "samples from AD-pathology individuals"; region coded PFC. Methods do
+    not name the tissue source.'
+- id: sun2023-E01
+  paper: sun2023
+  claims:
+  - sun2023-C18
+  statement: By RNAscope in prefrontal cortex, AD individuals had a lower fraction of P2RY12-expressing microglial nuclei
+    than non-AD individuals.
+  quote: We performed RNAscope for P2RY12 in 4 AD and 4 non-AD individuals and found AD subjects had relatively lower fractions
+    of P2RY12-expressing nuclei
+  figure: Fig. 1E
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10644954/figure/F1/
+  assay: RNAscope
+  readout: mRNA
+  targets:
+  - P2RY12
+  marker_check: 'Fig. 1D, Fig. S3: IBA1 (AIF1) and P2RY12 immunostaining; nearly all parenchymal IBA1+ cells were P2RY12+,
+    so P2RY12 was used as the microglial marker. The text says 8 AD subjects; the Fig. S3 legend says 8 subjects spanning
+    non-AD, early AD and late AD.'
+  region: PFC
+  cell_type: Microglia
+  cell_state: P2RY12+ (homeostatic marker)
+  comparison: AD vs non-AD
+  direction: depleted
+  n_case: 4
+  n_ref: 4
+  n_units: 91-149 cells per group
+  unit_of_analysis: unclear
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: 'Student''s t-test, ** in Fig. 1E (legend: ** P < 0.01)'
+  former_claim_id: sun2023-C08
+  notes: 'Comparison differs: all AD (4 donors) vs non-AD here, early AD vs non-AD in sun2023-C18. A lower fraction of P2RY12+
+    nuclei cannot tell lower P2RY12 expression from fewer homeostatic microglia; it does not test sun2023-C25 (MG0 share unchanged).
+    Significance read from the figure (** over Fig. 1E); the text says only "relatively lower". Donor averages are plotted,
+    the legend counts cells per group. ROSMAP tissue; whether these donors were sequenced is not stated.'
+- id: sun2023-E02
+  paper: sun2023
+  claims:
+  - sun2023-C02
+  statement: By RNAscope in prefrontal cortex, PPARG+P2RY12+ microglia (marking the lipid-processing MG4 state) made up a
+    larger fraction of cells in AD individuals than in controls.
+  quote: We found a significant increase in the fraction of PPARG+P2RY12+ cells in AD subjects relative to controls
+  figure: Fig. 1F
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10644954/figure/F1/
+  assay: RNAscope
+  readout: mRNA
+  targets:
+  - PPARG
+  counterstain:
+  - P2RY12
+  region: PFC
+  cell_type: Microglia
+  cell_state: MG4 lipid-processing (PPARG+)
+  comparison: AD vs non-AD
+  direction: enriched
+  n_case: 4
+  n_ref: 4
+  n_units: 91-149 cells per group
+  unit_of_analysis: unclear
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: 'Student''s t-test, * in Fig. 1F (legend: ** P < 0.01 for panels E-G)'
+  former_claim_id: sun2023-C09
+  notes: Fig. 1F marks * while the legend names only ** P < 0.01; the panel is read as significant at P < 0.05. Donor averages
+    are plotted, the legend counts cells per group. ROSMAP tissue.
+- id: sun2023-E03
+  paper: sun2023
+  claims:
+  - sun2023-C03
+  statement: By RNAscope in prefrontal cortex, FOXP1+LRRK2+ microglia (marking the inflammatory MG8 state) made up a larger
+    fraction of P2RY12+ microglia in AD individuals than in controls.
+  quote: Additionally, we also observed enrichment of FOXP1+LRRK2+ microglia in these subjects, an expression pattern that
+    marks MG8 inflammatory states
+  figure: Fig. 1G
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10644954/figure/F1/
+  assay: RNAscope
+  readout: mRNA
+  targets:
+  - LRRK2
+  - FOXP1
+  counterstain:
+  - P2RY12
+  region: PFC
+  cell_type: Microglia
+  cell_state: MG8 inflammatory II (FOXP1+LRRK2+)
+  comparison: AD vs non-AD
+  direction: enriched
+  n_case: 4
+  n_ref: 4
+  n_units: 91-149 cells per group
+  unit_of_analysis: unclear
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: Student's t-test, * in Fig. 1G
+  former_claim_id: sun2023-C10
+  notes: 'Legend and text disagree: the Fig. 1G legend calls LRRK2 and FOXP1 "MG2 markers", the text and Fig. 2 list them
+    as MG8 markers; recorded as MG8. Significance read from the figure (* over Fig. 1G); the text says "enrichment" without
+    a test. Donor averages are plotted, the legend counts cells per group. ROSMAP tissue.'
+- id: sun2023-E04
+  paper: sun2023
+  claims:
+  - sun2023-C11
+  statement: In P2RY12+ microglia of 4 AD individuals, most PPARG+ nuclei were APOE-high, while a sizeable share of APOE+
+    nuclei lacked PPARG, so APOE-high microglia split into PPARG+ and PPARG- populations.
+  quote: 88% of all PPARG+ nuclei were co-detected with greater than 7 APOE dots
+  figure: Fig. 1J-K
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10644954/figure/F1/
+  assay: RNAscope
+  readout: mRNA
+  targets:
+  - APOE
+  - PPARG
+  counterstain:
+  - P2RY12
+  region: PFC
+  cell_type: Microglia
+  cell_state: MG3 ribosome biogenesis; MG4 lipid-processing
+  comparison: none
+  direction: NA
+  n_case: 4
+  n_units: 152 P2RY12+ cells
+  unit_of_analysis: cells
+  tissue_source: same_cohort
+  result: no_contrast
+  reported_stat: 88% of PPARG+ nuclei APOE-high (> 7 dots); 27.6% of APOE+ nuclei PPARG-low (< 7 dots)
+  notes: Fig. 1K labels its quadrants 44% and 29%, the text gives 88% and 27.6%; the denominators are not stated. AD donors
+    only.
+- id: sun2023-E05
+  paper: sun2023
+  claims:
+  - sun2023-C13
+  statement: Multiplexed immunostaining of prefrontal cortex for IBA1 with IL1B (MG10), LRRK2 (MG8) and CPEB4 (MG2) found
+    the highest expression of each marker largely in different microglia.
+  quote: we multiplexed IBA1 staining with additional antibodies against top markers for each cluster (namely, IL1B for MG10,
+    LRRK2 for MG8 and CPEB4 for MG2)
+  figure: Fig. 2C; Fig. S4A-C
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10644954/figure/F2/
+  assay: multiplex IF
+  readout: protein
+  targets:
+  - IL1B
+  - LRRK2
+  - CPEB4
+  counterstain:
+  - AIF1
+  region: PFC
+  cell_type: Microglia
+  cell_state: MG2 inflammatory I; MG8 inflammatory II; MG10 inflammatory III
+  comparison: none
+  direction: NA
+  unit_of_analysis: cells
+  tissue_source: same_cohort
+  result: no_contrast
+  notes: Donor number not stated; Fig. S4A shows one ROSMAP subject. IBA1 counterstain recorded as AIF1. Qualitative ("instances
+    when the highest expression for each cluster marker was largely in non-overlapping microglia").
+- id: sun2023-E06
+  paper: sun2023
+  claims:
+  - sun2023-C13
+  statement: HiPlex RNAscope of inflammatory-state markers in 291 microglia from 4 AD individuals found the inflammatory programs
+    largely overlapping, with MG2 markers co-detected with MG8 and MG10 markers in 23% of inflammatory microglia.
+  quote: with MG2 signatures (CPEB4 and TMEM163) bleeding into MG8 and MG10 states in 23% of the inflammatory microglia
+  figure: Fig. 2D-F; Fig. S4D
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10644954/figure/F2/
+  assay: HiPlex RNAscope
+  readout: mRNA
+  targets:
+  - LRRK2
+  - FOXP1
+  - CPEB4
+  - TMEM163
+  - CCL3
+  - RELB
+  counterstain:
+  - P2RY12
+  - CX3CR1
+  - AIF1
+  region: PFC
+  cell_type: Microglia
+  cell_state: MG2 inflammatory I; MG8 inflammatory II; MG10 inflammatory III
+  comparison: none
+  direction: NA
+  n_case: 4
+  n_units: 291 microglia
+  unit_of_analysis: cells
+  tissue_source: same_cohort
+  result: no_contrast
+  notes: AD donors only. The authors call RNAscope semi-quantitative; dot counts were z-scored per probe across cells.

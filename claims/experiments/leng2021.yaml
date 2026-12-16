@@ -1,0 +1,51 @@
+# Experiments of Leng et al. 2021 (Nat Neurosci, doi 10.1038/s41593-020-00764-7, PMC7854528): the multiplex
+# immunofluorescence of the caudal entorhinal cortex that the authors ran to check their snRNA-seq claims.
+# Shown with the claims, never rated. Format: claims/SCHEMA.md "Experiments".
+- id: leng2021-E01
+  paper: leng2021
+  claims: [leng2021-C01]
+  statement: By multiplex immunofluorescence of the superficial layers of the caudal EC, the proportion of TBR1+ excitatory neurons among all cells was lower at Braak stages 2-4 and 5-6 than at Braak stages 0-1, with no significant difference shown.
+  quote: Proportion of TBR1+ cells among all cells (d) or proportion of RORB+ cells among TBR1+ cells (e) averaged across ROIs for each individual across groups of Braak stages
+  figure: Fig. 3d
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7854528/figure/F3/
+  assay: multiplex IF
+  readout: protein
+  targets: [TBR1]
+  region: EC
+  cell_type: Excitatory neurons
+  cell_state: TBR1+ neurons, EC layers I-III
+  comparison: Braak 2-4 and Braak 5-6 vs Braak 0-1
+  direction: depleted
+  n_case: "20 (Braak 2-4: 12; Braak 5-6: 8)"
+  n_ref: 6
+  n_units: 4 ROIs (500 x 500 um) per donor
+  unit_of_analysis: donors
+  tissue_source: independent_cohort
+  result: direction_only
+  reported_stat: "beta regression on per-donor proportions, no multiple-testing adjustment; no P value shown in Fig. 3d (Fig. 3e shows P values for its significant contrasts)"
+  notes: 'Comparison differs: Braak 2-4 (12 donors) and Braak 5-6 (8 donors) vs Braak 0-1 (6 donors) here; Braak 2 and Braak 6 vs Braak 0 (3/4/3 donors) in leng2021-C01. Direction and the lack of significance were read from the figure: group means about 0.64, 0.59 and 0.50, and no P value over the panel; the text does not report this panel. Counts are restricted to layers I-III (above dissecans-1), while the snRNA-seq claim covers the whole EC sample. 5 of the 26 donors (cases 5-9, Table 1) were also sequenced, 3 in Braak 2-4 and 2 in Braak 5-6; none of the Braak 0-1 donors was. The cohort includes females and APOE e4 carriers.'
+- id: leng2021-E02
+  paper: leng2021
+  claims: [leng2021-C03, leng2021-C04]
+  statement: By multiplex immunofluorescence of the superficial layers of the caudal EC, the proportion of RORB+ neurons among TBR1+ excitatory neurons was lower at Braak stages 2-4 and 5-6 than at Braak stages 0-1, with no further drop from 2-4 to 5-6.
+  quote: We observed a substantial reduction in the proportion of RORB+ neurons among excitatory neurons in Braak stages 2–4 and 5–6 compared to Braak stages 0–1
+  figure: Fig. 3e
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7854528/figure/F3/
+  assay: multiplex IF
+  readout: protein
+  targets: [RORB]
+  counterstain: [TBR1]
+  region: EC
+  cell_type: Excitatory neurons
+  cell_state: RORB+ TBR1+ neurons (EC:Exc.s2 and EC:Exc.s4 marker), EC layers I-III
+  comparison: Braak 2-4 and Braak 5-6 vs Braak 0-1
+  direction: depleted
+  n_case: "20 (Braak 2-4: 12; Braak 5-6: 8)"
+  n_ref: 6
+  n_units: 4 ROIs (500 x 500 um) per donor
+  unit_of_analysis: donors
+  tissue_source: independent_cohort
+  result: confirms
+  reported_stat: "beta regression on per-donor proportions, no multiple-testing adjustment; Braak 2-4 vs 0-1 P = 0.0004; Braak 5-6 vs 0-1 P = 0.002 (Fig. 3e)"
+  former_claim_id: leng2021-C16
+  notes: 'Comparison differs: the immunofluorescence groups Braak 2-4 (12 donors) and Braak 5-6 (8 donors) vs Braak 0-1 (6 donors); the snRNA-seq claims leng2021-C03 and C04 compare Braak 2 with Braak 0 (4 vs 3 donors). Both contrasts are significant, and the group means (about 0.83, 0.55 and 0.55, read from the figure) show no further drop at Braak 5-6, as C03 states for Braak 6. The P values appear only in the figure. RORB protein marks EC:Exc.s2 and EC:Exc.s4 together, so the two subpopulations are not separated. Counts are restricted to layers I-III (above dissecans-1), quantified blinded to diagnosis. 5 of the 26 donors (cases 5-9, Table 1) were also sequenced, 3 in Braak 2-4 and 2 in Braak 5-6; none of the Braak 0-1 donors was. The cohort includes females and APOE e4 carriers, while all sequenced donors are male APOE e3/e3. In a subset of 10 donors, CP13 phospho-tau inclusions were more frequent in RORB+ than in RORB- TBR1+ neurons (Fig. 3f-g; Fisher tests on pooled cells, Braak 2-4 P = 0.001, Braak 5-6 P = 2 x 10^-16); this was claim leng2021-C17, which no sequencing claim states, so it has no record of its own.'

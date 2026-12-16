@@ -288,9 +288,9 @@
   paper: green2024
   statement: "Mic.12 and Mic.13 share lipid-associated programmes (foam-cell differentiation, cholesterol storage, lipid metabolism; APOE, GPNMB) but are distinct states: Mic.12 has higher endocytic and MHC class II genes, Mic.13 higher cell-junction, adhesion and ECM genes and TREM2."
   quote: "these two microglial subpopulations are distinct"
-  location: "Fig. 4a-e; Extended Data Fig. 7a-d; Results \"Two disease-associated microglial states\""
+  location: "Fig. 4a-c; Extended Data Fig. 7a-b; Results \"Two disease-associated microglial states\""
   centrality: main
-  modality: "snRNA; imaging"
+  modality: "snRNA"
   region: DLPFC
   cell_type: Microglia
   cell_state: "Mic.12; Mic.13"
@@ -299,57 +299,13 @@
   comparison: "Mic.13 vs Mic.12 vs other microglia"
   genes: [APOE, GPNMB, PELI1, PELI2, HLA-DRA, ADAM10, TGFBR1, SMAD3, PPARG, TREM2, SCIN, WIPF3, PRKCE, MSR1, CPM, TPRG1]
   gene_source: "Fig. 4c; Supplementary Table 2"
-  reported_stat: "hypergeometric pathway enrichment FDR < 0.05; smFISH in 15 independent DLPFC samples shows CPM-high and TPRG1-high IBA1+ cells are distinct"
+  reported_stat: "hypergeometric pathway enrichment FDR < 0.05"
   unit_of_analysis: cells
-  method: "subclustering; DE and pathway enrichment; RNAscope smFISH with IBA1 IF"
+  method: "subclustering; DE and pathway enrichment"
   testable_with: rna
   test_template: state_signature
   requires: "microglia with enough nuclei for subclustering"
-  notes: "Not a disease contrast; recorded because it defines the two AD-associated states. smFISH samples from the New York Brain Bank (8 AD, 1 MCI, 6 non-impaired)."
-- id: green2024-C15
-  paper: green2024
-  statement: "In smFISH of independent DLPFC samples, the proportions of CPM+IBA1+ (Mic.12) and TPRG1+IBA1+ (Mic.13) microglia are associated with AT8 tau burden."
-  quote: "we found that it was associated with the proportion of Mic.12"
-  location: "Fig. 4f; Results \"Two disease-associated microglial states\""
-  centrality: main
-  modality: imaging
-  region: DLPFC
-  cell_type: Microglia
-  cell_state: "Mic.12 (CPM+); Mic.13 (TPRG1+)"
-  claim_type: pathology_association
-  direction: associated_pos
-  comparison: "association with AT8 tau burden (continuous)"
-  genes: [CPM, TPRG1]
-  gene_source: text
-  reported_stat: "Mic.12 t = 3.2, P = 0.0066; Mic.13 t = 2.8, P = 0.014; n = 15 samples (8 AD, 1 MCI, 6 NCI)"
-  unit_of_analysis: donors
-  method: "linear regression of smFISH proportions on AT8 area"
-  testable_with: spatial
-  test_template: pathology_correlation
-  requires: "in situ RNA detection of CPM/TPRG1 in IBA1+ cells; AT8 quantification"
-  notes: "Orthogonal validation of C01 and C02."
-- id: green2024-C16
-  paper: green2024
-  statement: "Mic.12 and Mic.13 microglia have reduced compactness (less ramification) compared with other microglia, and Mic.12 also has increased eccentricity."
-  quote: "significantly reduced compactness—a measure of cell membrane ramification—among both the Mic.12 and Mic.13 subpopulations"
-  location: "Fig. 4g; Extended Data Fig. 7c; Results \"Two disease-associated microglial states\""
-  centrality: main
-  modality: imaging
-  region: DLPFC
-  cell_type: Microglia
-  cell_state: "Mic.12; Mic.13"
-  claim_type: other
-  direction: down
-  comparison: "Mic.12/Mic.13 vs other microglia (morphology)"
-  genes: [CPM, TPRG1]
-  gene_source: text
-  reported_stat: "compactness FDR < 1e-4; Mic.12 eccentricity FDR < 0.05"
-  unit_of_analysis: cells
-  method: "CellProfiler morphology on RNAscope/IBA1 images"
-  testable_with: not_testable
-  test_template: not_testable
-  requires: "morphology imaging"
-  notes: "Not testable with sequencing data."
+  notes: "Not a disease contrast; recorded because it defines the two AD-associated states. The RNAscope check that CPM-high and TPRG1-high IBA1+ cells are distinct (Fig. 4d-e) is experiment green2024-E01; the shape comparison of the two states (Fig. 4g) is experiment green2024-E04."
 - id: green2024-C17
   paper: green2024
   statement: "Mic.12 and Mic.13 proportions are positively associated with the neuropathological proportion of activated (stage III) microglia (PAM), with Mic.13 the main driver."

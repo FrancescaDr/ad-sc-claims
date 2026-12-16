@@ -19,7 +19,7 @@
   testable_with: rna
   test_template: composition_donor
   requires: "Braak stage"
-  notes: "Trend only; the authors say there were not many significant broad cell-type changes. All snRNA-seq donors are male and APOE e3/e3."
+  notes: "Trend only; the authors say there were not many significant broad cell-type changes. All snRNA-seq donors are male and APOE e3/e3. The immunofluorescence count of TBR1+ neurons (Fig. 3d) is experiment leng2021-E01."
 - id: leng2021-C02
   paper: leng2021
   statement: "The relative abundance of excitatory neurons in the superior frontal gyrus trends downward only at Braak stage 6, not at Braak stage 2."
@@ -63,7 +63,7 @@
   testable_with: rna
   test_template: composition_donor
   requires: "Braak stage; EC excitatory neuron subtypes mapped to EC:Exc.s2 (RORB+)"
-  notes: "Core of the abstract claim that RORB marks selectively vulnerable EC excitatory neurons. Proportion is within excitatory neurons, so it is relative, not absolute, loss."
+  notes: "Core of the abstract claim that RORB marks selectively vulnerable EC excitatory neurons. Proportion is within excitatory neurons, so it is relative, not absolute, loss. The immunofluorescence validation (RORB+ among TBR1+ neurons, Fig. 3e) is experiment leng2021-E02."
 - id: leng2021-C04
   paper: leng2021
   statement: "The RORB+ EC excitatory subpopulation EC:Exc.s4 shows a 50-60% reduction in relative abundance at Braak stage 2 compared with Braak stage 0."
@@ -85,7 +85,7 @@
   testable_with: rna
   test_template: composition_donor
   requires: "Braak stage; EC excitatory neuron subtypes mapped to EC:Exc.s4 (RORB+)"
-  notes: "Together with C03 this is the 'RORB+ vulnerable EC neurons' headline."
+  notes: "Together with C03 this is the 'RORB+ vulnerable EC neurons' headline. The immunofluorescence validation (RORB+ among TBR1+ neurons, Fig. 3e) is experiment leng2021-E02."
 - id: leng2021-C05
   paper: leng2021
   statement: "The EC excitatory subpopulation EC:Exc.s1 (CDH9-high, layer II-like, no specific marker) shows a 50-60% reduction in relative abundance at Braak stage 2 compared with Braak stage 0."
@@ -328,50 +328,6 @@
   test_template: composition_donor
   requires: "sex; AD pathology diagnosis; RORB-high excitatory subtype labels"
   notes: "Re-analysis of Mathys et al. 2019 (syn18485175), so it is not independent of mathys2019 claims. Leng writes 'prefrontal cortex'; the source samples are Brodmann area 10, recorded as DLPFC as for mathys2019. No significant change in females (Mathys:Exc.s1 trend, P_unadjusted = 0.17)."
-- id: leng2021-C16
-  paper: leng2021
-  statement: "In the superficial layers of the caudal EC, the proportion of RORB+ neurons among TBR1+ excitatory neurons is substantially lower at Braak stages 2-4 and 5-6 than at Braak stages 0-1."
-  quote: "a substantial reduction in the proportion of RORB+ neurons among excitatory neurons"
-  location: "Fig. 3d-e; Results \"Validation of the selective vulnerability of RORB-expressing excitatory neurons\""
-  centrality: headline
-  modality: imaging
-  region: EC
-  cell_type: Excitatory neurons
-  cell_state: "RORB+ TBR1+ neurons"
-  claim_type: composition
-  direction: depleted
-  comparison: "Braak 2-4 and Braak 5-6 vs Braak 0-1"
-  genes: [RORB, TBR1]
-  gene_source: text
-  reported_stat: "beta regression without multiple-testing adjustment (P in Fig. 3e); Braak 0-1 n = 6, 2-4 n = 12, 5-6 n = 8 donors"
-  unit_of_analysis: donors
-  method: "multiplex immunofluorescence (DAPI, TBR1, RORB, CP13), 4 ROIs per case in cytoarchitectonically delineated caudal EC; beta regression"
-  testable_with: rna
-  test_template: composition_donor
-  requires: "Braak stage; EC excitatory neurons; fraction of RORB+ among excitatory neurons (layer position not available in snRNA)"
-  notes: "Independent validation cohort of 26 donors (includes females and APOE e4 carriers; 5 donors overlap the snRNA set). Restricted to layers above layer IV (dissecans-1)."
-- id: leng2021-C17
-  paper: leng2021
-  statement: "Phospho-tau (CP13) neurofibrillary inclusions are found preferentially in RORB+ rather than RORB- excitatory neurons of the EC, consistent with tau-driven loss of RORB+ neurons."
-  quote: "we detected phospho-tau (CP-13) preferentially in RORB+ compared to RORB- excitatory neurons"
-  location: "Fig. 3f-g; Results \"Validation of the selective vulnerability of RORB-expressing excitatory neurons\""
-  centrality: headline
-  modality: imaging
-  region: EC
-  cell_type: Excitatory neurons
-  cell_state: "RORB+ TBR1+ neurons"
-  claim_type: pathology_association
-  direction: enriched
-  comparison: "RORB+ vs RORB- excitatory neurons (Braak 2-4 and 5-6)"
-  genes: [RORB, TBR1, MAPT]
-  gene_source: text
-  reported_stat: "two-sided Fisher's exact test on TBR1+ cell counts summed across ROIs and donors (P in Fig. 3g); Braak 2-4 n = 6, 5-6 n = 4 donors"
-  unit_of_analysis: cells
-  method: "multiplex immunofluorescence, CP13 (pSer202 tau); Fisher's exact test"
-  testable_with: not_testable
-  test_template: not_testable
-  requires: "per-cell phospho-tau measurement (multiplex imaging or tangle-sorted nuclei)"
-  notes: "Cells pooled across donors for the Fisher test. MAPT added as the gene behind the CP13 epitope; the text names only the antibody."
 - id: leng2021-C18
   paper: leng2021
   statement: "No inhibitory neuron subpopulation in the EC or SFG changes significantly in relative abundance across Braak stages."

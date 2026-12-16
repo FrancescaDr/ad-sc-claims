@@ -1,0 +1,143 @@
+# Experiments of Sun et al. 2023 (Cell, doi 10.1016/j.cell.2023.08.037, PMC10644954): the in situ experiments the
+# authors ran to check their snRNA-seq claims. Hand-checked reference set (tests/expected_sun2023_experiments.tsv).
+# Shown with the claims, never rated. Format: claims/SCHEMA.md "Experiments".
+- id: sun2023-E01
+  paper: sun2023
+  claims: [sun2023-C18]
+  statement: By RNAscope in prefrontal cortex, AD individuals had a lower fraction of P2RY12-expressing microglial nuclei than non-AD individuals.
+  quote: We performed RNAscope for P2RY12 in 4 AD and 4 non-AD individuals and found AD subjects had relatively lower fractions of P2RY12-expressing nuclei
+  figure: Fig. 1E
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10644954/figure/F1/
+  assay: RNAscope
+  readout: mRNA
+  targets: [P2RY12]
+  marker_check: 'Fig. 1D, Fig. S3: IBA1 (AIF1) and P2RY12 immunostaining; nearly all parenchymal IBA1+ cells were P2RY12+, so P2RY12 was used as the microglial marker. The text says 8 AD subjects; the Fig. S3 legend says 8 subjects spanning non-AD, early AD and late AD.'
+  region: PFC
+  cell_type: Microglia
+  cell_state: P2RY12+ (homeostatic marker)
+  comparison: AD vs non-AD
+  direction: depleted
+  n_case: 4
+  n_ref: 4
+  n_units: 91-149 cells per group
+  unit_of_analysis: unclear
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: "Student's t-test, ** in Fig. 1E (legend: ** P < 0.01)"
+  former_claim_id: sun2023-C08
+  notes: 'Comparison differs: all AD (4 donors) vs non-AD here, early AD vs non-AD in sun2023-C18. A lower fraction of P2RY12+ nuclei cannot tell lower P2RY12 expression from fewer homeostatic microglia; it does not test sun2023-C25 (MG0 share unchanged). Significance read from the figure (** over Fig. 1E); the text says only "relatively lower". Donor averages are plotted, the legend counts cells per group. ROSMAP tissue; whether these donors were sequenced is not stated.'
+- id: sun2023-E02
+  paper: sun2023
+  claims: [sun2023-C02]
+  statement: By RNAscope in prefrontal cortex, PPARG+P2RY12+ microglia (marking the lipid-processing MG4 state) made up a larger fraction of cells in AD individuals than in controls.
+  quote: We found a significant increase in the fraction of PPARG+P2RY12+ cells in AD subjects relative to controls
+  figure: Fig. 1F
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10644954/figure/F1/
+  assay: RNAscope
+  readout: mRNA
+  targets: [PPARG]
+  counterstain: [P2RY12]
+  region: PFC
+  cell_type: Microglia
+  cell_state: MG4 lipid-processing (PPARG+)
+  comparison: AD vs non-AD
+  direction: enriched
+  n_case: 4
+  n_ref: 4
+  n_units: 91-149 cells per group
+  unit_of_analysis: unclear
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: "Student's t-test, * in Fig. 1F (legend: ** P < 0.01 for panels E-G)"
+  former_claim_id: sun2023-C09
+  notes: Fig. 1F marks * while the legend names only ** P < 0.01; the panel is read as significant at P < 0.05. Donor averages are plotted, the legend counts cells per group. ROSMAP tissue.
+- id: sun2023-E03
+  paper: sun2023
+  claims: [sun2023-C03]
+  statement: By RNAscope in prefrontal cortex, FOXP1+LRRK2+ microglia (marking the inflammatory MG8 state) made up a larger fraction of P2RY12+ microglia in AD individuals than in controls.
+  quote: Additionally, we also observed enrichment of FOXP1+LRRK2+ microglia in these subjects, an expression pattern that marks MG8 inflammatory states
+  figure: Fig. 1G
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10644954/figure/F1/
+  assay: RNAscope
+  readout: mRNA
+  targets: [LRRK2, FOXP1]
+  counterstain: [P2RY12]
+  region: PFC
+  cell_type: Microglia
+  cell_state: MG8 inflammatory II (FOXP1+LRRK2+)
+  comparison: AD vs non-AD
+  direction: enriched
+  n_case: 4
+  n_ref: 4
+  n_units: 91-149 cells per group
+  unit_of_analysis: unclear
+  tissue_source: same_cohort
+  result: confirms
+  reported_stat: "Student's t-test, * in Fig. 1G"
+  former_claim_id: sun2023-C10
+  notes: 'Legend and text disagree: the Fig. 1G legend calls LRRK2 and FOXP1 "MG2 markers", the text and Fig. 2 list them as MG8 markers; recorded as MG8. Significance read from the figure (* over Fig. 1G); the text says "enrichment" without a test. Donor averages are plotted, the legend counts cells per group. ROSMAP tissue.'
+- id: sun2023-E04
+  paper: sun2023
+  claims: [sun2023-C11]
+  statement: In P2RY12+ microglia of 4 AD individuals, most PPARG+ nuclei were APOE-high, while a sizeable share of APOE+ nuclei lacked PPARG, so APOE-high microglia split into PPARG+ and PPARG- populations.
+  quote: 88% of all PPARG+ nuclei were co-detected with greater than 7 APOE dots
+  figure: Fig. 1J-K
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10644954/figure/F1/
+  assay: RNAscope
+  readout: mRNA
+  targets: [APOE, PPARG]
+  counterstain: [P2RY12]
+  region: PFC
+  cell_type: Microglia
+  cell_state: MG3 ribosome biogenesis; MG4 lipid-processing
+  comparison: none
+  direction: NA
+  n_case: 4
+  n_units: 152 P2RY12+ cells
+  unit_of_analysis: cells
+  tissue_source: same_cohort
+  result: no_contrast
+  reported_stat: 88% of PPARG+ nuclei APOE-high (> 7 dots); 27.6% of APOE+ nuclei PPARG-low (< 7 dots)
+  notes: Fig. 1K labels its quadrants 44% and 29%, the text gives 88% and 27.6%; the denominators are not stated. AD donors only.
+- id: sun2023-E05
+  paper: sun2023
+  claims: [sun2023-C13]
+  statement: Multiplexed immunostaining of prefrontal cortex for IBA1 with IL1B (MG10), LRRK2 (MG8) and CPEB4 (MG2) found the highest expression of each marker largely in different microglia.
+  quote: we multiplexed IBA1 staining with additional antibodies against top markers for each cluster (namely, IL1B for MG10, LRRK2 for MG8 and CPEB4 for MG2)
+  figure: Fig. 2C; Fig. S4A-C
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10644954/figure/F2/
+  assay: multiplex IF
+  readout: protein
+  targets: [IL1B, LRRK2, CPEB4]
+  counterstain: [AIF1]
+  region: PFC
+  cell_type: Microglia
+  cell_state: MG2 inflammatory I; MG8 inflammatory II; MG10 inflammatory III
+  comparison: none
+  direction: NA
+  unit_of_analysis: cells
+  tissue_source: same_cohort
+  result: no_contrast
+  notes: Donor number not stated; Fig. S4A shows one ROSMAP subject. IBA1 counterstain recorded as AIF1. Qualitative ("instances when the highest expression for each cluster marker was largely in non-overlapping microglia").
+- id: sun2023-E06
+  paper: sun2023
+  claims: [sun2023-C13]
+  statement: HiPlex RNAscope of inflammatory-state markers in 291 microglia from 4 AD individuals found the inflammatory programs largely overlapping, with MG2 markers co-detected with MG8 and MG10 markers in 23% of inflammatory microglia.
+  quote: with MG2 signatures (CPEB4 and TMEM163) bleeding into MG8 and MG10 states in 23% of the inflammatory microglia
+  figure: Fig. 2D-F; Fig. S4D
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10644954/figure/F2/
+  assay: HiPlex RNAscope
+  readout: mRNA
+  targets: [LRRK2, FOXP1, CPEB4, TMEM163, CCL3, RELB]
+  counterstain: [P2RY12, CX3CR1, AIF1]
+  region: PFC
+  cell_type: Microglia
+  cell_state: MG2 inflammatory I; MG8 inflammatory II; MG10 inflammatory III
+  comparison: none
+  direction: NA
+  n_case: 4
+  n_units: 291 microglia
+  unit_of_analysis: cells
+  tissue_source: same_cohort
+  result: no_contrast
+  notes: AD donors only. The authors call RNAscope semi-quantitative; dot counts were z-scored per probe across cells.

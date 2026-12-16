@@ -1,0 +1,7 @@
+id	claims	figure	assay	readout	targets	counterstain	region	cell_type	comparison	direction	n_case	n_ref	unit_of_analysis	tissue_source	result	former_claim_id
+sun2023-E01	sun2023-C18	Fig. 1E	RNAscope	mRNA	P2RY12		PFC	Microglia	AD vs non-AD	depleted	4	4	unclear	same_cohort	confirms	sun2023-C08
+sun2023-E02	sun2023-C02	Fig. 1F	RNAscope	mRNA	PPARG	P2RY12	PFC	Microglia	AD vs non-AD	enriched	4	4	unclear	same_cohort	confirms	sun2023-C09
+sun2023-E03	sun2023-C03	Fig. 1G	RNAscope	mRNA	LRRK2;FOXP1	P2RY12	PFC	Microglia	AD vs non-AD	enriched	4	4	unclear	same_cohort	confirms	sun2023-C10
+sun2023-E04	sun2023-C11	Fig. 1J-K	RNAscope	mRNA	APOE;PPARG	P2RY12	PFC	Microglia	none	NA	4		cells	same_cohort	no_contrast	
+sun2023-E05	sun2023-C13	Fig. 2C; Fig. S4A-C	multiplex IF	protein	IL1B;LRRK2;CPEB4	AIF1	PFC	Microglia	none	NA			cells	same_cohort	no_contrast	
+sun2023-E06	sun2023-C13	Fig. 2D-F; Fig. S4D	HiPlex RNAscope	mRNA	LRRK2;FOXP1;CPEB4;TMEM163;CCL3;RELB	P2RY12;CX3CR1;AIF1	PFC	Microglia	none	NA	4		cells	same_cohort	no_contrast	

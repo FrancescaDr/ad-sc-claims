@@ -152,79 +152,13 @@
   test_template: pathology_correlation
   requires: "quantitative plaque and tangle measures"
   notes: "MG5 fraction also differs with age (Fig. S2K)."
-- id: sun2023-C08
-  paper: sun2023
-  statement: "By RNAscope in prefrontal cortex, AD individuals have a lower fraction of P2RY12-expressing (homeostatic) microglial nuclei than non-AD individuals."
-  quote: "AD subjects had relatively lower fractions of P2RY12-expressing nuclei"
-  location: "Fig. 1E; Results \"Characterization of Microglia Transcriptional States\""
-  centrality: main
-  modality: imaging
-  region: PFC
-  cell_type: Microglia
-  cell_state: "P2RY12+ (homeostatic marker)"
-  claim_type: composition
-  direction: depleted
-  comparison: "AD vs non-AD"
-  genes: [P2RY12]
-  gene_source: text
-  reported_stat: "4 AD vs 4 non-AD; Student's t-test; legend gives n = 91-149 cells per group (significance of this panel not stated in text)"
-  unit_of_analysis: "unclear (donor averages plotted; legend counts cells)"
-  method: "RNAscope in situ hybridisation, fraction of total DAPI nuclei"
-  testable_with: rna
-  test_template: composition_donor
-  requires: "AD diagnosis; P2RY12 expression per nucleus"
-  notes: "Small validation cohort. The text says 'relatively lower', so it is unclear whether this panel reached significance."
-- id: sun2023-C09
-  paper: sun2023
-  statement: "By RNAscope in prefrontal cortex, PPARG+P2RY12+ microglia (marking the lipid-processing MG4 state) make up a larger fraction of cells in AD individuals than in controls."
-  quote: "a significant increase in the fraction of PPARG+P2RY12+ cells in AD subjects relative to controls"
-  location: "Fig. 1F; Results \"Characterization of Microglia Transcriptional States\""
-  centrality: main
-  modality: imaging
-  region: PFC
-  cell_type: Microglia
-  cell_state: "MG4 lipid-processing (PPARG+)"
-  claim_type: composition
-  direction: enriched
-  comparison: "AD vs non-AD"
-  genes: [PPARG, P2RY12]
-  gene_source: text
-  reported_stat: "Student's t-test, ** P < 0.01; 4 AD vs 4 controls"
-  unit_of_analysis: "unclear (donor averages plotted; legend counts cells)"
-  method: "RNAscope in situ hybridisation"
-  testable_with: rna
-  test_template: composition_donor
-  requires: "AD diagnosis; MG4 / PPARG+ microglia labels"
-  notes: "Validates C02 in situ."
-- id: sun2023-C10
-  paper: sun2023
-  statement: "By RNAscope in prefrontal cortex, FOXP1+LRRK2+ microglia (marking the inflammatory MG8 state) are enriched in AD individuals."
-  quote: "we also observed enrichment of FOXP1+LRRK2+ microglia in these subjects"
-  location: "Fig. 1G; Results \"Characterization of Microglia Transcriptional States\""
-  centrality: main
-  modality: imaging
-  region: PFC
-  cell_type: Microglia
-  cell_state: "MG8 inflammatory II (FOXP1+LRRK2+)"
-  claim_type: composition
-  direction: enriched
-  comparison: "AD vs non-AD"
-  genes: [FOXP1, LRRK2, P2RY12]
-  gene_source: text
-  reported_stat: "Student's t-test (Fig. 1G); 4 AD vs 4 controls"
-  unit_of_analysis: "unclear (donor averages plotted; legend counts cells)"
-  method: "RNAscope in situ hybridisation"
-  testable_with: rna
-  test_template: composition_donor
-  requires: "AD diagnosis; MG8 labels"
-  notes: "The Fig. 1G legend calls LRRK2 and FOXP1 'MG2 markers', but the text and Fig. 2 list them as MG8 markers; recorded as MG8."
 - id: sun2023-C11
   paper: sun2023
   statement: "The mouse disease-associated microglia (DAM) signature is most strongly enriched in the ribosome-biogenesis state MG3 and more weakly in several other states, including MG4 and MG10, so DAM-like signatures in the human AD brain do not mark a single state."
   quote: "DAM-like signatures in the human AD brain do not encompass a single-state"
-  location: "Fig. 1H-K; Fig. S1D-E; Results \"Characterization of Microglia Transcriptional States\""
+  location: "Fig. 1H-I; Fig. S1D-E; Results \"Characterization of Microglia Transcriptional States\""
   centrality: main
-  modality: snRNA; imaging
+  modality: "snRNA"
   region: multiple
   cell_type: Microglia
   cell_state: "MG3 ribosome biogenesis; MG4 lipid-processing; MG10 inflammatory III"
@@ -233,13 +167,13 @@
   comparison: "all donors (signature enrichment across states)"
   genes: [APOE, PPARG, HLA-A, CD74, C1QB, ABCA1, TREM2]
   gene_source: "Fig. S1D-E (Keren-Shaul et al. 2017 DAM genes); Fig. 1I"
-  reported_stat: "DAM signature enrichment per state (Fig. 1H); RNAscope: 88% of PPARG+ nuclei APOE-high, 27.6% of APOE+ nuclei PPARG-low (152 P2RY12+ cells, 4 AD donors)"
+  reported_stat: "DAM signature enrichment per state (Fig. 1H)"
   unit_of_analysis: cells
-  method: "gene-set enrichment of mouse DAM signature; RNAscope APOE/PPARG/P2RY12 co-detection"
+  method: "gene-set enrichment of mouse DAM signature"
   testable_with: rna
   test_template: state_signature
   requires: "mouse DAM gene list; microglia state labels"
-  notes: "MG3 DAM enrichment is mostly driven by ribosomal protein genes. The Discussion says DAM signatures are lowly enriched across all states 'with the only exception being the homeostatic state MG0', which conflicts with the Results naming MG3."
+  notes: "MG3 DAM enrichment is mostly driven by ribosomal protein genes. The Discussion says DAM signatures are lowly enriched across all states 'with the only exception being the homeostatic state MG0', which conflicts with the Results naming MG3. The RNAscope co-detection of APOE and PPARG (Fig. 1J-K) is experiment sun2023-E04."
 - id: sun2023-C12
   paper: sun2023
   statement: "The ribosome-biogenesis state MG3, which carries the strongest DAM signature, does not change in proportion between AD and non-AD prefrontal cortex."
@@ -266,9 +200,9 @@
   paper: sun2023
   statement: "The three inflammatory states (MG10 > MG2 > MG8 in inflammatory strength) overlap in marker expression in situ and represent a continuum of inflammatory responses rather than discrete populations."
   quote: "Microglial inflammatory states capture an inflammatory continuum"
-  location: "Fig. 2A-G; Fig. S4A-D; Results \"Distinct Inflammatory States in the Aged Human Brain\""
+  location: "Fig. 2A-B; Results \"Distinct Inflammatory States in the Aged Human Brain\""
   centrality: main
-  modality: snRNA; imaging
+  modality: "snRNA"
   region: multiple
   cell_type: Microglia
   cell_state: "MG2 inflammatory I; MG8 inflammatory II; MG10 inflammatory III"
@@ -277,13 +211,13 @@
   comparison: "within donors (AD subjects for RNAscope)"
   genes: [IL1B, CCL3, RELB, CPEB4, TMEM163, LRRK2, FOXP1]
   gene_source: "Fig. 2E-F; Fig. S4D"
-  reported_stat: "MG2 markers co-detected with MG8/MG10 markers in 23% of inflammatory microglia; RNAscope HiPlex, 291 microglia from 4 AD subjects"
+  reported_stat: "enrichment of inflammation-related biological processes in the three inflammatory states (Fig. 2B)"
   unit_of_analysis: cells
-  method: "pathway enrichment per state; multiplexed immunostaining and RNAscope HiPlex co-detection with hierarchical clustering"
+  method: "pathway enrichment per state"
   testable_with: rna
   test_template: trajectory
   requires: "inflammatory state labels or marker co-expression per nucleus"
-  notes: "Supported in part by iMGL pulse-chase experiments (MG10 markers acute, MG2/MG8 markers sustained; amyloid fibrils induce IL1B early and LRRK2 late), which are iPSC-only and kept in the notes file."
+  notes: "The in situ co-detection (multiplexed immunostaining, Fig. 2C; HiPlex RNAscope, Fig. 2D-F) is experiments sun2023-E05 and sun2023-E06. Supported in part by iMGL pulse-chase experiments (MG10 markers acute, MG2/MG8 markers sustained; amyloid fibrils induce IL1B early and LRRK2 late), which are iPSC-only and kept in the notes file."
 - id: sun2023-C14
   paper: sun2023
   statement: "The strongly inflammatory state MG10 changes its transcription more in early AD, whereas the inflammatory states MG2 and MG8 change more in late AD."

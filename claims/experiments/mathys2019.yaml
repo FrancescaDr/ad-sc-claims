@@ -1,0 +1,142 @@
+# Experiments of Mathys et al. 2019 (Nature, doi 10.1038/s41586-019-1195-2, PMC6865822): the RT-qPCR, in situ and
+# immunohistochemistry experiments the authors ran to check their snRNA-seq claims. Shown with the claims, never
+# rated. Format: claims/SCHEMA.md "Experiments".
+- id: mathys2019-E01
+  paper: mathys2019
+  claims: [mathys2019-C01]
+  statement: By RT-qPCR in FACS-sorted NeuN+ nuclei from prefrontal cortex, the neuronal DEGs BEX1, STMN1 and NGFRAP1 were expressed at lower levels in AD-pathology than in no-pathology individuals.
+  quote: Quantitative reverse transcription PCR (RT-qPCR) in NeuN-positive nuclei isolated by fluorescence-activated cell sorting corroborated significant differential expression for five of the six genes tested, including up- and down-regulated genes
+  figure: Fig. 1c
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6865822/figure/F1/
+  assay: RT-qPCR
+  readout: mRNA
+  targets: [BEX1, STMN1, BEX3]
+  counterstain: [RBFOX3]
+  region: PFC
+  cell_type: Excitatory neurons; Inhibitory neurons
+  cell_state: NeuN+ nuclei (FACS)
+  comparison: AD-pathology vs no-pathology
+  direction: down
+  n_case: 8
+  n_ref: 8
+  unit_of_analysis: donors
+  tissue_source: unknown
+  result: confirms
+  reported_stat: "Student's two-tailed t-test per gene, read from Fig. 1c: BEX1 * (P < 0.05), STMN1 ** (P < 0.01), NGFRAP1 *** (P < 0.001); normalised to RPL13"
+  notes: 'Significance per gene read from the figure; the text says only that five of six genes were corroborated. Checks three downregulated neuronal DEGs, not the share of downregulated DEGs (75% in Ex, 95% in In) that mathys2019-C01 states. NeuN+ nuclei pool excitatory and inhibitory neurons. The same panel tested MTRNR2L8 (up, **) and DHFR (up, ns; the one gene not corroborated); no claim states either gene. NGFRAP1 (paper name) recorded as BEX3; NeuN gate recorded as RBFOX3. One point per donor is plotted. Methods do not name the tissue source.'
+- id: mathys2019-E02
+  paper: mathys2019
+  claims: [mathys2019-C06]
+  statement: By RT-qPCR in FACS-sorted NeuN+ nuclei from prefrontal cortex, LINGO1 was expressed at higher levels in AD-pathology than in no-pathology individuals.
+  quote: RT-qPCR validation. snRNA-seq differential scores for Ex and In DEGs (z-score, Poisson mixed-model) (left) and qPCR validation (right), FACS-sorted NeuN-positive nuclei (no-pathology n=8, pathology n=8 individuals)
+  figure: Fig. 1c
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6865822/figure/F1/
+  assay: RT-qPCR
+  readout: mRNA
+  targets: [LINGO1]
+  counterstain: [RBFOX3]
+  region: PFC
+  cell_type: Excitatory neurons; Inhibitory neurons
+  cell_state: NeuN+ nuclei (FACS)
+  comparison: AD-pathology vs no-pathology
+  direction: up
+  n_case: 8
+  n_ref: 8
+  unit_of_analysis: donors
+  tissue_source: unknown
+  result: confirms
+  reported_stat: "Student's two-tailed t-test, LINGO1 * (P < 0.05), read from Fig. 1c; normalised to RPL13"
+  notes: 'Significance read from the figure. Tests only the neuronal part of mathys2019-C06: NeuN+ nuclei pool excitatory and inhibitory neurons, and oligodendrocytes were not tested. NeuN gate recorded as RBFOX3. One point per donor is plotted. Methods do not name the tissue source.'
+- id: mathys2019-E03
+  paper: mathys2019
+  claims: [mathys2019-C08]
+  statement: By RNAscope in Brodmann area 10 grey matter, a smaller fraction of SLC17A7+ excitatory neurons had detectable NTNG1 in AD-pathology than in no-pathology individuals.
+  quote: RNA in situ hybridization revealed significantly fewer Ex, marked by expression of SLC17A7, with detectable NTNG1 expression in brain sections from AD-pathology individuals, compared to no-pathology individuals
+  figure: Extended Data Fig. 4b
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6865822/figure/F8/
+  assay: RNAscope
+  readout: mRNA
+  targets: [NTNG1]
+  counterstain: [SLC17A7]
+  region: PFC
+  cell_type: Excitatory neurons
+  cell_state: SLC17A7+ neurons
+  comparison: AD-pathology vs no-pathology
+  direction: down
+  n_case: 4
+  n_ref: 4
+  n_units: 5-6 images per donor
+  unit_of_analysis: donors
+  tissue_source: unknown
+  result: confirms
+  reported_stat: "Student's two-tailed t-test, P = 0.047; mean ± s.e.m."
+  notes: 'Methods call the groups four low-amyloid and four high-amyloid individuals; the text and legend call them no-pathology and AD-pathology, the snRNA-seq groups, which were selected on amyloid. About 33% vs 8% of SLC17A7+ cells were NTNG1+, read from the figure. Four points per group are plotted, so the test is read as on donors. Chromogenic duplex RNAscope, counted manually by a blinded researcher. Methods do not name the tissue source.'
+- id: mathys2019-E04
+  paper: mathys2019
+  claims: [mathys2019-C20]
+  statement: Immunohistochemistry of Brodmann area 10 white matter showed more OLIG2+ oligodendrocyte-lineage cells with high CRYAB in an AD-pathology individual than in a no-pathology individual.
+  quote: Immunohistochemistry confirmed that subsets of oligodendrocyte lineage cells (Oli and Opc) express high levels of CRYAB or QDPR in the white matter of AD-pathology individuals
+  figure: Fig. 3g; Extended Data Fig. 9a
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6865822/figure/F3/
+  assay: IHC
+  readout: protein
+  targets: [CRYAB]
+  counterstain: [OLIG2]
+  region: PFC
+  cell_type: Oligodendrocytes; OPCs
+  cell_state: Oli0 (CRYAB-high)
+  comparison: AD-pathology vs no-pathology
+  direction: enriched
+  n_case: 1
+  n_ref: 1
+  unit_of_analysis: images
+  tissue_source: unknown
+  result: direction_only
+  reported_stat: none; representative images without quantification, experiment performed once
+  notes: 'Qualitative: one donor per group; the direction is read from the images. White matter of BA10, while the snRNA-seq sampled cortex; region coded PFC. OLIG2 marks oligodendrocytes and OPCs, so the stained cells are not limited to Oli0. Fluorescent IHC with tyramide signal amplification. Methods do not name the tissue source.'
+- id: mathys2019-E05
+  paper: mathys2019
+  claims: [mathys2019-C20]
+  statement: Immunohistochemistry of Brodmann area 10 white matter showed more OLIG2+ oligodendrocyte-lineage cells with high QDPR in an AD-pathology individual than in a no-pathology individual.
+  quote: Immunohistochemistry with anti-OLIG2 (red) and anti-QDPR (green) antibodies in the white matter of Brodmann area 10 of a no-pathology and a pathology individual
+  figure: Fig. 3h; Extended Data Fig. 9b
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6865822/figure/F3/
+  assay: IHC
+  readout: protein
+  targets: [QDPR]
+  counterstain: [OLIG2]
+  region: PFC
+  cell_type: Oligodendrocytes; OPCs
+  cell_state: Oli0 (QDPR-high)
+  comparison: AD-pathology vs no-pathology
+  direction: enriched
+  n_case: 1
+  n_ref: 1
+  unit_of_analysis: images
+  tissue_source: unknown
+  result: direction_only
+  reported_stat: none; representative images without quantification, experiment performed once
+  notes: 'Qualitative: one donor per group; the direction is read from the images. White matter of BA10, while the snRNA-seq sampled cortex; region coded PFC. OLIG2 marks oligodendrocytes and OPCs, so the stained cells are not limited to Oli0. Fluorescent IHC with tyramide signal amplification. Methods do not name the tissue source.'
+- id: mathys2019-E06
+  paper: mathys2019
+  claims: [mathys2019-C21]
+  statement: Immunohistochemistry of Brodmann area 10 white matter showed IBA1+ microglia with high MHC class II in an AD-pathology individual and little MHC class II signal in a no-pathology individual.
+  quote: Immunohistochemistry confirmed the presence of a Mic subpopulation expressing high levels of MHC class II in samples from AD-pathology individuals
+  figure: Extended Data Fig. 9c
+  figure_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6865822/figure/F13/
+  assay: IHC
+  readout: protein
+  targets: [HLA-DRB1]
+  counterstain: [AIF1]
+  region: PFC
+  cell_type: Microglia
+  cell_state: Mic1 (MHC class II-high)
+  comparison: AD-pathology vs no-pathology
+  direction: enriched
+  n_case: 1
+  n_ref: 1
+  unit_of_analysis: images
+  tissue_source: unknown
+  result: direction_only
+  reported_stat: none; representative images without quantification, experiment performed once
+  notes: 'Qualitative: one donor per group; the direction is read from the images. The antibody (clone CR3/43) detects HLA-DP, DQ and DR; recorded as HLA-DRB1, the Mic1 marker it covers. IBA1 counterstain recorded as AIF1. The legend places the images in BA10 white matter, the text says only "samples from AD-pathology individuals"; region coded PFC. Methods do not name the tissue source.'
