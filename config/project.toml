@@ -11,7 +11,7 @@ server_name = "ad-sc-claims"
 licence = "CC BY 4.0 (data and text); code Apache-2.0"
 env_prefix = "AD_SC_CLAIMS"
 # The oktopy version this project is checked with (requirements.txt pins the same; oktopy warns on a mismatch)
-oktopy = "0.7.0"
+oktopy = "0.10.0"
 
 [server]
 # The MCP server's instructions (a file next to this one) and the ids quoted in its tool descriptions
