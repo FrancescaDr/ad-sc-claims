@@ -1,0 +1,26 @@
+category	code	label	n
+data		Not enough data of the same kind	1
+data	data.too_few	Every dataset with the comparison has too few donors, nuclei or detected genes for a test.	1
+modality		Needs another kind of data	18
+modality	modality.atac	The claim is about chromatin accessibility; the project has expression data only.	3
+modality	modality.bulk	The claim rests on bulk RNA, another cohort or another assay not in the project.	1
+modality	modality.genetics	The claim needs genetics: GWAS summary statistics, eQTL or genotypes.	9
+modality	modality.protein	The claim rests on protein, histology or imaging measurements.	2
+modality	modality.spatial	The claim is about position in tissue (niches, neighbours, layers).	3
+publication		The paper does not give what a test needs	3
+publication	publication.no_markers	The claim is about the authors' subpopulation, and neither its labels nor markers to find it are available.	2
+publication	publication.own_list	The claim uses the paper's own gene list, which is not available in usable form.	1
+resource		Needs an outside resource not yet added	10
+resource	resource.geneset	The claim names a process with a standard gene set, but the project has no gene-set library or the set is outside the ones added.	8
+resource	resource.other_study	The claim compares with another study's gene list, which is not in the project.	2
+engine		Needs a test the engine does not have yet	10
+engine	engine.subtype_de	The claim is about differential expression inside subtypes; the DE cache holds broad classes only.	3
+engine	engine.trajectory	The claim is about a trajectory or pseudotime; the engine has no trajectory test.	5
+engine	engine.within	The claim compares within one group (one subpopulation against another) with a template that has no within-group test.	2
+curation		Needs curation in the project	27
+curation	curation.contrast	The claim's comparison was not matched to a contrast of the project.	2
+curation	curation.state	The claim is about a subpopulation that is labelled or has markers, but it is not mapped to state labels.	20
+curation	curation.switch	A test for this claim exists in oktopy but the project has not turned it on.	5
+by_design		Cannot be tested with these data, by design	0
+unclear		Unclear: to look at	0
+all		All untested claims	69
