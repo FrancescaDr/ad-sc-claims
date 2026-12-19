@@ -1,16 +1,16 @@
 cohort	papers	regions	modality	n_pd	n_ctrl	accession	data_access	local	comparator_tier	tier_reason	screening	dataset	species	model
-psychad		DLPFC	snRNA			CELLxGENE (PsychAD, Lee et al.)	open	raw/psychad_mssm (link to the reference project's raw file); loader src/ad_sc_claims/build/psychad.py			include	psychad	human	human: AD
+psychad	psychad	DLPFC	snRNA			CELLxGENE (PsychAD, Lee et al.)	open	raw/psychad_mssm (link to the reference project's raw file); loader src/ad_sc_claims/build/psychad.py			include	psychad	human	human: AD
 seaad	gabitto2024	MTG;DLPFC	snRNA			CELLxGENE collection 1ca90a2d-2943-483d-b678-b809bf464c30	open	raw/seaad (MTG and DLPFC whole-taxonomy h5ad); loader src/ad_sc_claims/build/seaad.py			include	seaad	human	human: AD
 leng2021	leng2021	EC;SFG	snRNA	7	3	CELLxGENE collection 180bff9c-c8a5-4539-b13b-ddbc00d643e6; GSE147528	open	raw/leng2021 (EC and SFG h5ad); loader src/ad_sc_claims/build/leng2021.py			include	leng2021	human	human: AD
 lau2020	lau2020	PFC	snRNA	12	9	GSE157827	open	raw/lau2020 (GEO RAW tar); donors from Dataset S1; loader src/ad_sc_claims/build/lau2020.py			include	lau2020	human	human: AD
 sun2023	sun2023	PFC;hippocampus;thalamus;EC;MTG;AG	snRNA (microglia)	205	219	personal.broadinstitute.org/cboix/sun_victor_et_al_data (de-identified processed ROSMAP microglia); Synapse syn52293417 (raw, controlled)	open (processed)	raw/sun2023; loader src/ad_sc_claims/build/sun2023.py			include (microglia only)	sun2023	human	human: AD
 grubman2019	grubman2019	EC	snRNA	6	6	GSE138852	open	raw/grubman2019 (downloaded, not harmonised)			exclude: each GEO sample pools two donors and no donor label exists (user decision 2026-11-17)	grubman2019	human	human: AD
-xu2023		putamen	snRNA	4 AD	4	GEO GSE161045	open	raw/xu2023 (links to the PD project's copy); loader src/ad_sc_claims/build/xu2023.py			include	xu2023	human	human: AD
-chia2025		PFC	snRNA	4 AD	4	GEO GSE303823	open	raw/chia2025 (link to the PD project's conversion); loader src/ad_sc_claims/build/chia2025.py			include	chia2025	human	human: AD
-li2025		temporal	snRNA (10x)	29 AD	27	GEO GSE237718	open				include	li2025	human	human: AD
-dharshini2026		DLPFC (BA9); parietal (BA7); occipital (BA17)	snRNA (10x)	see loader	see loader	CELLxGENE 7bfa165b	open				include	dharshini2026	human	human: AD
-gse288295		hippocampus	multiome (RNA used); mouse	5xFAD 3/9/18 months	non-transgenic	GEO GSE288295	open				include	gse288295	mouse	mouse: 5xFAD
-zhou2020		cortex	snRNA (10x); mouse	5xFAD 3 (7 months)	3	GEO GSE140510	open				include	zhou2020	mouse	mouse: 5xFAD
-park2026		cortex	snRNA (10x); mouse	5xFAD 4; PS19 4; 5xFAD x PS19 4 (9 months)	4	GEO GSE304499	open				include	park2026	mouse	mouse: 5xFAD and PS19
-adbxd2023		cortex	snRNA (10x); mouse	5xFAD on BXD backgrounds	non-transgenic BXD	GEO GSE221702	open				include	adbxd2023	mouse	mouse: 5xFAD
-lee2021		hippocampus	snRNA (10x); mouse	PS2APP (3 ages)	non-transgenic	GEO GSE181786; GSE160512	open				include	lee2021	mouse	mouse: PS2APP
+xu2023	xu2023	putamen	snRNA	4 AD	4	GEO GSE161045	open	raw/xu2023 (links to the PD project's copy); loader src/ad_sc_claims/build/xu2023.py			include	xu2023	human	human: AD
+chia2025	chia2025	PFC	snRNA	4 AD	4	GEO GSE303823	open	raw/chia2025 (link to the PD project's conversion); loader src/ad_sc_claims/build/chia2025.py			include	chia2025	human	human: AD
+li2025	li2025	temporal	snRNA (10x)	29 AD	27	GEO GSE237718	open				include	li2025	human	human: AD
+dharshini2026	dharshini2026	DLPFC (BA9); parietal (BA7); occipital (BA17)	snRNA (10x)	see loader	see loader	CELLxGENE 7bfa165b	open				include	dharshini2026	human	human: AD
+gse288295	gse288295	hippocampus	multiome (RNA used); mouse	5xFAD 3/9/18 months	non-transgenic	GEO GSE288295	open				include	gse288295	mouse	mouse: 5xFAD
+zhou2020	zhou2020	cortex	snRNA (10x); mouse	5xFAD 3 (7 months)	3	GEO GSE140510	open				include	zhou2020	mouse	mouse: 5xFAD
+park2026	park2026	cortex	snRNA (10x); mouse	5xFAD 4; PS19 4; 5xFAD x PS19 4 (9 months)	4	GEO GSE304499	open				include	park2026	mouse	mouse: 5xFAD and PS19
+adbxd2023	adbxd2023	cortex	snRNA (10x); mouse	5xFAD on BXD backgrounds	non-transgenic BXD	GEO GSE221702	open				include	adbxd2023	mouse	mouse: 5xFAD
+lee2021	lee2021	hippocampus	snRNA (10x); mouse	PS2APP (3 ages)	non-transgenic	GEO GSE181786; GSE160512	open				include	lee2021	mouse	mouse: PS2APP

@@ -1,0 +1,27 @@
+# Marker records of Gabitto et al. 2024 (SEA-AD). Format: claims/SCHEMA.md.
+- id: gabitto2024-M01
+  paper: gabitto2024
+  datasets: [seaad]
+  level: subclass
+  label: Oligo_2
+  class: Oligodendrocytes
+  parent: oligodendrocytes
+  descriptor: myelinating
+  genes: [CNP]
+  quote: "(Oligo_2 and Oligo_4) were vulnerable early in both MTG and A9 (Fig. 7a); both supertypes are found throughout the cortical column in the BRAIN Initiative reference dataset18. CNP was expressed in both (albeit higher in Oligo_4)"
+  location: Results, Oligodendrocyte loss and remyelination by OPCs, para. 1
+  species: human
+  notes: "Supertype. The sentence continues: 'suggesting they are myelinating oligodendrocytes'. The paper infers the state from CNP ('suggesting'). The seaad dataset carries subclass labels only, so no data_label."
+- id: gabitto2024-M02
+  paper: gabitto2024
+  datasets: [seaad]
+  level: subclass
+  label: Oligo_4
+  class: Oligodendrocytes
+  parent: oligodendrocytes
+  descriptor: myelinating
+  genes: [CNP]
+  quote: "CNP was expressed in both (albeit higher in Oligo_4) (Fig. 7b), suggesting they are myelinating oligodendrocytes."
+  location: Results, Oligodendrocyte loss and remyelination by OPCs, para. 1
+  species: human
+  notes: "Supertype; 'both' refers to Oligo_2 and Oligo_4. The paper infers the state from CNP ('suggesting'). The seaad dataset carries subclass labels only, so no data_label."

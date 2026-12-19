@@ -1,0 +1,82 @@
+# Marker genes Sun et al. 2023 (Cell) name in the text for their immune cell types and microglial states.
+# Format: claims/SCHEMA.md.
+- id: sun2023-M01
+  paper: sun2023
+  datasets: [sun2023]
+  level: class
+  label: microglia
+  class: Microglia
+  genes: [CSF1R, CD74, C3]
+  quote: 12 clusters of microglia (clusters 0–8 and 10–12, marked by CSF1R, CD74 and C3)
+  location: Results, first section, para. 1
+  species: human
+- id: sun2023-M02
+  paper: sun2023
+  datasets: []
+  level: class
+  label: brain-associated macrophages
+  class: Immune (other)
+  genes: [MRC1, CD163, LYVE1]
+  quote: one cluster of brain-associated macrophages (BAMs, cluster 9, marked by MRC1, CD163 and LYVE1)
+  location: Results, first section, para. 1
+  species: human
+  notes: "The sun2023 dataset holds only the 12 microglial states, so this population has no label there."
+- id: sun2023-M03
+  paper: sun2023
+  datasets: []
+  level: class
+  label: T cells
+  class: T cells
+  genes: [CD3E, CD3G]
+  quote: one cluster of T cells (cluster 13, marked by CD3E and CD3G)
+  location: Results, first section, para. 1
+  species: human
+  notes: "The sun2023 dataset holds only the 12 microglial states, so this population has no label there."
+- id: sun2023-M04
+  paper: sun2023
+  datasets: [sun2023]
+  level: subclass
+  label: MG0
+  class: Microglia
+  parent: microglia
+  descriptor: homeostatic
+  genes: [P2RY12, CX3CR1]
+  quote: We annotated homeostatic microglia (MG0) with high expression of well-known homeostatic markers P2RY12 and CX3CR1
+  location: Results, first section, para. 2
+  species: human
+- id: sun2023-M05
+  paper: sun2023
+  datasets: [sun2023]
+  level: subclass
+  label: MG2
+  class: Microglia
+  parent: microglia
+  descriptor: inflammatory I
+  genes: [CPEB4, TMEM163, IL4R]
+  quote: We further annotated MG2 as inflammatory I (CPEB4/TMEM163/IL4R), MG8 as inflammatory II (LRRK2/SPON1/FOXP1) and MG10 as inflammatory III (IL1B/CCL3/RELB).
+  location: Results, first section, para. 2
+  species: human
+- id: sun2023-M06
+  paper: sun2023
+  datasets: [sun2023]
+  level: subclass
+  label: MG8
+  class: Microglia
+  parent: microglia
+  descriptor: inflammatory II
+  genes: [LRRK2, SPON1, FOXP1]
+  quote: We further annotated MG2 as inflammatory I (CPEB4/TMEM163/IL4R), MG8 as inflammatory II (LRRK2/SPON1/FOXP1) and MG10 as inflammatory III (IL1B/CCL3/RELB).
+  location: Results, first section, para. 2
+  species: human
+- id: sun2023-M07
+  paper: sun2023
+  datasets: [sun2023]
+  level: subclass
+  label: MG10
+  class: Microglia
+  parent: microglia
+  descriptor: inflammatory III
+  genes: [IL1B, CCL3, RELB]
+  quote: We further annotated MG2 as inflammatory I (CPEB4/TMEM163/IL4R), MG8 as inflammatory II (LRRK2/SPON1/FOXP1) and MG10 as inflammatory III (IL1B/CCL3/RELB).
+  location: Results, first section, para. 2
+  species: human

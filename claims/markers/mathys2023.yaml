@@ -1,0 +1,36 @@
+# Marker genes Mathys et al. 2023 (Cell) name in the text for their cell types. Format: claims/SCHEMA.md.
+- id: mathys2023-M01
+  paper: mathys2023
+  datasets: []
+  level: subclass
+  label: Inh LAMP5 RELN
+  class: Inhibitory neurons
+  parent: inhibitory neurons
+  genes: [RELN]
+  quote: the RELN-positive inhibitory neurons of the LAMP5 subclass (Inh LAMP5 RELN)
+  location: Results, Differences in cell type composition associated with cognitive impairment, para. 2
+  species: human
+  notes: "A subtype of the LAMP5 subclass; the text names only RELN as expressed."
+- id: mathys2023-M02
+  paper: mathys2023
+  datasets: []
+  level: subclass
+  label: Inh PTPRK FAM19A1
+  class: Inhibitory neurons
+  parent: inhibitory neurons
+  genes: [PTPRK, TAFA1]
+  quote: the subtype marked by the expression of PTPRK and FAM19A1 (Inh PTPRK FAM19A1)
+  location: Results, Differences in cell type composition associated with cognitive impairment, para. 2
+  species: human
+  notes: "The paper writes FAM19A1, the old symbol of TAFA1."
+- id: mathys2023-M03
+  paper: mathys2023
+  datasets: []
+  level: subclass
+  label: Inh SORCS1 TTN
+  class: Inhibitory neurons
+  parent: inhibitory neurons
+  genes: [SORCS1, TTN]
+  quote: the subtype marked by the expression of SORCS1 and TTN (Inh SORCS1 TTN)
+  location: Results, Differences in cell type composition associated with cognitive impairment, para. 2
+  species: human

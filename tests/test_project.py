@@ -1,4 +1,5 @@
-"""Checks of this project (run by CI): the config, the contrasts, the claim schema and every claim file.
+"""Checks of this project (run by CI): the config, the contrasts, the claim schema, every claim file, every
+experiment record and every marker record.
 
 Needs oktopy (requirements.txt; with pyyaml, jsonschema, pandas) and pytest:  pytest tests
 """
@@ -17,7 +18,7 @@ import oktopy  # noqa: E402
 from oktopy import config as cfg  # noqa: E402
 from oktopy import schema  # noqa: E402
 
-NOT_PAPERS = {"claims", "findings", "background", "questions", "synthesis", "experiments"}
+NOT_PAPERS = {"claims", "findings", "background", "questions", "synthesis", "experiments", "markers"}
 
 
 def test_oktopy_version_matches_the_pin():
@@ -81,7 +82,7 @@ def test_regions_have_glossary_rows():
 
 def test_schema_files_are_current():
     for name, built in (("claim", schema.claim_schema()), ("finding", schema.finding_schema()),
-                        ("experiment", schema.experiment_schema())):
+                        ("experiment", schema.experiment_schema()), ("marker", schema.marker_schema())):
         f = ROOT / "claims" / "schema" / f"{name}.schema.json"
         assert json.loads(f.read_text()) == built, "run `oktopy schema`"
         jsonschema.Draft7Validator.check_schema(built)
@@ -118,4 +119,13 @@ def test_experiments_follow_the_rules():
     claims in direction and comparison as its result says, and names its targets by gene symbol."""
     from oktopy import experiments
     problems = experiments.check_project(ROOT, claims=_claims())
+    assert not problems, "\n".join(f"{i} {f}: {m}" for i, f, m in problems[:30])
+
+
+def test_markers_follow_the_rules():
+    """claims/markers/<paper>.yaml (oktopy.markers): each record validates against the schema, has an id
+    <paper>-M<nn> in order, names a paper of the inventory, a class of config/harmonise.toml, datasets of the project
+    and genes by symbol, and a descriptor of the descriptor vocabulary."""
+    from oktopy import markers
+    problems = markers.check_project(ROOT)
     assert not problems, "\n".join(f"{i} {f}: {m}" for i, f, m in problems[:30])

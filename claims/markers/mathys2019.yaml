@@ -1,0 +1,116 @@
+# Marker genes that Mathys et al. 2019 (Nature) name in the text to identify their cell classes and subclasses.
+# Format: claims/SCHEMA.md. Shown in the atlas, never rated.
+- id: mathys2019-M01
+  paper: mathys2019
+  datasets: []
+  level: class
+  label: "excitatory neurons"
+  class: Excitatory neurons
+  genes: [NRGN]
+  quote: "We identified and annotated the major cell-types of the human brain by interrogating the expression patterns of known gene markers18,21, excitatory neurons (Ex; marked by NRGN), inhibitory neurons (In; GAD1)"
+  location: "Results, Cellular diversity of the aged human prefrontal cortex (first section), para. 1"
+  species: human
+  notes: "Abbreviated Ex in the paper."
+- id: mathys2019-M02
+  paper: mathys2019
+  datasets: []
+  level: class
+  label: "inhibitory neurons"
+  class: Inhibitory neurons
+  genes: [GAD1]
+  quote: "We identified and annotated the major cell-types of the human brain by interrogating the expression patterns of known gene markers18,21, excitatory neurons (Ex; marked by NRGN), inhibitory neurons (In; GAD1)"
+  location: "Results, Cellular diversity of the aged human prefrontal cortex (first section), para. 1"
+  species: human
+  notes: "Abbreviated In in the paper."
+- id: mathys2019-M03
+  paper: mathys2019
+  datasets: []
+  level: class
+  label: "astrocytes"
+  class: Astrocytes
+  genes: [AQP4]
+  quote: "astrocytes (Ast; AQP4), oligodendrocytes (Oli; MBP), microglia (Mic; CSF1R, CD74), oligodendrocyte progenitor cells (Opc; VCAN), endothelial cells (End; FLT1)"
+  location: "Results, Cellular diversity of the aged human prefrontal cortex (first section), para. 1"
+  species: human
+  notes: "Abbreviated Ast in the paper."
+- id: mathys2019-M04
+  paper: mathys2019
+  datasets: []
+  level: class
+  label: "oligodendrocytes"
+  class: Oligodendrocytes
+  genes: [MBP]
+  quote: "astrocytes (Ast; AQP4), oligodendrocytes (Oli; MBP), microglia (Mic; CSF1R, CD74), oligodendrocyte progenitor cells (Opc; VCAN), endothelial cells (End; FLT1)"
+  location: "Results, Cellular diversity of the aged human prefrontal cortex (first section), para. 1"
+  species: human
+  notes: "Abbreviated Oli in the paper."
+- id: mathys2019-M05
+  paper: mathys2019
+  datasets: []
+  level: class
+  label: "microglia"
+  class: Microglia
+  genes: [CSF1R, CD74]
+  quote: "astrocytes (Ast; AQP4), oligodendrocytes (Oli; MBP), microglia (Mic; CSF1R, CD74), oligodendrocyte progenitor cells (Opc; VCAN), endothelial cells (End; FLT1)"
+  location: "Results, Cellular diversity of the aged human prefrontal cortex (first section), para. 1"
+  species: human
+  notes: "Abbreviated Mic in the paper."
+- id: mathys2019-M06
+  paper: mathys2019
+  datasets: []
+  level: class
+  label: "oligodendrocyte progenitor cells"
+  class: OPCs
+  genes: [VCAN]
+  quote: "astrocytes (Ast; AQP4), oligodendrocytes (Oli; MBP), microglia (Mic; CSF1R, CD74), oligodendrocyte progenitor cells (Opc; VCAN), endothelial cells (End; FLT1)"
+  location: "Results, Cellular diversity of the aged human prefrontal cortex (first section), para. 1"
+  species: human
+  notes: "Abbreviated Opc in the paper."
+- id: mathys2019-M07
+  paper: mathys2019
+  datasets: []
+  level: class
+  label: "endothelial cells"
+  class: Endothelial
+  genes: [FLT1]
+  quote: "astrocytes (Ast; AQP4), oligodendrocytes (Oli; MBP), microglia (Mic; CSF1R, CD74), oligodendrocyte progenitor cells (Opc; VCAN), endothelial cells (End; FLT1)"
+  location: "Results, Cellular diversity of the aged human prefrontal cortex (first section), para. 1"
+  species: human
+  notes: "Abbreviated End in the paper. The pericyte marker of the same sentence is written 'ITI', which is not a gene symbol; no pericyte record was written."
+- id: mathys2019-M08
+  paper: mathys2019
+  datasets: []
+  level: subclass
+  label: "Ex4"
+  class: Excitatory neurons
+  parent: "excitatory neurons"
+  descriptor: "AD pathology-associated"
+  genes: [LINGO1, RASGEF1B, SLC26A3]
+  quote: "AD pathology-associated Ex4 neurons were marked by LINGO1, RASGEF1B, and SLC26A3"
+  location: "Results, Identification of AD-associated cellular subpopulations, para. 2"
+  species: human
+- id: mathys2019-M09
+  paper: mathys2019
+  datasets: []
+  level: subclass
+  label: "Oli0"
+  class: Oligodendrocytes
+  parent: "oligodendrocytes"
+  descriptor: "AD pathology-associated"
+  genes: [CADM2, QDPR, NLGN1, CRYAB]
+  quote: "AD pathology-associated Oli0 cells were marked by CADM2, QDPR, NLGN1, and CRYAB"
+  location: "Results, Identification of AD-associated cellular subpopulations, para. 2"
+  species: human
+- id: mathys2019-M10
+  paper: mathys2019
+  datasets: []
+  level: subclass
+  label: "Mic1"
+  class: Microglia
+  parent: "microglia"
+  descriptor: "AD-associated"
+  genes: [CD74, HLA-DRB1]
+  quote: "AD-associated Mic1 subpopulation marker genes significantly overlap (p ≤ 0.01; one-sided Fisher’s exact test) with mouse disease-associated25 and late-response microglia23 marker genes, including MHC-II genes CD74 and HLA-DRB1"
+  location: "Results, Identification of AD-associated cellular subpopulations, para. 3"
+  species: human
+  notes: "The genes named are the Mic1 marker genes shared with mouse disease-associated and late-response microglia markers. The same paragraph also names APOE among 'many Mic1 marker genes'."

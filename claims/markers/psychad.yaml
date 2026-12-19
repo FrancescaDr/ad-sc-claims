@@ -1,0 +1,94 @@
+# Marker genes that Lee et al. 2026 (Nature, PsychAD atlas) name in the text to identify their cell classes and
+# subclasses. Format: claims/SCHEMA.md. Shown in the atlas, never rated.
+# The text names no marker genes for the eight classes (EN, IN, Astro, Oligo, OPC, Immune, Mural, Endo) or for the EN
+# subclasses (named by layer and projection type); those are in figures and supplementary tables only.
+# No data_label: the dataset's author labels are subtypes (e.g. IN_SST_EDNRA); IN_LAMP5_LHX6, IN_LAMP5_RELN and
+# IN_PVALB_CHC also occur as dataset labels, written the same as the subclass label.
+- id: psychad-M01
+  paper: psychad
+  datasets: [psychad]
+  level: subclass
+  label: "IN_LAMP5_LHX6"
+  class: Inhibitory neurons
+  parent: "IN"
+  descriptor: "ivy cells"
+  genes: [LAMP5, LHX6]
+  quote: "IN subclasses were determined using their characteristic marker genes (Fig. 2d and Supplementary Fig. 3i); LAMP5+LHX6+ ivy cells (IN_LAMP5_LHX6), LAMP5+RELN+ neurogliaform cells (IN_LAMP5_RELN), parvalbumin+ basket cells (IN_PVALB), parvalbumin+ chandelier cells (IN_PVALB_CHC)"
+  location: "Results, Unified cellular taxonomy of the human DPLFC, para. 2"
+  species: human
+- id: psychad-M02
+  paper: psychad
+  datasets: [psychad]
+  level: subclass
+  label: "IN_LAMP5_RELN"
+  class: Inhibitory neurons
+  parent: "IN"
+  descriptor: "neurogliaform cells"
+  genes: [LAMP5, RELN]
+  quote: "IN subclasses were determined using their characteristic marker genes (Fig. 2d and Supplementary Fig. 3i); LAMP5+LHX6+ ivy cells (IN_LAMP5_LHX6), LAMP5+RELN+ neurogliaform cells (IN_LAMP5_RELN), parvalbumin+ basket cells (IN_PVALB), parvalbumin+ chandelier cells (IN_PVALB_CHC)"
+  location: "Results, Unified cellular taxonomy of the human DPLFC, para. 2"
+  species: human
+- id: psychad-M03
+  paper: psychad
+  datasets: [psychad]
+  level: subclass
+  label: "IN_PVALB"
+  class: Inhibitory neurons
+  parent: "IN"
+  descriptor: "basket cells"
+  genes: [PVALB]
+  quote: "IN subclasses were determined using their characteristic marker genes (Fig. 2d and Supplementary Fig. 3i); LAMP5+LHX6+ ivy cells (IN_LAMP5_LHX6), LAMP5+RELN+ neurogliaform cells (IN_LAMP5_RELN), parvalbumin+ basket cells (IN_PVALB), parvalbumin+ chandelier cells (IN_PVALB_CHC)"
+  location: "Results, Unified cellular taxonomy of the human DPLFC, para. 2"
+  species: human
+  notes: "The text writes the protein name parvalbumin; symbol PVALB."
+- id: psychad-M04
+  paper: psychad
+  datasets: [psychad]
+  level: subclass
+  label: "IN_PVALB_CHC"
+  class: Inhibitory neurons
+  parent: "IN"
+  descriptor: "chandelier cells"
+  genes: [PVALB]
+  quote: "IN subclasses were determined using their characteristic marker genes (Fig. 2d and Supplementary Fig. 3i); LAMP5+LHX6+ ivy cells (IN_LAMP5_LHX6), LAMP5+RELN+ neurogliaform cells (IN_LAMP5_RELN), parvalbumin+ basket cells (IN_PVALB), parvalbumin+ chandelier cells (IN_PVALB_CHC)"
+  location: "Results, Unified cellular taxonomy of the human DPLFC, para. 2"
+  species: human
+  notes: "The text writes the protein name parvalbumin; symbol PVALB."
+- id: psychad-M05
+  paper: psychad
+  datasets: [psychad]
+  level: subclass
+  label: "IN_SST"
+  class: Inhibitory neurons
+  parent: "IN"
+  descriptor: "Martinotti and non-Martinotti cells"
+  genes: [SST]
+  quote: "parvalbumin+ chandelier cells (IN_PVALB_CHC), somatostatin+ Martinotti and non-Martinotti cells (IN_SST), VIP+ inhibitory neurons (IN_VIP) and ADARB2+ homologues of mouse Sncg+ inhibitory neurons10 (IN_ADARB2)"
+  location: "Results, Unified cellular taxonomy of the human DPLFC, para. 2"
+  species: human
+  notes: "Continues the sentence that opens 'IN subclasses were determined using their characteristic marker genes'. The text writes the protein name somatostatin; symbol SST. SST is also the RNAscope probe for IN_SST (Methods, RNAscope probe design)."
+- id: psychad-M06
+  paper: psychad
+  datasets: [psychad]
+  level: subclass
+  label: "IN_VIP"
+  class: Inhibitory neurons
+  parent: "IN"
+  genes: [VIP]
+  quote: "parvalbumin+ chandelier cells (IN_PVALB_CHC), somatostatin+ Martinotti and non-Martinotti cells (IN_SST), VIP+ inhibitory neurons (IN_VIP) and ADARB2+ homologues of mouse Sncg+ inhibitory neurons10 (IN_ADARB2)"
+  location: "Results, Unified cellular taxonomy of the human DPLFC, para. 2"
+  species: human
+  notes: "Continues the sentence that opens 'IN subclasses were determined using their characteristic marker genes'."
+- id: psychad-M07
+  paper: psychad
+  datasets: [psychad]
+  level: subclass
+  label: "IN_ADARB2"
+  class: Inhibitory neurons
+  parent: "IN"
+  descriptor: "homologues of mouse Sncg+ inhibitory neurons"
+  genes: [ADARB2]
+  quote: "parvalbumin+ chandelier cells (IN_PVALB_CHC), somatostatin+ Martinotti and non-Martinotti cells (IN_SST), VIP+ inhibitory neurons (IN_VIP) and ADARB2+ homologues of mouse Sncg+ inhibitory neurons10 (IN_ADARB2)"
+  location: "Results, Unified cellular taxonomy of the human DPLFC, para. 2"
+  species: human
+  notes: "Continues the sentence that opens 'IN subclasses were determined using their characteristic marker genes'. Sncg names the mouse homologue population, not a marker of IN_ADARB2."

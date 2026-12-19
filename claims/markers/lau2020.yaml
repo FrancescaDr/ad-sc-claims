@@ -1,0 +1,93 @@
+# Marker records of Lau et al. 2020 (PNAS). Format: claims/SCHEMA.md.
+- id: lau2020-M01
+  paper: lau2020
+  datasets: [lau2020]
+  level: class
+  label: astrocytes
+  class: Astrocytes
+  genes: [AQP4]
+  quote: "categorized into the following six major cell types according to their individual transcriptome profiles and previously reported cell-type markers: astrocytes (AQP4+, 11.9 ± 1.4% of total nuclei)"
+  location: Results, Single-Nucleus Transcriptome Profiling of the Prefrontal Cortex in AD, para. 2
+  species: human
+  notes: "The same paragraph proposes ADGRV1, GPC5 and RYR3 as novel astrocyte markers; they were found after annotation, not used for it, so they are not listed in genes."
+- id: lau2020-M02
+  paper: lau2020
+  datasets: [lau2020]
+  level: class
+  label: endothelial cells
+  class: Endothelial
+  genes: [CLDN5]
+  quote: "endothelial cells (CLDN5+, 2.3 ± 0.5%)"
+  location: Results, Single-Nucleus Transcriptome Profiling of the Prefrontal Cortex in AD, para. 2
+  species: human
+  notes: "One of six major cell types categorized by previously reported cell-type markers. The paper also proposes ABCB1 and EBF1 as novel markers; not used for annotation, so not in genes."
+- id: lau2020-M03
+  paper: lau2020
+  datasets: [lau2020]
+  level: class
+  label: excitatory neurons
+  class: Excitatory neurons
+  genes: [CAMK2A]
+  quote: "excitatory neurons (CAMK2A+, 45.2 ± 1.7%)"
+  location: Results, Single-Nucleus Transcriptome Profiling of the Prefrontal Cortex in AD, para. 2
+  species: human
+  notes: "One of six major cell types categorized by previously reported cell-type markers. The paper also proposes CBLN2 and LDB2 as novel markers; not used for annotation, so not in genes."
+- id: lau2020-M04
+  paper: lau2020
+  datasets: [lau2020]
+  level: class
+  label: inhibitory neurons
+  class: Inhibitory neurons
+  genes: [GAD1]
+  quote: "inhibitory neurons (GAD1+, 14.1 ± 0.9%)"
+  location: Results, Single-Nucleus Transcriptome Profiling of the Prefrontal Cortex in AD, para. 2
+  species: human
+  notes: "One of six major cell types categorized by previously reported cell-type markers. The paper also proposes LHFPL3 and PCDH15 as novel markers; not used for annotation, so not in genes."
+- id: lau2020-M05
+  paper: lau2020
+  datasets: [lau2020]
+  level: class
+  label: microglia
+  class: Microglia
+  genes: [C3]
+  quote: "microglia (C3+, 4.7 ± 0.6%)"
+  location: Results, Single-Nucleus Transcriptome Profiling of the Prefrontal Cortex in AD, para. 2
+  species: human
+  notes: "One of six major cell types categorized by previously reported cell-type markers. The paper also proposes LRMDA and DOCK8 as novel markers; not used for annotation, so not in genes."
+- id: lau2020-M06
+  paper: lau2020
+  datasets: [lau2020]
+  level: class
+  label: oligodendrocytes
+  class: Oligodendrocytes
+  genes: [MBP]
+  quote: "and oligodendrocytes (MBP+, 21.8 ± 2.5%)"
+  location: Results, Single-Nucleus Transcriptome Profiling of the Prefrontal Cortex in AD, para. 2
+  species: human
+  notes: "One of six major cell types categorized by previously reported cell-type markers. The paper also proposes PLP1 and ST18 as novel markers; not used for annotation, so not in genes. The paper defines no separate OPC class."
+- id: lau2020-M07
+  paper: lau2020
+  datasets: [lau2020]
+  level: subclass
+  label: o3
+  class: Oligodendrocytes
+  parent: oligodendrocytes
+  descriptor: mature myelinated
+  genes: [MAG, MOBP, OPALIN]
+  quote: "Along the oligodendroglial lineage, myelinated mature oligodendrocytes exhibit enriched expression of MAG, MOBP, and OPALIN (21). Therefore, we concluded that the o3 and o5 subpopulations were mature myelinated oligodendrocytes."
+  location: Results, The Disrupted Subpopulation Heterogeneity of Astrocytes and Oligodendrocytes Contributes to Neuronal Dysfunction in AD, para. 3
+  species: human
+  notes: "AD-down-regulated subpopulation. The paper assigns the identity from the enriched expression of these known markers."
+- id: lau2020-M08
+  paper: lau2020
+  datasets: [lau2020]
+  level: subclass
+  label: o5
+  class: Oligodendrocytes
+  parent: oligodendrocytes
+  descriptor: mature myelinated
+  genes: [MAG, MOBP, OPALIN]
+  quote: "Along the oligodendroglial lineage, myelinated mature oligodendrocytes exhibit enriched expression of MAG, MOBP, and OPALIN (21). Therefore, we concluded that the o3 and o5 subpopulations were mature myelinated oligodendrocytes."
+  location: Results, The Disrupted Subpopulation Heterogeneity of Astrocytes and Oligodendrocytes Contributes to Neuronal Dysfunction in AD, para. 3
+  species: human
+  notes: "AD-down-regulated subpopulation. The paper assigns the identity from the enriched expression of these known markers."

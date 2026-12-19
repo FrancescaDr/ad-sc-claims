@@ -1,0 +1,302 @@
+# Marker genes that Xu et al. 2023 (Nat Aging, putamen of AD, PD and control donors) name in the text to identify their
+# cell classes and subclasses. Format: claims/SCHEMA.md. Shown in the atlas, never rated.
+# No data_label: the dataset carries no author labels (Leiden clusters).
+# Class records take the full lists of Methods, Cell-type identification; Results, first section, para. 1 names a
+# subset of the same genes for the same classes ("including ...").
+- id: xu2023-M01
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "Ast-0"
+  class: Astrocytes
+  parent: "astrocytes"
+  descriptor: "homeostatic"
+  genes: [GPC5, NRXN1]
+  quote: "Twenty-four genes for Ast-0 (for example GPC5, NRXN1); 261 genes for Ast-1, including AD risk genes APOE, CLU and APOC1 and 160 genes for Ast-2 (for example, DPP10, GFAP) were identified to be conserved marker genes"
+  location: "Results, Conserved existence of three distinct astrocyte subtypes, para. 1"
+  species: human
+  notes: "Examples of 24 conserved marker genes. Descriptor from Results, Three astrocyte subsets represent distinct activation states, para. 1 ('Ast-0 represented homeostatic astrocytes')."
+- id: xu2023-M02
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "Ast-1"
+  class: Astrocytes
+  parent: "astrocytes"
+  descriptor: "activated"
+  genes: [APOE, CLU, APOC1]
+  quote: "Twenty-four genes for Ast-0 (for example GPC5, NRXN1); 261 genes for Ast-1, including AD risk genes APOE, CLU and APOC1 and 160 genes for Ast-2 (for example, DPP10, GFAP) were identified to be conserved marker genes"
+  location: "Results, Conserved existence of three distinct astrocyte subtypes, para. 1"
+  species: human
+  notes: "Examples of 261 conserved marker genes. Descriptor from the next section ('Ast-1 and Ast-2 both represented activated astrocytes with distinct activation states'). Reactive astrocyte markers (S100B, VIM, MT2A, MT1E, CRYAB, MT1G) are only 'significantly higher' in Ast-1 and are not listed."
+- id: xu2023-M03
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "Ast-2"
+  class: Astrocytes
+  parent: "astrocytes"
+  descriptor: "activated"
+  genes: [DPP10, GFAP]
+  quote: "Twenty-four genes for Ast-0 (for example GPC5, NRXN1); 261 genes for Ast-1, including AD risk genes APOE, CLU and APOC1 and 160 genes for Ast-2 (for example, DPP10, GFAP) were identified to be conserved marker genes"
+  location: "Results, Conserved existence of three distinct astrocyte subtypes, para. 1"
+  species: human
+  notes: "Examples of 160 conserved marker genes. Descriptor from the next section ('Ast-1 and Ast-2 both represented activated astrocytes with distinct activation states'). CD44 and TNC ('uniquely enriched in Ast-2', used for RNAscope validation) are not listed."
+- id: xu2023-M04
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "T cell cluster"
+  class: T cells
+  parent: "immune cells"
+  genes: [BCL11B, CD247, SKAP1]
+  quote: "Conserved marker genes of T cell cluster included T cell-specific markers BCL11B, CD247 and SKAP131,32"
+  location: "Results, Four distinct immune cell populations in the human brain, para. 1"
+  species: human
+  notes: "SKAP131,32 in the text is SKAP1 followed by references 31 and 32."
+- id: xu2023-M05
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "perivascular macrophages"
+  class: Immune (other)
+  parent: "immune cells"
+  genes: [MRC1, LYVE1, CD163, F13A1]
+  quote: "Perivascular macrophages (PVMs) and microglia shared macrophage markers CSF1R and C1QB but can be distinguished by the expression of PVM-specific markers such as MRC1, LYVE1, CD163 and F13A1"
+  location: "Results, Four distinct immune cell populations in the human brain, para. 1"
+  species: human
+  notes: "Abbreviated PVMs. Only the PVM-specific markers are listed; CSF1R and C1QB are shared with microglia."
+- id: xu2023-M06
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "microglia"
+  class: Microglia
+  parent: "immune cells"
+  genes: [P2RY12, CX3CR1]
+  quote: "can be distinguished by the expression of PVM-specific markers such as MRC1, LYVE1, CD163 and F13A1 (Fig. 4c and Extended Data Fig. 6a) and microglia-specific markers such as P2RY12 and CX3CR133–35"
+  location: "Results, Four distinct immune cell populations in the human brain, para. 1"
+  species: human
+  notes: "Only the microglia-specific markers are listed; CSF1R and C1QB are shared with PVMs. CX3CR133–35 in the text is CX3CR1 followed by references 33-35."
+- id: xu2023-M07
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "Micr-0"
+  class: Microglia
+  parent: "microglia"
+  descriptor: "homeostatic"
+  genes: [FRMD4A, ST6GALNAC3]
+  quote: "FRMD4A and ST6GALNAC3 were identified as the marker genes of Micr-0, whereas activated microglia markers such as APOE, HLA-DRA, HLA-DPB1, FTH1 and FTL were identified as the marker genes of Micr-1"
+  location: "Results, Four distinct immune cell populations in the human brain, para. 2"
+  species: human
+  notes: "Descriptor from para. 1 ('Micr-0 and Micr-1 represented homeostatic and activated microglia, respectively')."
+- id: xu2023-M08
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "Micr-1"
+  class: Microglia
+  parent: "microglia"
+  descriptor: "activated"
+  genes: [APOE, HLA-DRA, HLA-DPB1, FTH1, FTL]
+  quote: "FRMD4A and ST6GALNAC3 were identified as the marker genes of Micr-0, whereas activated microglia markers such as APOE, HLA-DRA, HLA-DPB1, FTH1 and FTL were identified as the marker genes of Micr-1"
+  location: "Results, Four distinct immune cell populations in the human brain, para. 2"
+  species: human
+  notes: "Descriptor from para. 1. AIF1 and APOC1 ('unique enrichment' in Micr-1, validated by in situ hybridization, para. 1) are not listed."
+- id: xu2023-M09
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "MSNs"
+  class: Inhibitory neurons
+  parent: "neurons"
+  genes: [PPP1R1B, MEIS2]
+  quote: "The expression of PPP1R1B and MEIS2, MSN marker genes53,54, versus ELAVL255, broadly distinguished the MSNs from the interneurons"
+  location: "Results, Neuronal diversity of the human putamen, para. 1"
+  species: human
+  notes: "Medium spiny neurons (GABAergic projection neurons of the striatum). Methods, Neuronal cell subcluster analysis, lists the same genes for MSNs."
+- id: xu2023-M10
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "mD1"
+  class: Inhibitory neurons
+  parent: "MSNs"
+  genes: [DRD1, TAC1, STXBP6, EPHA4]
+  quote: "The co-expression of DRD1 with TAC1 by ‘mD1’ and ‘pD1’ neurons is consistent with their D1 neuron identity. The expression of STXBP6 and EPHA4 in mD1 neurons indicates their matrix compartment localization"
+  location: "Results, Neuronal diversity of the human putamen, para. 1"
+  species: human
+- id: xu2023-M11
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "pD1"
+  class: Inhibitory neurons
+  parent: "MSNs"
+  genes: [KCNIP1, BACH2, PDYN]
+  quote: "whereas the expression of KCNIP1, BACH2 and the D1-patch– specific marker PDYN in pD1 neurons indicates patch compartment localization"
+  location: "Results, Neuronal diversity of the human putamen, para. 1"
+  species: human
+  notes: "DRD1 and TAC1 come from the preceding sentence ('The co-expression of DRD1 with TAC1 by ‘mD1’ and ‘pD1’ neurons is consistent with their D1 neuron identity'); both sentences together exceed 40 words. DRD1 and TAC1 (D1 MSN genes) are named in a nearby sentence, not in the quote."
+- id: xu2023-M12
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "ncD1"
+  class: Inhibitory neurons
+  parent: "MSNs"
+  descriptor: "non-canonical D1"
+  genes: [DRD1, RXFP2, FAM210B, MPP3]
+  quote: "In contrast, ‘ncD1’ neurons expressed DRD1 but had a very low levels of TAC1 expression (thus named ‘non-canonical D1’). Moreover, ncD1 expressed multiple unique marker genes, such as RXFP2, FAM210B and MPP3"
+  location: "Results, Neuronal diversity of the human putamen, para. 1"
+  species: human
+  notes: "TAC1 is low in ncD1 and is not listed."
+- id: xu2023-M13
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "mD2"
+  class: Inhibitory neurons
+  parent: "MSNs"
+  genes: [DRD2, PENK]
+  quote: "the co-expression of DRD2 with PENK by ‘mD2’ and ‘pD2’ neurons is consistent with their D2 neuron identity, and the matrix/patch marker genes indicate matrix versus patch localization of mD2 and pD2 respectively"
+  location: "Results, Neuronal diversity of the human putamen, para. 1"
+  species: human
+  notes: "The sentence does not name the matrix marker genes that separate mD2 from pD2; they are not listed (Methods names matrix MSN markers STXBP6, EPHA4)."
+- id: xu2023-M14
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "pD2"
+  class: Inhibitory neurons
+  parent: "MSNs"
+  genes: [DRD2, PENK]
+  quote: "the co-expression of DRD2 with PENK by ‘mD2’ and ‘pD2’ neurons is consistent with their D2 neuron identity, and the matrix/patch marker genes indicate matrix versus patch localization of mD2 and pD2 respectively"
+  location: "Results, Neuronal diversity of the human putamen, para. 1"
+  species: human
+  notes: "The sentence does not name the patch marker genes that separate pD2 from mD2; they are not listed (Methods names patch MSN markers KCNIP1, BACH2)."
+- id: xu2023-M15
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "ncD2"
+  class: Inhibitory neurons
+  parent: "MSNs"
+  descriptor: "non-canonical D2 MSN"
+  genes: [POU6F2, LGR5, FHAD1]
+  quote: "Furthermore, ncD2 expressed multiple unique marker genes, such as POU6F2, LGR5 and FHAD1, supporting its unique identity"
+  location: "Results, Neuronal diversity of the human putamen, para. 1"
+  species: human
+  notes: "DRD2 comes from an earlier sentence of the paragraph ('‘ncD2,’ the non-canonical D2 MSN, expressed DRD2 but had a low expression level of PENK'). PENK (low) and TAC1 ('aberrantly high levels') are not listed. DRD2 (D2 MSN gene) is named in a nearby sentence, not in the quote."
+- id: xu2023-M16
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "hMSN"
+  class: Inhibitory neurons
+  parent: "MSNs"
+  descriptor: "hybrid MSN"
+  genes: [DRD1, DRD2, TAC1, PENK, RXFP1, MKX, JAG1]
+  quote: "The third type of non-canonical MSN exhibited expression of both dopamine receptor genes and both TAC1 and PENK, named hybrid MSN (hMSN) herein. hMSN expressed unique conserved marker genes RXFP1, MKX and JAG1"
+  location: "Results, Neuronal diversity of the human putamen, para. 1"
+  species: human
+  notes: "'Both dopamine receptor genes' refers to DRD1 and DRD2, named earlier in the paragraph."
+- id: xu2023-M17
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "in.PDGFD"
+  class: Inhibitory neurons
+  parent: "interneurons"
+  genes: [PDGFD, OPN3, PTHLH]
+  quote: "The ‘in.PDGFD’ neurons had specific and robust expression of PDGFD, OPN3 and PTHLH"
+  location: "Results, Neuronal diversity of the human putamen, para. 2"
+  species: human
+- id: xu2023-M18
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "in.CALB2"
+  class: Inhibitory neurons
+  parent: "interneurons"
+  genes: [CALB2, TAC3]
+  quote: "Cluster ‘in.CALB2’ co-expressed calretinin (CALB2) and TAC3"
+  location: "Results, Neuronal diversity of the human putamen, para. 2"
+  species: human
+- id: xu2023-M19
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "in.TH"
+  class: Neurons (other)
+  parent: "interneurons"
+  genes: [TH, SLC6A3, SLC18A2, BNC2, ALDH1A1]
+  quote: "The ‘in.TH’ neurons robustly expressed tyrosine hydroxylase (TH), dopamine reuptake transporter SLC6A3, vesicular monoamine transporter-2 SLC18A2, dopaminergic neuron-specific transcription factor BNC2 and ALDH1A1"
+  location: "Results, Neuronal diversity of the human putamen, para. 2"
+  species: human
+  notes: "Class Neurons (other) because the paper calls their identity dopaminergic."
+- id: xu2023-M20
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "in.SST"
+  class: Inhibitory neurons
+  parent: "interneurons"
+  genes: [SST, NPY, NOS1]
+  quote: "The ‘in.SST’ neurons expressed SST, NPY and NOS1"
+  location: "Results, Neuronal diversity of the human putamen, para. 2"
+  species: human
+- id: xu2023-M21
+  paper: xu2023
+  datasets: [xu2023]
+  level: subclass
+  label: "in.SLC5A7"
+  class: Neurons (other)
+  parent: "interneurons"
+  genes: [SLC5A7, CHAT, LHX8]
+  quote: "The ‘in.SLC5A7’ cluster expressed the high-affinity choline uptake transporter SLC5A7, choline acetyltransferase CHAT and the key cholinergic neuronal function regulator LHX8"
+  location: "Results, Neuronal diversity of the human putamen, para. 2"
+  species: human
+  notes: "Class Neurons (other) because the paper calls them cholinergic."
+- id: xu2023-M22
+  paper: xu2023
+  datasets: [xu2023]
+  level: class
+  label: "astrocytes"
+  class: Astrocytes
+  genes: [GFAP, AQP4, SLC1A2, ALDH1L1, GJA1, SLC1A3]
+  quote: "Cell type was manually annotated based on the expression for the following known marker genes: astrocytes (GFAP, AQP4, SLC1A2, ALDH1L1, GJA1, SLC1A3)"
+  location: "Methods, Cell-type identification, para. 1"
+  species: human
+- id: xu2023-M23
+  paper: xu2023
+  datasets: [xu2023]
+  level: class
+  label: "neurons"
+  class: Neurons (other)
+  genes: [SYT1, SNAP25, RBFOX1, RBFOX3, GRIK2, GRIA1, GRIN2B, GAD1, GAD2, GRIN1]
+  quote: "neurons (SYT1, SNAP25, RBFOX1, RBFOX3, GRIK2, GRIA1, GRIN2B, GAD1, GAD2, GRIN1)"
+  location: "Methods, Cell-type identification, para. 1"
+  species: human
+  notes: "One neuron class covering MSNs and interneurons; the paper splits it only at subclass level."
+- id: xu2023-M24
+  paper: xu2023
+  datasets: [xu2023]
+  level: class
+  label: "oligodendrocytes"
+  class: Oligodendrocytes
+  genes: [MOG, MBP, MOBP, PLP1, CLDN11, SOX10, OLIG1, OLIG2]
+  quote: "oligodendrocytes (MOG, MBP, MOBP, PLP1, CLDN11, SOX10, OLIG1, OLIG2) and oligodendrocyte precursors (VCAN, PCDH15, MEGF11, SOX10, OLIG1, OLIG2)"
+  location: "Methods, Cell-type identification, para. 1"
+  species: human
+- id: xu2023-M25
+  paper: xu2023
+  datasets: [xu2023]
+  level: class
+  label: "oligodendrocyte precursors"
+  class: OPCs
+  genes: [VCAN, PCDH15, MEGF11, SOX10, OLIG1, OLIG2]
+  quote: "oligodendrocytes (MOG, MBP, MOBP, PLP1, CLDN11, SOX10, OLIG1, OLIG2) and oligodendrocyte precursors (VCAN, PCDH15, MEGF11, SOX10, OLIG1, OLIG2)"
+  location: "Methods, Cell-type identification, para. 1"
+  species: human

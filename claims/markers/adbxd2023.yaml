@@ -1,0 +1,33 @@
+- id: adbxd2023-M01
+  paper: adbxd2023
+  datasets: [adbxd2023]
+  level: class
+  label: immune – other
+  class: Immune (other)
+  genes: [Ccl5, Nkg7]
+  quote: "For the mouse, 37 of 47 total downregulated genes were in the immune – other cluster 11 with lymphocyte marker genes CCL5 and NKG7."
+  location: Results, Downregulated genes regulate neuronal processes, para. 1
+  species: mouse
+  notes: "Text of the bioRxiv preprint (10.1101/2022.04.12.487877 v3). Cluster 11 of the integrated human-mouse space; the paper writes mouse genes in human case there. The paper calls CCL5 and NKG7 lymphocyte markers but does not name the lymphocyte type."
+- id: adbxd2023-M02
+  paper: adbxd2023
+  datasets: [adbxd2023]
+  level: class
+  label: excitatory
+  class: Excitatory neurons
+  genes: [Slc17a7, Slc17a6]
+  quote: "Neuronal clusters were classified as excitatory or inhibitory based on SLC17A7/SLC17A6, and GAD1/GAD2 expression, respectively."
+  location: Methods, Integrated dataset analyses, para. 1
+  species: mouse
+  notes: "Text of the bioRxiv preprint (10.1101/2022.04.12.487877 v3). Classification of neuronal clusters in the integrated human-mouse space, where mouse genes carry human names; the paper writes SLC17A7/SLC17A6 as alternatives."
+- id: adbxd2023-M03
+  paper: adbxd2023
+  datasets: [adbxd2023]
+  level: class
+  label: inhibitory
+  class: Inhibitory neurons
+  genes: [Gad1, Gad2]
+  quote: "Neuronal clusters were classified as excitatory or inhibitory based on SLC17A7/SLC17A6, and GAD1/GAD2 expression, respectively."
+  location: Methods, Integrated dataset analyses, para. 1
+  species: mouse
+  notes: "Text of the bioRxiv preprint (10.1101/2022.04.12.487877 v3). Classification of neuronal clusters in the integrated human-mouse space, where mouse genes carry human names; the paper writes GAD1/GAD2 as alternatives."
