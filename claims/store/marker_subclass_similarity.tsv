@@ -1,0 +1,781 @@
+marker_a	marker_b	class	species	jaccard	n_shared	shared
+chia2025-M08	dharshini2026-M06	Microglia	human	0.0	0	
+chia2025-M08	dharshini2026-M07	Microglia	human	0.0	0	
+chia2025-M08	dharshini2026-M08	Microglia	human	0.0	0	
+chia2025-M08	dharshini2026-M09	Microglia	human	0.0	0	
+chia2025-M08	green2024-M01	Microglia	human	0.0	0	
+chia2025-M08	green2024-M02	Microglia	human	0.0	0	
+chia2025-M08	green2024-M03	Microglia	human	0.0	0	
+chia2025-M08	green2024-M04	Microglia	human	0.0	0	
+chia2025-M08	green2024-M05	Microglia	human	0.0	0	
+chia2025-M08	green2024-M06	Microglia	human	0.0	0	
+chia2025-M08	green2024-M07	Microglia	human	0.0	0	
+chia2025-M08	green2024-M08	Microglia	human	0.125	1	APOE
+chia2025-M08	green2024-M09	Microglia	human	0.125	1	APOE
+chia2025-M08	mathys2019-M10	Microglia	human	0.125	1	CD74
+chia2025-M08	sun2023-M04	Microglia	human	0.125	1	P2RY12
+chia2025-M08	sun2023-M05	Microglia	human	0.0	0	
+chia2025-M08	sun2023-M06	Microglia	human	0.0	0	
+chia2025-M08	sun2023-M07	Microglia	human	0.0	0	
+chia2025-M08	xu2023-M06	Microglia	human	0.125	1	P2RY12
+chia2025-M08	xu2023-M07	Microglia	human	0.0	0	
+chia2025-M08	xu2023-M08	Microglia	human	0.0909	1	APOE
+dharshini2026-M01	dharshini2026-M12	Excitatory neurons	human	0.25	1	RORB
+dharshini2026-M01	dharshini2026-M13	Excitatory neurons	human	0.25	1	RORB
+dharshini2026-M01	leng2021-M01	Excitatory neurons	human	0.2	1	RORB
+dharshini2026-M01	leng2021-M02	Excitatory neurons	human	0.2	1	RORB
+dharshini2026-M01	leng2021-M03	Excitatory neurons	human	0.0	0	
+dharshini2026-M01	leng2021-M04	Excitatory neurons	human	0.2	1	RORB
+dharshini2026-M01	leng2021-M05	Excitatory neurons	human	0.2	1	RORB
+dharshini2026-M01	mathys2019-M08	Excitatory neurons	human	0.0	0	
+dharshini2026-M02	dharshini2026-M03	Astrocytes	human	0.3333	1	SLC1A2
+dharshini2026-M02	dharshini2026-M04	Astrocytes	human	0.0	0	
+dharshini2026-M02	dharshini2026-M05	Astrocytes	human	0.0	0	
+dharshini2026-M02	green2024-M10	Astrocytes	human	0.0	0	
+dharshini2026-M02	green2024-M11	Astrocytes	human	0.0	0	
+dharshini2026-M02	green2024-M12	Astrocytes	human	0.0	0	
+dharshini2026-M02	green2024-M13	Astrocytes	human	0.0	0	
+dharshini2026-M02	green2024-M14	Astrocytes	human	0.0	0	
+dharshini2026-M02	green2024-M15	Astrocytes	human	0.0	0	
+dharshini2026-M02	leng2021-M06	Astrocytes	human	0.0	0	
+dharshini2026-M02	leng2021-M07	Astrocytes	human	0.0	0	
+dharshini2026-M02	leng2021-M08	Astrocytes	human	0.0	0	
+dharshini2026-M02	xu2023-M01	Astrocytes	human	0.0	0	
+dharshini2026-M02	xu2023-M02	Astrocytes	human	0.0	0	
+dharshini2026-M02	xu2023-M03	Astrocytes	human	0.0	0	
+dharshini2026-M03	dharshini2026-M04	Astrocytes	human	0.0	0	
+dharshini2026-M03	dharshini2026-M05	Astrocytes	human	0.0	0	
+dharshini2026-M03	green2024-M10	Astrocytes	human	0.0	0	
+dharshini2026-M03	green2024-M11	Astrocytes	human	0.0	0	
+dharshini2026-M03	green2024-M12	Astrocytes	human	0.0	0	
+dharshini2026-M03	green2024-M13	Astrocytes	human	0.0	0	
+dharshini2026-M03	green2024-M14	Astrocytes	human	0.0	0	
+dharshini2026-M03	green2024-M15	Astrocytes	human	0.0	0	
+dharshini2026-M03	leng2021-M06	Astrocytes	human	0.0	0	
+dharshini2026-M03	leng2021-M07	Astrocytes	human	0.0	0	
+dharshini2026-M03	leng2021-M08	Astrocytes	human	0.0	0	
+dharshini2026-M03	xu2023-M01	Astrocytes	human	0.0	0	
+dharshini2026-M03	xu2023-M02	Astrocytes	human	0.0	0	
+dharshini2026-M03	xu2023-M03	Astrocytes	human	0.0	0	
+dharshini2026-M04	dharshini2026-M05	Astrocytes	human	0.2	1	GFAP
+dharshini2026-M04	green2024-M10	Astrocytes	human	0.0	0	
+dharshini2026-M04	green2024-M11	Astrocytes	human	0.25	1	GFAP
+dharshini2026-M04	green2024-M12	Astrocytes	human	0.5	2	GFAP;OSMR
+dharshini2026-M04	green2024-M13	Astrocytes	human	0.0	0	
+dharshini2026-M04	green2024-M14	Astrocytes	human	0.0	0	
+dharshini2026-M04	green2024-M15	Astrocytes	human	0.0	0	
+dharshini2026-M04	leng2021-M06	Astrocytes	human	0.3333	1	GFAP
+dharshini2026-M04	leng2021-M07	Astrocytes	human	0.3333	1	GFAP
+dharshini2026-M04	leng2021-M08	Astrocytes	human	0.3333	1	GFAP
+dharshini2026-M04	xu2023-M01	Astrocytes	human	0.0	0	
+dharshini2026-M04	xu2023-M02	Astrocytes	human	0.0	0	
+dharshini2026-M04	xu2023-M03	Astrocytes	human	0.25	1	GFAP
+dharshini2026-M05	green2024-M10	Astrocytes	human	0.0	0	
+dharshini2026-M05	green2024-M11	Astrocytes	human	0.25	1	GFAP
+dharshini2026-M05	green2024-M12	Astrocytes	human	0.2	1	GFAP
+dharshini2026-M05	green2024-M13	Astrocytes	human	0.0	0	
+dharshini2026-M05	green2024-M14	Astrocytes	human	0.0	0	
+dharshini2026-M05	green2024-M15	Astrocytes	human	0.0	0	
+dharshini2026-M05	leng2021-M06	Astrocytes	human	0.3333	1	GFAP
+dharshini2026-M05	leng2021-M07	Astrocytes	human	0.3333	1	GFAP
+dharshini2026-M05	leng2021-M08	Astrocytes	human	0.3333	1	GFAP
+dharshini2026-M05	xu2023-M01	Astrocytes	human	0.0	0	
+dharshini2026-M05	xu2023-M02	Astrocytes	human	0.0	0	
+dharshini2026-M05	xu2023-M03	Astrocytes	human	0.25	1	GFAP
+dharshini2026-M06	dharshini2026-M07	Microglia	human	0.0	0	
+dharshini2026-M06	dharshini2026-M08	Microglia	human	0.0	0	
+dharshini2026-M06	dharshini2026-M09	Microglia	human	0.0	0	
+dharshini2026-M06	green2024-M01	Microglia	human	1.0	1	CX3CR1
+dharshini2026-M06	green2024-M02	Microglia	human	0.0	0	
+dharshini2026-M06	green2024-M03	Microglia	human	0.0	0	
+dharshini2026-M06	green2024-M04	Microglia	human	0.0	0	
+dharshini2026-M06	green2024-M05	Microglia	human	0.0	0	
+dharshini2026-M06	green2024-M06	Microglia	human	0.0	0	
+dharshini2026-M06	green2024-M07	Microglia	human	0.0	0	
+dharshini2026-M06	green2024-M08	Microglia	human	0.0	0	
+dharshini2026-M06	green2024-M09	Microglia	human	0.0	0	
+dharshini2026-M06	mathys2019-M10	Microglia	human	0.0	0	
+dharshini2026-M06	sun2023-M04	Microglia	human	0.5	1	CX3CR1
+dharshini2026-M06	sun2023-M05	Microglia	human	0.0	0	
+dharshini2026-M06	sun2023-M06	Microglia	human	0.0	0	
+dharshini2026-M06	sun2023-M07	Microglia	human	0.0	0	
+dharshini2026-M06	xu2023-M06	Microglia	human	0.5	1	CX3CR1
+dharshini2026-M06	xu2023-M07	Microglia	human	0.0	0	
+dharshini2026-M06	xu2023-M08	Microglia	human	0.0	0	
+dharshini2026-M07	dharshini2026-M08	Microglia	human	0.0	0	
+dharshini2026-M07	dharshini2026-M09	Microglia	human	0.0	0	
+dharshini2026-M07	green2024-M01	Microglia	human	0.0	0	
+dharshini2026-M07	green2024-M02	Microglia	human	0.0	0	
+dharshini2026-M07	green2024-M03	Microglia	human	0.0	0	
+dharshini2026-M07	green2024-M04	Microglia	human	0.0	0	
+dharshini2026-M07	green2024-M05	Microglia	human	0.0	0	
+dharshini2026-M07	green2024-M06	Microglia	human	0.0	0	
+dharshini2026-M07	green2024-M07	Microglia	human	0.0	0	
+dharshini2026-M07	green2024-M08	Microglia	human	0.0	0	
+dharshini2026-M07	green2024-M09	Microglia	human	0.0	0	
+dharshini2026-M07	mathys2019-M10	Microglia	human	0.0	0	
+dharshini2026-M07	sun2023-M04	Microglia	human	0.0	0	
+dharshini2026-M07	sun2023-M05	Microglia	human	0.0	0	
+dharshini2026-M07	sun2023-M06	Microglia	human	0.0	0	
+dharshini2026-M07	sun2023-M07	Microglia	human	0.0	0	
+dharshini2026-M07	xu2023-M06	Microglia	human	0.0	0	
+dharshini2026-M07	xu2023-M07	Microglia	human	0.0	0	
+dharshini2026-M07	xu2023-M08	Microglia	human	0.0	0	
+dharshini2026-M08	dharshini2026-M09	Microglia	human	0.0	0	
+dharshini2026-M08	green2024-M01	Microglia	human	0.0	0	
+dharshini2026-M08	green2024-M02	Microglia	human	0.0	0	
+dharshini2026-M08	green2024-M03	Microglia	human	0.0	0	
+dharshini2026-M08	green2024-M04	Microglia	human	0.0	0	
+dharshini2026-M08	green2024-M05	Microglia	human	0.0	0	
+dharshini2026-M08	green2024-M06	Microglia	human	0.0	0	
+dharshini2026-M08	green2024-M07	Microglia	human	0.0	0	
+dharshini2026-M08	green2024-M08	Microglia	human	0.0	0	
+dharshini2026-M08	green2024-M09	Microglia	human	0.0	0	
+dharshini2026-M08	mathys2019-M10	Microglia	human	0.0	0	
+dharshini2026-M08	sun2023-M04	Microglia	human	0.0	0	
+dharshini2026-M08	sun2023-M05	Microglia	human	0.0	0	
+dharshini2026-M08	sun2023-M06	Microglia	human	0.0	0	
+dharshini2026-M08	sun2023-M07	Microglia	human	0.0	0	
+dharshini2026-M08	xu2023-M06	Microglia	human	0.0	0	
+dharshini2026-M08	xu2023-M07	Microglia	human	0.0	0	
+dharshini2026-M08	xu2023-M08	Microglia	human	0.0	0	
+dharshini2026-M09	green2024-M01	Microglia	human	0.0	0	
+dharshini2026-M09	green2024-M02	Microglia	human	0.0	0	
+dharshini2026-M09	green2024-M03	Microglia	human	0.0	0	
+dharshini2026-M09	green2024-M04	Microglia	human	0.0	0	
+dharshini2026-M09	green2024-M05	Microglia	human	0.0	0	
+dharshini2026-M09	green2024-M06	Microglia	human	0.0	0	
+dharshini2026-M09	green2024-M07	Microglia	human	0.0	0	
+dharshini2026-M09	green2024-M08	Microglia	human	0.0	0	
+dharshini2026-M09	green2024-M09	Microglia	human	0.0	0	
+dharshini2026-M09	mathys2019-M10	Microglia	human	0.0	0	
+dharshini2026-M09	sun2023-M04	Microglia	human	0.0	0	
+dharshini2026-M09	sun2023-M05	Microglia	human	0.0	0	
+dharshini2026-M09	sun2023-M06	Microglia	human	0.0	0	
+dharshini2026-M09	sun2023-M07	Microglia	human	0.0	0	
+dharshini2026-M09	xu2023-M06	Microglia	human	0.0	0	
+dharshini2026-M09	xu2023-M07	Microglia	human	0.0	0	
+dharshini2026-M09	xu2023-M08	Microglia	human	0.0	0	
+dharshini2026-M10	dharshini2026-M11	Oligodendrocytes	human	0.0	0	
+dharshini2026-M10	gabitto2024-M01	Oligodendrocytes	human	0.0	0	
+dharshini2026-M10	gabitto2024-M02	Oligodendrocytes	human	0.0	0	
+dharshini2026-M10	green2024-M16	Oligodendrocytes	human	0.0	0	
+dharshini2026-M10	green2024-M17	Oligodendrocytes	human	0.0	0	
+dharshini2026-M10	lau2020-M07	Oligodendrocytes	human	0.3333	1	OPALIN
+dharshini2026-M10	lau2020-M08	Oligodendrocytes	human	0.3333	1	OPALIN
+dharshini2026-M10	mathys2019-M09	Oligodendrocytes	human	0.0	0	
+dharshini2026-M10	zhou2020-M01	Oligodendrocytes	human	0.0	0	
+dharshini2026-M10	zhou2020-M02	Oligodendrocytes	human	0.0	0	
+dharshini2026-M10	zhou2020-M03	Oligodendrocytes	human	0.0	0	
+dharshini2026-M11	gabitto2024-M01	Oligodendrocytes	human	0.0	0	
+dharshini2026-M11	gabitto2024-M02	Oligodendrocytes	human	0.0	0	
+dharshini2026-M11	green2024-M16	Oligodendrocytes	human	0.0	0	
+dharshini2026-M11	green2024-M17	Oligodendrocytes	human	0.0	0	
+dharshini2026-M11	lau2020-M07	Oligodendrocytes	human	0.0	0	
+dharshini2026-M11	lau2020-M08	Oligodendrocytes	human	0.0	0	
+dharshini2026-M11	mathys2019-M09	Oligodendrocytes	human	0.0	0	
+dharshini2026-M11	zhou2020-M01	Oligodendrocytes	human	0.0	0	
+dharshini2026-M11	zhou2020-M02	Oligodendrocytes	human	0.0	0	
+dharshini2026-M11	zhou2020-M03	Oligodendrocytes	human	0.0	0	
+dharshini2026-M12	dharshini2026-M13	Excitatory neurons	human	0.3333	1	RORB
+dharshini2026-M12	leng2021-M01	Excitatory neurons	human	0.25	1	RORB
+dharshini2026-M12	leng2021-M02	Excitatory neurons	human	0.25	1	RORB
+dharshini2026-M12	leng2021-M03	Excitatory neurons	human	0.0	0	
+dharshini2026-M12	leng2021-M04	Excitatory neurons	human	0.25	1	RORB
+dharshini2026-M12	leng2021-M05	Excitatory neurons	human	0.25	1	RORB
+dharshini2026-M12	mathys2019-M08	Excitatory neurons	human	0.0	0	
+dharshini2026-M13	leng2021-M01	Excitatory neurons	human	0.25	1	RORB
+dharshini2026-M13	leng2021-M02	Excitatory neurons	human	0.25	1	RORB
+dharshini2026-M13	leng2021-M03	Excitatory neurons	human	0.0	0	
+dharshini2026-M13	leng2021-M04	Excitatory neurons	human	0.25	1	RORB
+dharshini2026-M13	leng2021-M05	Excitatory neurons	human	0.25	1	RORB
+dharshini2026-M13	mathys2019-M08	Excitatory neurons	human	0.0	0	
+gabitto2024-M01	gabitto2024-M02	Oligodendrocytes	human	1.0	1	CNP
+gabitto2024-M01	green2024-M16	Oligodendrocytes	human	0.0	0	
+gabitto2024-M01	green2024-M17	Oligodendrocytes	human	0.0	0	
+gabitto2024-M01	lau2020-M07	Oligodendrocytes	human	0.0	0	
+gabitto2024-M01	lau2020-M08	Oligodendrocytes	human	0.0	0	
+gabitto2024-M01	mathys2019-M09	Oligodendrocytes	human	0.0	0	
+gabitto2024-M01	zhou2020-M01	Oligodendrocytes	human	0.0	0	
+gabitto2024-M01	zhou2020-M02	Oligodendrocytes	human	0.0	0	
+gabitto2024-M01	zhou2020-M03	Oligodendrocytes	human	0.0	0	
+gabitto2024-M02	green2024-M16	Oligodendrocytes	human	0.0	0	
+gabitto2024-M02	green2024-M17	Oligodendrocytes	human	0.0	0	
+gabitto2024-M02	lau2020-M07	Oligodendrocytes	human	0.0	0	
+gabitto2024-M02	lau2020-M08	Oligodendrocytes	human	0.0	0	
+gabitto2024-M02	mathys2019-M09	Oligodendrocytes	human	0.0	0	
+gabitto2024-M02	zhou2020-M01	Oligodendrocytes	human	0.0	0	
+gabitto2024-M02	zhou2020-M02	Oligodendrocytes	human	0.0	0	
+gabitto2024-M02	zhou2020-M03	Oligodendrocytes	human	0.0	0	
+green2024-M01	green2024-M02	Microglia	human	0.0	0	
+green2024-M01	green2024-M03	Microglia	human	0.0	0	
+green2024-M01	green2024-M04	Microglia	human	0.0	0	
+green2024-M01	green2024-M05	Microglia	human	0.0	0	
+green2024-M01	green2024-M06	Microglia	human	0.0	0	
+green2024-M01	green2024-M07	Microglia	human	0.0	0	
+green2024-M01	green2024-M08	Microglia	human	0.0	0	
+green2024-M01	green2024-M09	Microglia	human	0.0	0	
+green2024-M01	mathys2019-M10	Microglia	human	0.0	0	
+green2024-M01	sun2023-M04	Microglia	human	0.5	1	CX3CR1
+green2024-M01	sun2023-M05	Microglia	human	0.0	0	
+green2024-M01	sun2023-M06	Microglia	human	0.0	0	
+green2024-M01	sun2023-M07	Microglia	human	0.0	0	
+green2024-M01	xu2023-M06	Microglia	human	0.5	1	CX3CR1
+green2024-M01	xu2023-M07	Microglia	human	0.0	0	
+green2024-M01	xu2023-M08	Microglia	human	0.0	0	
+green2024-M02	green2024-M03	Microglia	human	0.0	0	
+green2024-M02	green2024-M04	Microglia	human	0.0	0	
+green2024-M02	green2024-M05	Microglia	human	0.0	0	
+green2024-M02	green2024-M06	Microglia	human	0.0	0	
+green2024-M02	green2024-M07	Microglia	human	0.0	0	
+green2024-M02	green2024-M08	Microglia	human	0.0	0	
+green2024-M02	green2024-M09	Microglia	human	0.0	0	
+green2024-M02	mathys2019-M10	Microglia	human	0.0	0	
+green2024-M02	sun2023-M04	Microglia	human	0.0	0	
+green2024-M02	sun2023-M05	Microglia	human	0.3333	1	TMEM163
+green2024-M02	sun2023-M06	Microglia	human	0.0	0	
+green2024-M02	sun2023-M07	Microglia	human	0.0	0	
+green2024-M02	xu2023-M06	Microglia	human	0.0	0	
+green2024-M02	xu2023-M07	Microglia	human	0.0	0	
+green2024-M02	xu2023-M08	Microglia	human	0.0	0	
+green2024-M03	green2024-M04	Microglia	human	0.0	0	
+green2024-M03	green2024-M05	Microglia	human	0.0	0	
+green2024-M03	green2024-M06	Microglia	human	0.0	0	
+green2024-M03	green2024-M07	Microglia	human	0.0	0	
+green2024-M03	green2024-M08	Microglia	human	0.0	0	
+green2024-M03	green2024-M09	Microglia	human	0.0	0	
+green2024-M03	mathys2019-M10	Microglia	human	0.0	0	
+green2024-M03	sun2023-M04	Microglia	human	0.0	0	
+green2024-M03	sun2023-M05	Microglia	human	0.0	0	
+green2024-M03	sun2023-M06	Microglia	human	0.0	0	
+green2024-M03	sun2023-M07	Microglia	human	0.0	0	
+green2024-M03	xu2023-M06	Microglia	human	0.0	0	
+green2024-M03	xu2023-M07	Microglia	human	0.0	0	
+green2024-M03	xu2023-M08	Microglia	human	0.0	0	
+green2024-M04	green2024-M05	Microglia	human	0.0	0	
+green2024-M04	green2024-M06	Microglia	human	0.0	0	
+green2024-M04	green2024-M07	Microglia	human	0.0	0	
+green2024-M04	green2024-M08	Microglia	human	0.0	0	
+green2024-M04	green2024-M09	Microglia	human	0.0	0	
+green2024-M04	mathys2019-M10	Microglia	human	0.0	0	
+green2024-M04	sun2023-M04	Microglia	human	0.0	0	
+green2024-M04	sun2023-M05	Microglia	human	0.0	0	
+green2024-M04	sun2023-M06	Microglia	human	0.0	0	
+green2024-M04	sun2023-M07	Microglia	human	0.0	0	
+green2024-M04	xu2023-M06	Microglia	human	0.0	0	
+green2024-M04	xu2023-M07	Microglia	human	0.0	0	
+green2024-M04	xu2023-M08	Microglia	human	0.0	0	
+green2024-M05	green2024-M06	Microglia	human	0.0	0	
+green2024-M05	green2024-M07	Microglia	human	0.0	0	
+green2024-M05	green2024-M08	Microglia	human	0.0	0	
+green2024-M05	green2024-M09	Microglia	human	0.0	0	
+green2024-M05	mathys2019-M10	Microglia	human	0.0	0	
+green2024-M05	sun2023-M04	Microglia	human	0.0	0	
+green2024-M05	sun2023-M05	Microglia	human	0.0	0	
+green2024-M05	sun2023-M06	Microglia	human	0.0	0	
+green2024-M05	sun2023-M07	Microglia	human	0.0	0	
+green2024-M05	xu2023-M06	Microglia	human	0.0	0	
+green2024-M05	xu2023-M07	Microglia	human	0.0	0	
+green2024-M05	xu2023-M08	Microglia	human	0.0	0	
+green2024-M06	green2024-M07	Microglia	human	0.0	0	
+green2024-M06	green2024-M08	Microglia	human	0.0	0	
+green2024-M06	green2024-M09	Microglia	human	0.0	0	
+green2024-M06	mathys2019-M10	Microglia	human	0.0	0	
+green2024-M06	sun2023-M04	Microglia	human	0.0	0	
+green2024-M06	sun2023-M05	Microglia	human	0.0	0	
+green2024-M06	sun2023-M06	Microglia	human	0.0	0	
+green2024-M06	sun2023-M07	Microglia	human	0.3333	2	CCL3;IL1B
+green2024-M06	xu2023-M06	Microglia	human	0.0	0	
+green2024-M06	xu2023-M07	Microglia	human	0.0	0	
+green2024-M06	xu2023-M08	Microglia	human	0.0	0	
+green2024-M07	green2024-M08	Microglia	human	0.0	0	
+green2024-M07	green2024-M09	Microglia	human	0.0	0	
+green2024-M07	mathys2019-M10	Microglia	human	0.0	0	
+green2024-M07	sun2023-M04	Microglia	human	0.0	0	
+green2024-M07	sun2023-M05	Microglia	human	0.0	0	
+green2024-M07	sun2023-M06	Microglia	human	0.0	0	
+green2024-M07	sun2023-M07	Microglia	human	0.0	0	
+green2024-M07	xu2023-M06	Microglia	human	0.0	0	
+green2024-M07	xu2023-M07	Microglia	human	0.0	0	
+green2024-M07	xu2023-M08	Microglia	human	0.0	0	
+green2024-M08	green2024-M09	Microglia	human	0.3333	1	APOE
+green2024-M08	mathys2019-M10	Microglia	human	0.0	0	
+green2024-M08	sun2023-M04	Microglia	human	0.0	0	
+green2024-M08	sun2023-M05	Microglia	human	0.0	0	
+green2024-M08	sun2023-M06	Microglia	human	0.0	0	
+green2024-M08	sun2023-M07	Microglia	human	0.0	0	
+green2024-M08	xu2023-M06	Microglia	human	0.0	0	
+green2024-M08	xu2023-M07	Microglia	human	0.0	0	
+green2024-M08	xu2023-M08	Microglia	human	0.1667	1	APOE
+green2024-M09	mathys2019-M10	Microglia	human	0.0	0	
+green2024-M09	sun2023-M04	Microglia	human	0.0	0	
+green2024-M09	sun2023-M05	Microglia	human	0.0	0	
+green2024-M09	sun2023-M06	Microglia	human	0.0	0	
+green2024-M09	sun2023-M07	Microglia	human	0.0	0	
+green2024-M09	xu2023-M06	Microglia	human	0.0	0	
+green2024-M09	xu2023-M07	Microglia	human	0.0	0	
+green2024-M09	xu2023-M08	Microglia	human	0.1667	1	APOE
+green2024-M10	green2024-M11	Astrocytes	human	0.0	0	
+green2024-M10	green2024-M12	Astrocytes	human	0.0	0	
+green2024-M10	green2024-M13	Astrocytes	human	0.0	0	
+green2024-M10	green2024-M14	Astrocytes	human	0.0	0	
+green2024-M10	green2024-M15	Astrocytes	human	0.0	0	
+green2024-M10	leng2021-M06	Astrocytes	human	0.0	0	
+green2024-M10	leng2021-M07	Astrocytes	human	0.0	0	
+green2024-M10	leng2021-M08	Astrocytes	human	0.0	0	
+green2024-M10	xu2023-M01	Astrocytes	human	0.0	0	
+green2024-M10	xu2023-M02	Astrocytes	human	0.0	0	
+green2024-M10	xu2023-M03	Astrocytes	human	0.0	0	
+green2024-M11	green2024-M12	Astrocytes	human	0.25	1	GFAP
+green2024-M11	green2024-M13	Astrocytes	human	0.0	0	
+green2024-M11	green2024-M14	Astrocytes	human	0.0	0	
+green2024-M11	green2024-M15	Astrocytes	human	0.0	0	
+green2024-M11	leng2021-M06	Astrocytes	human	0.5	1	GFAP
+green2024-M11	leng2021-M07	Astrocytes	human	0.5	1	GFAP
+green2024-M11	leng2021-M08	Astrocytes	human	0.5	1	GFAP
+green2024-M11	xu2023-M01	Astrocytes	human	0.0	0	
+green2024-M11	xu2023-M02	Astrocytes	human	0.0	0	
+green2024-M11	xu2023-M03	Astrocytes	human	1.0	2	GFAP;DPP10
+green2024-M12	green2024-M13	Astrocytes	human	0.0	0	
+green2024-M12	green2024-M14	Astrocytes	human	0.0	0	
+green2024-M12	green2024-M15	Astrocytes	human	0.0	0	
+green2024-M12	leng2021-M06	Astrocytes	human	0.3333	1	GFAP
+green2024-M12	leng2021-M07	Astrocytes	human	0.3333	1	GFAP
+green2024-M12	leng2021-M08	Astrocytes	human	0.3333	1	GFAP
+green2024-M12	xu2023-M01	Astrocytes	human	0.0	0	
+green2024-M12	xu2023-M02	Astrocytes	human	0.0	0	
+green2024-M12	xu2023-M03	Astrocytes	human	0.25	1	GFAP
+green2024-M13	green2024-M14	Astrocytes	human	0.0	0	
+green2024-M13	green2024-M15	Astrocytes	human	0.0	0	
+green2024-M13	leng2021-M06	Astrocytes	human	0.0	0	
+green2024-M13	leng2021-M07	Astrocytes	human	0.0	0	
+green2024-M13	leng2021-M08	Astrocytes	human	0.0	0	
+green2024-M13	xu2023-M01	Astrocytes	human	0.0	0	
+green2024-M13	xu2023-M02	Astrocytes	human	0.0	0	
+green2024-M13	xu2023-M03	Astrocytes	human	0.0	0	
+green2024-M14	green2024-M15	Astrocytes	human	0.0	0	
+green2024-M14	leng2021-M06	Astrocytes	human	0.0	0	
+green2024-M14	leng2021-M07	Astrocytes	human	0.0	0	
+green2024-M14	leng2021-M08	Astrocytes	human	0.0	0	
+green2024-M14	xu2023-M01	Astrocytes	human	0.0	0	
+green2024-M14	xu2023-M02	Astrocytes	human	0.0	0	
+green2024-M14	xu2023-M03	Astrocytes	human	0.0	0	
+green2024-M15	leng2021-M06	Astrocytes	human	0.0	0	
+green2024-M15	leng2021-M07	Astrocytes	human	0.0	0	
+green2024-M15	leng2021-M08	Astrocytes	human	0.0	0	
+green2024-M15	xu2023-M01	Astrocytes	human	0.0	0	
+green2024-M15	xu2023-M02	Astrocytes	human	0.0	0	
+green2024-M15	xu2023-M03	Astrocytes	human	0.0	0	
+green2024-M16	green2024-M17	Oligodendrocytes	human	0.2	1	SLC38A2
+green2024-M16	lau2020-M07	Oligodendrocytes	human	0.0	0	
+green2024-M16	lau2020-M08	Oligodendrocytes	human	0.0	0	
+green2024-M16	mathys2019-M09	Oligodendrocytes	human	0.1667	1	QDPR
+green2024-M16	zhou2020-M01	Oligodendrocytes	human	0.0	0	
+green2024-M16	zhou2020-M02	Oligodendrocytes	human	0.0	0	
+green2024-M16	zhou2020-M03	Oligodendrocytes	human	0.0	0	
+green2024-M17	lau2020-M07	Oligodendrocytes	human	0.0	0	
+green2024-M17	lau2020-M08	Oligodendrocytes	human	0.0	0	
+green2024-M17	mathys2019-M09	Oligodendrocytes	human	0.0	0	
+green2024-M17	zhou2020-M01	Oligodendrocytes	human	0.0	0	
+green2024-M17	zhou2020-M02	Oligodendrocytes	human	0.0	0	
+green2024-M17	zhou2020-M03	Oligodendrocytes	human	0.0	0	
+green2024-M18	green2024-M19	OPCs	human	0.0	0	
+green2024-M20	green2024-M21	Inhibitory neurons	human	1.0	1	SST
+green2024-M20	green2024-M22	Inhibitory neurons	human	0.0	0	
+green2024-M20	green2024-M23	Inhibitory neurons	human	0.0	0	
+green2024-M20	green2024-M24	Inhibitory neurons	human	0.3333	1	SST
+green2024-M20	mathys2023-M01	Inhibitory neurons	human	0.0	0	
+green2024-M20	mathys2023-M02	Inhibitory neurons	human	0.0	0	
+green2024-M20	mathys2023-M03	Inhibitory neurons	human	0.0	0	
+green2024-M20	psychad-M01	Inhibitory neurons	human	0.0	0	
+green2024-M20	psychad-M02	Inhibitory neurons	human	0.0	0	
+green2024-M20	psychad-M03	Inhibitory neurons	human	0.0	0	
+green2024-M20	psychad-M04	Inhibitory neurons	human	0.0	0	
+green2024-M20	psychad-M05	Inhibitory neurons	human	1.0	1	SST
+green2024-M20	psychad-M06	Inhibitory neurons	human	0.0	0	
+green2024-M20	psychad-M07	Inhibitory neurons	human	0.0	0	
+green2024-M20	xu2023-M09	Inhibitory neurons	human	0.0	0	
+green2024-M20	xu2023-M10	Inhibitory neurons	human	0.0	0	
+green2024-M20	xu2023-M11	Inhibitory neurons	human	0.0	0	
+green2024-M20	xu2023-M12	Inhibitory neurons	human	0.0	0	
+green2024-M20	xu2023-M13	Inhibitory neurons	human	0.0	0	
+green2024-M20	xu2023-M14	Inhibitory neurons	human	0.0	0	
+green2024-M20	xu2023-M15	Inhibitory neurons	human	0.0	0	
+green2024-M20	xu2023-M16	Inhibitory neurons	human	0.0	0	
+green2024-M20	xu2023-M17	Inhibitory neurons	human	0.0	0	
+green2024-M20	xu2023-M18	Inhibitory neurons	human	0.0	0	
+green2024-M20	xu2023-M20	Inhibitory neurons	human	0.3333	1	SST
+green2024-M21	green2024-M22	Inhibitory neurons	human	0.0	0	
+green2024-M21	green2024-M23	Inhibitory neurons	human	0.0	0	
+green2024-M21	green2024-M24	Inhibitory neurons	human	0.3333	1	SST
+green2024-M21	mathys2023-M01	Inhibitory neurons	human	0.0	0	
+green2024-M21	mathys2023-M02	Inhibitory neurons	human	0.0	0	
+green2024-M21	mathys2023-M03	Inhibitory neurons	human	0.0	0	
+green2024-M21	psychad-M01	Inhibitory neurons	human	0.0	0	
+green2024-M21	psychad-M02	Inhibitory neurons	human	0.0	0	
+green2024-M21	psychad-M03	Inhibitory neurons	human	0.0	0	
+green2024-M21	psychad-M04	Inhibitory neurons	human	0.0	0	
+green2024-M21	psychad-M05	Inhibitory neurons	human	1.0	1	SST
+green2024-M21	psychad-M06	Inhibitory neurons	human	0.0	0	
+green2024-M21	psychad-M07	Inhibitory neurons	human	0.0	0	
+green2024-M21	xu2023-M09	Inhibitory neurons	human	0.0	0	
+green2024-M21	xu2023-M10	Inhibitory neurons	human	0.0	0	
+green2024-M21	xu2023-M11	Inhibitory neurons	human	0.0	0	
+green2024-M21	xu2023-M12	Inhibitory neurons	human	0.0	0	
+green2024-M21	xu2023-M13	Inhibitory neurons	human	0.0	0	
+green2024-M21	xu2023-M14	Inhibitory neurons	human	0.0	0	
+green2024-M21	xu2023-M15	Inhibitory neurons	human	0.0	0	
+green2024-M21	xu2023-M16	Inhibitory neurons	human	0.0	0	
+green2024-M21	xu2023-M17	Inhibitory neurons	human	0.0	0	
+green2024-M21	xu2023-M18	Inhibitory neurons	human	0.0	0	
+green2024-M21	xu2023-M20	Inhibitory neurons	human	0.3333	1	SST
+green2024-M22	green2024-M23	Inhibitory neurons	human	0.5	1	PVALB
+green2024-M22	green2024-M24	Inhibitory neurons	human	0.0	0	
+green2024-M22	mathys2023-M01	Inhibitory neurons	human	0.0	0	
+green2024-M22	mathys2023-M02	Inhibitory neurons	human	0.0	0	
+green2024-M22	mathys2023-M03	Inhibitory neurons	human	0.0	0	
+green2024-M22	psychad-M01	Inhibitory neurons	human	0.0	0	
+green2024-M22	psychad-M02	Inhibitory neurons	human	0.0	0	
+green2024-M22	psychad-M03	Inhibitory neurons	human	1.0	1	PVALB
+green2024-M22	psychad-M04	Inhibitory neurons	human	1.0	1	PVALB
+green2024-M22	psychad-M05	Inhibitory neurons	human	0.0	0	
+green2024-M22	psychad-M06	Inhibitory neurons	human	0.0	0	
+green2024-M22	psychad-M07	Inhibitory neurons	human	0.0	0	
+green2024-M22	xu2023-M09	Inhibitory neurons	human	0.0	0	
+green2024-M22	xu2023-M10	Inhibitory neurons	human	0.0	0	
+green2024-M22	xu2023-M11	Inhibitory neurons	human	0.0	0	
+green2024-M22	xu2023-M12	Inhibitory neurons	human	0.0	0	
+green2024-M22	xu2023-M13	Inhibitory neurons	human	0.0	0	
+green2024-M22	xu2023-M14	Inhibitory neurons	human	0.0	0	
+green2024-M22	xu2023-M15	Inhibitory neurons	human	0.0	0	
+green2024-M22	xu2023-M16	Inhibitory neurons	human	0.0	0	
+green2024-M22	xu2023-M17	Inhibitory neurons	human	0.0	0	
+green2024-M22	xu2023-M18	Inhibitory neurons	human	0.0	0	
+green2024-M22	xu2023-M20	Inhibitory neurons	human	0.0	0	
+green2024-M23	green2024-M24	Inhibitory neurons	human	0.0	0	
+green2024-M23	mathys2023-M01	Inhibitory neurons	human	0.0	0	
+green2024-M23	mathys2023-M02	Inhibitory neurons	human	0.0	0	
+green2024-M23	mathys2023-M03	Inhibitory neurons	human	0.0	0	
+green2024-M23	psychad-M01	Inhibitory neurons	human	0.0	0	
+green2024-M23	psychad-M02	Inhibitory neurons	human	0.0	0	
+green2024-M23	psychad-M03	Inhibitory neurons	human	0.5	1	PVALB
+green2024-M23	psychad-M04	Inhibitory neurons	human	0.5	1	PVALB
+green2024-M23	psychad-M05	Inhibitory neurons	human	0.0	0	
+green2024-M23	psychad-M06	Inhibitory neurons	human	0.0	0	
+green2024-M23	psychad-M07	Inhibitory neurons	human	0.0	0	
+green2024-M23	xu2023-M09	Inhibitory neurons	human	0.0	0	
+green2024-M23	xu2023-M10	Inhibitory neurons	human	0.0	0	
+green2024-M23	xu2023-M11	Inhibitory neurons	human	0.0	0	
+green2024-M23	xu2023-M12	Inhibitory neurons	human	0.0	0	
+green2024-M23	xu2023-M13	Inhibitory neurons	human	0.0	0	
+green2024-M23	xu2023-M14	Inhibitory neurons	human	0.0	0	
+green2024-M23	xu2023-M15	Inhibitory neurons	human	0.0	0	
+green2024-M23	xu2023-M16	Inhibitory neurons	human	0.0	0	
+green2024-M23	xu2023-M17	Inhibitory neurons	human	0.0	0	
+green2024-M23	xu2023-M18	Inhibitory neurons	human	0.0	0	
+green2024-M23	xu2023-M20	Inhibitory neurons	human	0.0	0	
+green2024-M24	mathys2023-M01	Inhibitory neurons	human	0.0	0	
+green2024-M24	mathys2023-M02	Inhibitory neurons	human	0.0	0	
+green2024-M24	mathys2023-M03	Inhibitory neurons	human	0.0	0	
+green2024-M24	psychad-M01	Inhibitory neurons	human	0.0	0	
+green2024-M24	psychad-M02	Inhibitory neurons	human	0.0	0	
+green2024-M24	psychad-M03	Inhibitory neurons	human	0.0	0	
+green2024-M24	psychad-M04	Inhibitory neurons	human	0.0	0	
+green2024-M24	psychad-M05	Inhibitory neurons	human	0.3333	1	SST
+green2024-M24	psychad-M06	Inhibitory neurons	human	0.0	0	
+green2024-M24	psychad-M07	Inhibitory neurons	human	0.0	0	
+green2024-M24	xu2023-M09	Inhibitory neurons	human	0.0	0	
+green2024-M24	xu2023-M10	Inhibitory neurons	human	0.0	0	
+green2024-M24	xu2023-M11	Inhibitory neurons	human	0.0	0	
+green2024-M24	xu2023-M12	Inhibitory neurons	human	0.0	0	
+green2024-M24	xu2023-M13	Inhibitory neurons	human	0.0	0	
+green2024-M24	xu2023-M14	Inhibitory neurons	human	0.0	0	
+green2024-M24	xu2023-M15	Inhibitory neurons	human	0.0	0	
+green2024-M24	xu2023-M16	Inhibitory neurons	human	0.0	0	
+green2024-M24	xu2023-M17	Inhibitory neurons	human	0.0	0	
+green2024-M24	xu2023-M18	Inhibitory neurons	human	0.0	0	
+green2024-M24	xu2023-M20	Inhibitory neurons	human	0.2	1	SST
+lau2020-M07	lau2020-M08	Oligodendrocytes	human	1.0	3	MAG;MOBP;OPALIN
+lau2020-M07	mathys2019-M09	Oligodendrocytes	human	0.0	0	
+lau2020-M07	zhou2020-M01	Oligodendrocytes	human	0.0	0	
+lau2020-M07	zhou2020-M02	Oligodendrocytes	human	0.0	0	
+lau2020-M07	zhou2020-M03	Oligodendrocytes	human	0.0	0	
+lau2020-M08	mathys2019-M09	Oligodendrocytes	human	0.0	0	
+lau2020-M08	zhou2020-M01	Oligodendrocytes	human	0.0	0	
+lau2020-M08	zhou2020-M02	Oligodendrocytes	human	0.0	0	
+lau2020-M08	zhou2020-M03	Oligodendrocytes	human	0.0	0	
+leng2021-M01	leng2021-M02	Excitatory neurons	human	1.0	3	RORB;LINC03000;ENSG00000253693
+leng2021-M01	leng2021-M03	Excitatory neurons	human	0.0	0	
+leng2021-M01	leng2021-M04	Excitatory neurons	human	1.0	3	RORB;LINC03000;ENSG00000253693
+leng2021-M01	leng2021-M05	Excitatory neurons	human	1.0	3	RORB;LINC03000;ENSG00000253693
+leng2021-M01	mathys2019-M08	Excitatory neurons	human	0.0	0	
+leng2021-M02	leng2021-M03	Excitatory neurons	human	0.0	0	
+leng2021-M02	leng2021-M04	Excitatory neurons	human	1.0	3	RORB;LINC03000;ENSG00000253693
+leng2021-M02	leng2021-M05	Excitatory neurons	human	1.0	3	RORB;LINC03000;ENSG00000253693
+leng2021-M02	mathys2019-M08	Excitatory neurons	human	0.0	0	
+leng2021-M03	leng2021-M04	Excitatory neurons	human	0.0	0	
+leng2021-M03	leng2021-M05	Excitatory neurons	human	0.0	0	
+leng2021-M03	mathys2019-M08	Excitatory neurons	human	0.0	0	
+leng2021-M04	leng2021-M05	Excitatory neurons	human	1.0	3	RORB;LINC03000;ENSG00000253693
+leng2021-M04	mathys2019-M08	Excitatory neurons	human	0.0	0	
+leng2021-M05	mathys2019-M08	Excitatory neurons	human	0.0	0	
+leng2021-M06	leng2021-M07	Astrocytes	human	1.0	1	GFAP
+leng2021-M06	leng2021-M08	Astrocytes	human	1.0	1	GFAP
+leng2021-M06	xu2023-M01	Astrocytes	human	0.0	0	
+leng2021-M06	xu2023-M02	Astrocytes	human	0.0	0	
+leng2021-M06	xu2023-M03	Astrocytes	human	0.5	1	GFAP
+leng2021-M07	leng2021-M08	Astrocytes	human	1.0	1	GFAP
+leng2021-M07	xu2023-M01	Astrocytes	human	0.0	0	
+leng2021-M07	xu2023-M02	Astrocytes	human	0.0	0	
+leng2021-M07	xu2023-M03	Astrocytes	human	0.5	1	GFAP
+leng2021-M08	xu2023-M01	Astrocytes	human	0.0	0	
+leng2021-M08	xu2023-M02	Astrocytes	human	0.0	0	
+leng2021-M08	xu2023-M03	Astrocytes	human	0.5	1	GFAP
+mathys2019-M09	zhou2020-M01	Oligodendrocytes	human	0.0	0	
+mathys2019-M09	zhou2020-M02	Oligodendrocytes	human	0.0	0	
+mathys2019-M09	zhou2020-M03	Oligodendrocytes	human	0.0	0	
+mathys2019-M10	sun2023-M04	Microglia	human	0.0	0	
+mathys2019-M10	sun2023-M05	Microglia	human	0.0	0	
+mathys2019-M10	sun2023-M06	Microglia	human	0.0	0	
+mathys2019-M10	sun2023-M07	Microglia	human	0.0	0	
+mathys2019-M10	xu2023-M06	Microglia	human	0.0	0	
+mathys2019-M10	xu2023-M07	Microglia	human	0.0	0	
+mathys2019-M10	xu2023-M08	Microglia	human	0.0	0	
+mathys2023-M01	mathys2023-M02	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	mathys2023-M03	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	psychad-M01	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	psychad-M02	Inhibitory neurons	human	0.5	1	RELN
+mathys2023-M01	psychad-M03	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	psychad-M04	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	psychad-M05	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	psychad-M06	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	psychad-M07	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	xu2023-M09	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	xu2023-M10	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	xu2023-M11	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	xu2023-M12	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	xu2023-M13	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	xu2023-M14	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	xu2023-M15	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	xu2023-M16	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	xu2023-M17	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	xu2023-M18	Inhibitory neurons	human	0.0	0	
+mathys2023-M01	xu2023-M20	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	mathys2023-M03	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	psychad-M01	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	psychad-M02	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	psychad-M03	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	psychad-M04	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	psychad-M05	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	psychad-M06	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	psychad-M07	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	xu2023-M09	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	xu2023-M10	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	xu2023-M11	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	xu2023-M12	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	xu2023-M13	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	xu2023-M14	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	xu2023-M15	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	xu2023-M16	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	xu2023-M17	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	xu2023-M18	Inhibitory neurons	human	0.0	0	
+mathys2023-M02	xu2023-M20	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	psychad-M01	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	psychad-M02	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	psychad-M03	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	psychad-M04	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	psychad-M05	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	psychad-M06	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	psychad-M07	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	xu2023-M09	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	xu2023-M10	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	xu2023-M11	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	xu2023-M12	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	xu2023-M13	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	xu2023-M14	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	xu2023-M15	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	xu2023-M16	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	xu2023-M17	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	xu2023-M18	Inhibitory neurons	human	0.0	0	
+mathys2023-M03	xu2023-M20	Inhibitory neurons	human	0.0	0	
+psychad-M01	psychad-M02	Inhibitory neurons	human	0.3333	1	LAMP5
+psychad-M01	psychad-M03	Inhibitory neurons	human	0.0	0	
+psychad-M01	psychad-M04	Inhibitory neurons	human	0.0	0	
+psychad-M01	psychad-M05	Inhibitory neurons	human	0.0	0	
+psychad-M01	psychad-M06	Inhibitory neurons	human	0.0	0	
+psychad-M01	psychad-M07	Inhibitory neurons	human	0.0	0	
+psychad-M01	xu2023-M09	Inhibitory neurons	human	0.0	0	
+psychad-M01	xu2023-M10	Inhibitory neurons	human	0.0	0	
+psychad-M01	xu2023-M11	Inhibitory neurons	human	0.0	0	
+psychad-M01	xu2023-M12	Inhibitory neurons	human	0.0	0	
+psychad-M01	xu2023-M13	Inhibitory neurons	human	0.0	0	
+psychad-M01	xu2023-M14	Inhibitory neurons	human	0.0	0	
+psychad-M01	xu2023-M15	Inhibitory neurons	human	0.0	0	
+psychad-M01	xu2023-M16	Inhibitory neurons	human	0.0	0	
+psychad-M01	xu2023-M17	Inhibitory neurons	human	0.0	0	
+psychad-M01	xu2023-M18	Inhibitory neurons	human	0.0	0	
+psychad-M01	xu2023-M20	Inhibitory neurons	human	0.0	0	
+psychad-M02	psychad-M03	Inhibitory neurons	human	0.0	0	
+psychad-M02	psychad-M04	Inhibitory neurons	human	0.0	0	
+psychad-M02	psychad-M05	Inhibitory neurons	human	0.0	0	
+psychad-M02	psychad-M06	Inhibitory neurons	human	0.0	0	
+psychad-M02	psychad-M07	Inhibitory neurons	human	0.0	0	
+psychad-M02	xu2023-M09	Inhibitory neurons	human	0.0	0	
+psychad-M02	xu2023-M10	Inhibitory neurons	human	0.0	0	
+psychad-M02	xu2023-M11	Inhibitory neurons	human	0.0	0	
+psychad-M02	xu2023-M12	Inhibitory neurons	human	0.0	0	
+psychad-M02	xu2023-M13	Inhibitory neurons	human	0.0	0	
+psychad-M02	xu2023-M14	Inhibitory neurons	human	0.0	0	
+psychad-M02	xu2023-M15	Inhibitory neurons	human	0.0	0	
+psychad-M02	xu2023-M16	Inhibitory neurons	human	0.0	0	
+psychad-M02	xu2023-M17	Inhibitory neurons	human	0.0	0	
+psychad-M02	xu2023-M18	Inhibitory neurons	human	0.0	0	
+psychad-M02	xu2023-M20	Inhibitory neurons	human	0.0	0	
+psychad-M03	psychad-M04	Inhibitory neurons	human	1.0	1	PVALB
+psychad-M03	psychad-M05	Inhibitory neurons	human	0.0	0	
+psychad-M03	psychad-M06	Inhibitory neurons	human	0.0	0	
+psychad-M03	psychad-M07	Inhibitory neurons	human	0.0	0	
+psychad-M03	xu2023-M09	Inhibitory neurons	human	0.0	0	
+psychad-M03	xu2023-M10	Inhibitory neurons	human	0.0	0	
+psychad-M03	xu2023-M11	Inhibitory neurons	human	0.0	0	
+psychad-M03	xu2023-M12	Inhibitory neurons	human	0.0	0	
+psychad-M03	xu2023-M13	Inhibitory neurons	human	0.0	0	
+psychad-M03	xu2023-M14	Inhibitory neurons	human	0.0	0	
+psychad-M03	xu2023-M15	Inhibitory neurons	human	0.0	0	
+psychad-M03	xu2023-M16	Inhibitory neurons	human	0.0	0	
+psychad-M03	xu2023-M17	Inhibitory neurons	human	0.0	0	
+psychad-M03	xu2023-M18	Inhibitory neurons	human	0.0	0	
+psychad-M03	xu2023-M20	Inhibitory neurons	human	0.0	0	
+psychad-M04	psychad-M05	Inhibitory neurons	human	0.0	0	
+psychad-M04	psychad-M06	Inhibitory neurons	human	0.0	0	
+psychad-M04	psychad-M07	Inhibitory neurons	human	0.0	0	
+psychad-M04	xu2023-M09	Inhibitory neurons	human	0.0	0	
+psychad-M04	xu2023-M10	Inhibitory neurons	human	0.0	0	
+psychad-M04	xu2023-M11	Inhibitory neurons	human	0.0	0	
+psychad-M04	xu2023-M12	Inhibitory neurons	human	0.0	0	
+psychad-M04	xu2023-M13	Inhibitory neurons	human	0.0	0	
+psychad-M04	xu2023-M14	Inhibitory neurons	human	0.0	0	
+psychad-M04	xu2023-M15	Inhibitory neurons	human	0.0	0	
+psychad-M04	xu2023-M16	Inhibitory neurons	human	0.0	0	
+psychad-M04	xu2023-M17	Inhibitory neurons	human	0.0	0	
+psychad-M04	xu2023-M18	Inhibitory neurons	human	0.0	0	
+psychad-M04	xu2023-M20	Inhibitory neurons	human	0.0	0	
+psychad-M05	psychad-M06	Inhibitory neurons	human	0.0	0	
+psychad-M05	psychad-M07	Inhibitory neurons	human	0.0	0	
+psychad-M05	xu2023-M09	Inhibitory neurons	human	0.0	0	
+psychad-M05	xu2023-M10	Inhibitory neurons	human	0.0	0	
+psychad-M05	xu2023-M11	Inhibitory neurons	human	0.0	0	
+psychad-M05	xu2023-M12	Inhibitory neurons	human	0.0	0	
+psychad-M05	xu2023-M13	Inhibitory neurons	human	0.0	0	
+psychad-M05	xu2023-M14	Inhibitory neurons	human	0.0	0	
+psychad-M05	xu2023-M15	Inhibitory neurons	human	0.0	0	
+psychad-M05	xu2023-M16	Inhibitory neurons	human	0.0	0	
+psychad-M05	xu2023-M17	Inhibitory neurons	human	0.0	0	
+psychad-M05	xu2023-M18	Inhibitory neurons	human	0.0	0	
+psychad-M05	xu2023-M20	Inhibitory neurons	human	0.3333	1	SST
+psychad-M06	psychad-M07	Inhibitory neurons	human	0.0	0	
+psychad-M06	xu2023-M09	Inhibitory neurons	human	0.0	0	
+psychad-M06	xu2023-M10	Inhibitory neurons	human	0.0	0	
+psychad-M06	xu2023-M11	Inhibitory neurons	human	0.0	0	
+psychad-M06	xu2023-M12	Inhibitory neurons	human	0.0	0	
+psychad-M06	xu2023-M13	Inhibitory neurons	human	0.0	0	
+psychad-M06	xu2023-M14	Inhibitory neurons	human	0.0	0	
+psychad-M06	xu2023-M15	Inhibitory neurons	human	0.0	0	
+psychad-M06	xu2023-M16	Inhibitory neurons	human	0.0	0	
+psychad-M06	xu2023-M17	Inhibitory neurons	human	0.0	0	
+psychad-M06	xu2023-M18	Inhibitory neurons	human	0.0	0	
+psychad-M06	xu2023-M20	Inhibitory neurons	human	0.0	0	
+psychad-M07	xu2023-M09	Inhibitory neurons	human	0.0	0	
+psychad-M07	xu2023-M10	Inhibitory neurons	human	0.0	0	
+psychad-M07	xu2023-M11	Inhibitory neurons	human	0.0	0	
+psychad-M07	xu2023-M12	Inhibitory neurons	human	0.0	0	
+psychad-M07	xu2023-M13	Inhibitory neurons	human	0.0	0	
+psychad-M07	xu2023-M14	Inhibitory neurons	human	0.0	0	
+psychad-M07	xu2023-M15	Inhibitory neurons	human	0.0	0	
+psychad-M07	xu2023-M16	Inhibitory neurons	human	0.0	0	
+psychad-M07	xu2023-M17	Inhibitory neurons	human	0.0	0	
+psychad-M07	xu2023-M18	Inhibitory neurons	human	0.0	0	
+psychad-M07	xu2023-M20	Inhibitory neurons	human	0.0	0	
+sun2023-M04	sun2023-M05	Microglia	human	0.0	0	
+sun2023-M04	sun2023-M06	Microglia	human	0.0	0	
+sun2023-M04	sun2023-M07	Microglia	human	0.0	0	
+sun2023-M04	xu2023-M06	Microglia	human	1.0	2	P2RY12;CX3CR1
+sun2023-M04	xu2023-M07	Microglia	human	0.0	0	
+sun2023-M04	xu2023-M08	Microglia	human	0.0	0	
+sun2023-M05	sun2023-M06	Microglia	human	0.0	0	
+sun2023-M05	sun2023-M07	Microglia	human	0.0	0	
+sun2023-M05	xu2023-M06	Microglia	human	0.0	0	
+sun2023-M05	xu2023-M07	Microglia	human	0.0	0	
+sun2023-M05	xu2023-M08	Microglia	human	0.0	0	
+sun2023-M06	sun2023-M07	Microglia	human	0.0	0	
+sun2023-M06	xu2023-M06	Microglia	human	0.0	0	
+sun2023-M06	xu2023-M07	Microglia	human	0.0	0	
+sun2023-M06	xu2023-M08	Microglia	human	0.0	0	
+sun2023-M07	xu2023-M06	Microglia	human	0.0	0	
+sun2023-M07	xu2023-M07	Microglia	human	0.0	0	
+sun2023-M07	xu2023-M08	Microglia	human	0.0	0	
+xu2023-M01	xu2023-M02	Astrocytes	human	0.0	0	
+xu2023-M01	xu2023-M03	Astrocytes	human	0.0	0	
+xu2023-M02	xu2023-M03	Astrocytes	human	0.0	0	
+xu2023-M06	xu2023-M07	Microglia	human	0.0	0	
+xu2023-M06	xu2023-M08	Microglia	human	0.0	0	
+xu2023-M07	xu2023-M08	Microglia	human	0.0	0	
+xu2023-M09	xu2023-M10	Inhibitory neurons	human	0.0	0	
+xu2023-M09	xu2023-M11	Inhibitory neurons	human	0.0	0	
+xu2023-M09	xu2023-M12	Inhibitory neurons	human	0.0	0	
+xu2023-M09	xu2023-M13	Inhibitory neurons	human	0.0	0	
+xu2023-M09	xu2023-M14	Inhibitory neurons	human	0.0	0	
+xu2023-M09	xu2023-M15	Inhibitory neurons	human	0.0	0	
+xu2023-M09	xu2023-M16	Inhibitory neurons	human	0.0	0	
+xu2023-M09	xu2023-M17	Inhibitory neurons	human	0.0	0	
+xu2023-M09	xu2023-M18	Inhibitory neurons	human	0.0	0	
+xu2023-M09	xu2023-M20	Inhibitory neurons	human	0.0	0	
+xu2023-M10	xu2023-M11	Inhibitory neurons	human	0.0	0	
+xu2023-M10	xu2023-M12	Inhibitory neurons	human	0.1429	1	DRD1
+xu2023-M10	xu2023-M13	Inhibitory neurons	human	0.0	0	
+xu2023-M10	xu2023-M14	Inhibitory neurons	human	0.0	0	
+xu2023-M10	xu2023-M15	Inhibitory neurons	human	0.0	0	
+xu2023-M10	xu2023-M16	Inhibitory neurons	human	0.2222	2	DRD1;TAC1
+xu2023-M10	xu2023-M17	Inhibitory neurons	human	0.0	0	
+xu2023-M10	xu2023-M18	Inhibitory neurons	human	0.0	0	
+xu2023-M10	xu2023-M20	Inhibitory neurons	human	0.0	0	
+xu2023-M11	xu2023-M12	Inhibitory neurons	human	0.0	0	
+xu2023-M11	xu2023-M13	Inhibitory neurons	human	0.0	0	
+xu2023-M11	xu2023-M14	Inhibitory neurons	human	0.0	0	
+xu2023-M11	xu2023-M15	Inhibitory neurons	human	0.0	0	
+xu2023-M11	xu2023-M16	Inhibitory neurons	human	0.0	0	
+xu2023-M11	xu2023-M17	Inhibitory neurons	human	0.0	0	
+xu2023-M11	xu2023-M18	Inhibitory neurons	human	0.0	0	
+xu2023-M11	xu2023-M20	Inhibitory neurons	human	0.0	0	
+xu2023-M12	xu2023-M13	Inhibitory neurons	human	0.0	0	
+xu2023-M12	xu2023-M14	Inhibitory neurons	human	0.0	0	
+xu2023-M12	xu2023-M15	Inhibitory neurons	human	0.0	0	
+xu2023-M12	xu2023-M16	Inhibitory neurons	human	0.1	1	DRD1
+xu2023-M12	xu2023-M17	Inhibitory neurons	human	0.0	0	
+xu2023-M12	xu2023-M18	Inhibitory neurons	human	0.0	0	
+xu2023-M12	xu2023-M20	Inhibitory neurons	human	0.0	0	
+xu2023-M13	xu2023-M14	Inhibitory neurons	human	1.0	2	DRD2;PENK
+xu2023-M13	xu2023-M15	Inhibitory neurons	human	0.0	0	
+xu2023-M13	xu2023-M16	Inhibitory neurons	human	0.2857	2	DRD2;PENK
+xu2023-M13	xu2023-M17	Inhibitory neurons	human	0.0	0	
+xu2023-M13	xu2023-M18	Inhibitory neurons	human	0.0	0	
+xu2023-M13	xu2023-M20	Inhibitory neurons	human	0.0	0	
+xu2023-M14	xu2023-M15	Inhibitory neurons	human	0.0	0	
+xu2023-M14	xu2023-M16	Inhibitory neurons	human	0.2857	2	DRD2;PENK
+xu2023-M14	xu2023-M17	Inhibitory neurons	human	0.0	0	
+xu2023-M14	xu2023-M18	Inhibitory neurons	human	0.0	0	
+xu2023-M14	xu2023-M20	Inhibitory neurons	human	0.0	0	
+xu2023-M15	xu2023-M16	Inhibitory neurons	human	0.0	0	
+xu2023-M15	xu2023-M17	Inhibitory neurons	human	0.0	0	
+xu2023-M15	xu2023-M18	Inhibitory neurons	human	0.0	0	
+xu2023-M15	xu2023-M20	Inhibitory neurons	human	0.0	0	
+xu2023-M16	xu2023-M17	Inhibitory neurons	human	0.0	0	
+xu2023-M16	xu2023-M18	Inhibitory neurons	human	0.0	0	
+xu2023-M16	xu2023-M20	Inhibitory neurons	human	0.0	0	
+xu2023-M17	xu2023-M18	Inhibitory neurons	human	0.0	0	
+xu2023-M17	xu2023-M20	Inhibitory neurons	human	0.0	0	
+xu2023-M18	xu2023-M20	Inhibitory neurons	human	0.0	0	
+xu2023-M19	xu2023-M21	Neurons (other)	human	0.0	0	
+zhou2020-M01	zhou2020-M02	Oligodendrocytes	human	0.0	0	
+zhou2020-M01	zhou2020-M03	Oligodendrocytes	human	0.0	0	
+zhou2020-M02	zhou2020-M03	Oligodendrocytes	human	1.0	1	MIR219A2
