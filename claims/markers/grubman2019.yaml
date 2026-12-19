@@ -1,0 +1,68 @@
+# Marker records of Grubman et al. 2019 (entorhinal cortex): the genes its text says it used to identify each cell
+# class. Text of the bioRxiv preprint. Format: claims/SCHEMA.md. Shown in the atlas, never rated.
+- id: grubman2019-M01
+  paper: grubman2019
+  datasets: [grubman2019]
+  level: class
+  label: microglia
+  class: Microglia
+  genes: [HLA-DRA, CX3CR1, C1QB, CSF1R]
+  quote: "bona fide marker genes such as HLA-DRA, CX3CR1, C1QB, and CSF1R for microglia, AQP4, SLC1A2 for astrocytes"
+  location: Results, A molecular survey of the human AD brain, para. 2
+  species: human
+  notes: "Text of the bioRxiv preprint (10.1101/628347 v1); the published paper is not open access. Cells were assigned to types with the BRETIGEA gene sets, which the text does not list; these are the marker genes the authors then identified for each cell type."
+- id: grubman2019-M02
+  paper: grubman2019
+  datasets: [grubman2019]
+  level: class
+  label: astrocytes
+  class: Astrocytes
+  genes: [AQP4, SLC1A2]
+  quote: "bona fide marker genes such as HLA-DRA, CX3CR1, C1QB, and CSF1R for microglia, AQP4, SLC1A2 for astrocytes"
+  location: Results, A molecular survey of the human AD brain, para. 2
+  species: human
+  notes: "Text of the bioRxiv preprint (10.1101/628347 v1); the published paper is not open access. Cells were assigned to types with the BRETIGEA gene sets, which the text does not list; these are the marker genes the authors then identified for each cell type."
+- id: grubman2019-M03
+  paper: grubman2019
+  datasets: [grubman2019]
+  level: class
+  label: neurons
+  class: Neurons (other)
+  genes: [SYT1, GRIK2, GRIA1, GRIN2B, RBFOX1]
+  quote: "SYT1, glutamate receptors (i.e., GRIK2, GRIA1 and GRIN2B), RBFOX1 for neurons"
+  location: Results, A molecular survey of the human AD brain, para. 2
+  species: human
+  notes: "Text of the bioRxiv preprint (10.1101/628347 v1); the published paper is not open access. Cells were assigned to types with the BRETIGEA gene sets, which the text does not list; these are the marker genes the authors then identified for each cell type. The paper annotates one neuron class without an excitatory/inhibitory split."
+- id: grubman2019-M04
+  paper: grubman2019
+  datasets: [grubman2019]
+  level: class
+  label: oligodendrocytes
+  class: Oligodendrocytes
+  genes: [MOBP, MBP, PLP1]
+  quote: "MOBP, MBP and PLP1 for oligodendrocytes, PCDH15 and MEGF11 for OPCs, and FLT1 and CLDN5 for endothelial cells"
+  location: Results, A molecular survey of the human AD brain, para. 2
+  species: human
+  notes: "Text of the bioRxiv preprint (10.1101/628347 v1); the published paper is not open access. Cells were assigned to types with the BRETIGEA gene sets, which the text does not list; these are the marker genes the authors then identified for each cell type."
+- id: grubman2019-M05
+  paper: grubman2019
+  datasets: [grubman2019]
+  level: class
+  label: OPCs
+  class: OPCs
+  genes: [PCDH15, MEGF11]
+  quote: "MOBP, MBP and PLP1 for oligodendrocytes, PCDH15 and MEGF11 for OPCs, and FLT1 and CLDN5 for endothelial cells"
+  location: Results, A molecular survey of the human AD brain, para. 2
+  species: human
+  notes: "Text of the bioRxiv preprint (10.1101/628347 v1); the published paper is not open access. Cells were assigned to types with the BRETIGEA gene sets, which the text does not list; these are the marker genes the authors then identified for each cell type."
+- id: grubman2019-M06
+  paper: grubman2019
+  datasets: [grubman2019]
+  level: class
+  label: endothelial cells
+  class: Endothelial
+  genes: [FLT1, CLDN5]
+  quote: "MOBP, MBP and PLP1 for oligodendrocytes, PCDH15 and MEGF11 for OPCs, and FLT1 and CLDN5 for endothelial cells"
+  location: Results, A molecular survey of the human AD brain, para. 2
+  species: human
+  notes: "Text of the bioRxiv preprint (10.1101/628347 v1); the published paper is not open access. Cells were assigned to types with the BRETIGEA gene sets, which the text does not list; these are the marker genes the authors then identified for each cell type."

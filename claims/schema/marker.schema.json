@@ -1,0 +1,102 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/sergiomarco25/ad-sc-claims/blob/main/claims/schema/marker.schema.json",
+  "title": "Marker record",
+  "description": "The marker genes a paper's text says it used to identify one cell class or subclass (schema 1.0.0). Shown in the atlas, never rated. Field meanings: claims/SCHEMA.md.",
+  "version": "1.0.0",
+  "type": "object",
+  "required": [
+    "id",
+    "paper",
+    "level",
+    "label",
+    "class",
+    "genes",
+    "quote",
+    "location",
+    "species"
+  ],
+  "properties": {
+    "id": {
+      "description": "<paper_id>-M<nn>, numbered in order of appearance",
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-M[0-9]{2}$"
+    },
+    "paper": {
+      "description": "paper id (inventory/papers.tsv); the file name without .yaml",
+      "type": "string",
+      "minLength": 1
+    },
+    "datasets": {
+      "description": "dataset ids whose labels come from this annotation; empty when the paper's data are not in the project",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "level": {
+      "description": "class or subclass",
+      "type": "string",
+      "enum": [
+        "class",
+        "subclass"
+      ]
+    },
+    "label": {
+      "description": "the name as written in the paper",
+      "type": "string",
+      "minLength": 1
+    },
+    "data_label": {
+      "description": "the label as it appears in the dataset's author label column, when it differs from label",
+      "type": "string"
+    },
+    "class": {
+      "description": "harmonised class (config/harmonise.toml cell_classes)",
+      "type": "string",
+      "minLength": 1
+    },
+    "parent": {
+      "description": "for a subclass: the paper's label of its class",
+      "type": "string"
+    },
+    "descriptor": {
+      "description": "a descriptive name the paper gives the subclass, as written; normalised through descriptor_vocab",
+      "type": "string"
+    },
+    "genes": {
+      "description": "official gene symbols, in the paper's order (mouse case for mouse); aliases mapped through claims/vocab/target_aliases.tsv",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "quote": {
+      "description": "verbatim from the paper's text, at most 40 words; checked against the full text",
+      "type": "string",
+      "minLength": 1
+    },
+    "location": {
+      "description": "where in the text, e.g. 'Results, first section, para. 2' or 'Methods, Cell type annotation'",
+      "type": "string",
+      "minLength": 1
+    },
+    "species": {
+      "description": "species of the annotated cells",
+      "type": "string",
+      "enum": [
+        "human",
+        "mouse"
+      ]
+    },
+    "notes": {
+      "description": "caveats",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

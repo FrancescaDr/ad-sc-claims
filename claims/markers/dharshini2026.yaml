@@ -1,0 +1,261 @@
+# Marker genes that Dharshini et al. 2026 (Nat Commun) name in the text to identify their cell classes and subclasses.
+# Format: claims/SCHEMA.md. Shown in the atlas, never rated.
+- id: dharshini2026-M01
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: subclass
+  label: "Ex5"
+  data_label: "Ex5:[RORB-CUX2-EYA4-LAMA3]"
+  class: Excitatory neurons
+  parent: "excitatory neuron"
+  genes: [CUX2, RORB, EYA4]
+  quote: "Ex5, characterized by the expression of CUX2, RORB, and EYA4, was overrepresented in BA17"
+  location: "Results, first section, para. 2"
+  species: human
+  notes: "Ex5 has a second record (top cluster-specific markers, Results third section); the paper calls Ex5 an L4 IT population. Results, third section, para. 1 also gives Ex5's top cluster-specific markers EYA4, KCNH8, LAMA3, VAV3, KCNIP1 and TRPC3."
+- id: dharshini2026-M02
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: subclass
+  label: "SLC1A2/WIF1"
+  data_label: "Astrocyte-SLC1A2-WIF1"
+  class: Astrocytes
+  parent: "astrocyte"
+  descriptor: "homeostatic"
+  genes: [SLC1A2, WIF1]
+  quote: "four astrocyte states, labeled by: SLC1A2/WIF1 (homeostatic), SLC1A2/SMTN, GFAP/CHI3L1/OSMR (reactive) and GFAP/AQP1/VCAN (reactive)"
+  location: "Results, first section, para. 4"
+  species: human
+  notes: "The paper names this astrocyte state only by its marker genes."
+- id: dharshini2026-M03
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: subclass
+  label: "SLC1A2/SMTN"
+  data_label: "Astrocyte-SLC1A2-SMTN"
+  class: Astrocytes
+  parent: "astrocyte"
+  genes: [SLC1A2, SMTN]
+  quote: "four astrocyte states, labeled by: SLC1A2/WIF1 (homeostatic), SLC1A2/SMTN, GFAP/CHI3L1/OSMR (reactive) and GFAP/AQP1/VCAN (reactive)"
+  location: "Results, first section, para. 4"
+  species: human
+  notes: "The paper names this astrocyte state only by its marker genes."
+- id: dharshini2026-M04
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: subclass
+  label: "GFAP/CHI3L1/OSMR"
+  data_label: "Astrocyte-GFAP-OSMR"
+  class: Astrocytes
+  parent: "astrocyte"
+  descriptor: "reactive"
+  genes: [GFAP, CHI3L1, OSMR]
+  quote: "four astrocyte states, labeled by: SLC1A2/WIF1 (homeostatic), SLC1A2/SMTN, GFAP/CHI3L1/OSMR (reactive) and GFAP/AQP1/VCAN (reactive)"
+  location: "Results, first section, para. 4"
+  species: human
+  notes: "The paper names this astrocyte state only by its marker genes."
+- id: dharshini2026-M05
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: subclass
+  label: "GFAP/AQP1/VCAN"
+  data_label: "Astrocyte-GFAP-VCAN"
+  class: Astrocytes
+  parent: "astrocyte"
+  descriptor: "reactive"
+  genes: [GFAP, AQP1, VCAN]
+  quote: "four astrocyte states, labeled by: SLC1A2/WIF1 (homeostatic), SLC1A2/SMTN, GFAP/CHI3L1/OSMR (reactive) and GFAP/AQP1/VCAN (reactive)"
+  location: "Results, first section, para. 4"
+  species: human
+  notes: "The paper names this astrocyte state only by its marker genes."
+- id: dharshini2026-M06
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: subclass
+  label: "CX3CR1"
+  data_label: "Microglia-Homeostatic-CX3CR1"
+  class: Microglia
+  parent: "microglia"
+  descriptor: "homeostatic"
+  genes: [CX3CR1]
+  quote: "four microglia states: CX3CR1 (homeostatic), AIF1 (reactive), CACNA1B (reactive), and CD163 (reactive)"
+  location: "Results, first section, para. 4"
+  species: human
+  notes: "The paper names this microglia state only by its marker gene."
+- id: dharshini2026-M07
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: subclass
+  label: "AIF1"
+  data_label: "Microglia-Reactive-AIF1"
+  class: Microglia
+  parent: "microglia"
+  descriptor: "reactive"
+  genes: [AIF1]
+  quote: "four microglia states: CX3CR1 (homeostatic), AIF1 (reactive), CACNA1B (reactive), and CD163 (reactive)"
+  location: "Results, first section, para. 4"
+  species: human
+  notes: "The paper names this microglia state only by its marker gene."
+- id: dharshini2026-M08
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: subclass
+  label: "CACNA1B"
+  data_label: "Microglia-Reactive-CACNA1B"
+  class: Microglia
+  parent: "microglia"
+  descriptor: "reactive"
+  genes: [CACNA1B]
+  quote: "four microglia states: CX3CR1 (homeostatic), AIF1 (reactive), CACNA1B (reactive), and CD163 (reactive)"
+  location: "Results, first section, para. 4"
+  species: human
+  notes: "The paper names this microglia state only by its marker gene."
+- id: dharshini2026-M09
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: subclass
+  label: "CD163"
+  data_label: "Microglia-Reactive-CD163"
+  class: Microglia
+  parent: "microglia"
+  descriptor: "reactive"
+  genes: [CD163]
+  quote: "four microglia states: CX3CR1 (homeostatic), AIF1 (reactive), CACNA1B (reactive), and CD163 (reactive)"
+  location: "Results, first section, para. 4"
+  species: human
+  notes: "The paper names this microglia state only by its marker gene."
+- id: dharshini2026-M10
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: subclass
+  label: "OPALIN"
+  data_label: "Oligodendrocyte-OPALIN"
+  class: Oligodendrocytes
+  parent: "oligodendrocyte"
+  descriptor: "myelinating"
+  genes: [OPALIN]
+  quote: "two oligodendrocyte states: OPALIN (myelinating) and COL18A1"
+  location: "Results, first section, para. 4"
+  species: human
+  notes: "The paper names this oligodendrocyte state only by its marker gene."
+- id: dharshini2026-M11
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: subclass
+  label: "COL18A1"
+  data_label: "Oligodendrocyte-COL18A1"
+  class: Oligodendrocytes
+  parent: "oligodendrocyte"
+  genes: [COL18A1]
+  quote: "two oligodendrocyte states: OPALIN (myelinating) and COL18A1"
+  location: "Results, first section, para. 4"
+  species: human
+  notes: "The paper names this oligodendrocyte state only by its marker gene."
+- id: dharshini2026-M12
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: subclass
+  label: "Ex6"
+  data_label: "Ex6:[RORB-MME]"
+  class: Excitatory neurons
+  parent: "excitatory neuron"
+  genes: [RORB, MME]
+  quote: "Ex6 and Ex7 exhibited high expression of RORB and low expression CUX2, with Ex6 expressing MME and Ex7 expressing GABRG1"
+  location: "Results, third section, para. 1"
+  species: human
+  notes: "The paragraph opens with 'we first identified marker genes for L4 excitatory neuronal subtypes (Ex5, Ex6, and Ex7; L4 IT)'; low CUX2 expression is a negative feature and is left out of genes."
+- id: dharshini2026-M13
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: subclass
+  label: "Ex7"
+  data_label: "Ex7:[RORB-GABRG1]"
+  class: Excitatory neurons
+  parent: "excitatory neuron"
+  genes: [RORB, GABRG1]
+  quote: "Ex6 and Ex7 exhibited high expression of RORB and low expression CUX2, with Ex6 expressing MME and Ex7 expressing GABRG1"
+  location: "Results, third section, para. 1"
+  species: human
+  notes: "The paragraph opens with 'we first identified marker genes for L4 excitatory neuronal subtypes (Ex5, Ex6, and Ex7; L4 IT)'; low CUX2 expression is a negative feature and is left out of genes."
+- id: dharshini2026-M14
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: class
+  label: "excitatory neuron"
+  class: Excitatory neurons
+  genes: [SLC17A7]
+  quote: "identified based on the expression of known marker genes: SLC17A7 (excitatory neuron), GAD1 (inhibitory neuron), FGFR3, AQP4, and GFAP (astrocyte), CSF1R, CX3CR1, and CD163 (microglia)"
+  location: "Methods, Major cell type, neuronal subtype, and glial cell state annotations, para. 1"
+  species: human
+- id: dharshini2026-M15
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: class
+  label: "inhibitory neuron"
+  class: Inhibitory neurons
+  genes: [GAD1]
+  quote: "identified based on the expression of known marker genes: SLC17A7 (excitatory neuron), GAD1 (inhibitory neuron), FGFR3, AQP4, and GFAP (astrocyte), CSF1R, CX3CR1, and CD163 (microglia)"
+  location: "Methods, Major cell type, neuronal subtype, and glial cell state annotations, para. 1"
+  species: human
+- id: dharshini2026-M16
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: class
+  label: "astrocyte"
+  class: Astrocytes
+  genes: [FGFR3, AQP4, GFAP]
+  quote: "identified based on the expression of known marker genes: SLC17A7 (excitatory neuron), GAD1 (inhibitory neuron), FGFR3, AQP4, and GFAP (astrocyte), CSF1R, CX3CR1, and CD163 (microglia)"
+  location: "Methods, Major cell type, neuronal subtype, and glial cell state annotations, para. 1"
+  species: human
+- id: dharshini2026-M17
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: class
+  label: "microglia"
+  class: Microglia
+  genes: [CSF1R, CX3CR1, CD163]
+  quote: "identified based on the expression of known marker genes: SLC17A7 (excitatory neuron), GAD1 (inhibitory neuron), FGFR3, AQP4, and GFAP (astrocyte), CSF1R, CX3CR1, and CD163 (microglia)"
+  location: "Methods, Major cell type, neuronal subtype, and glial cell state annotations, para. 1"
+  species: human
+- id: dharshini2026-M18
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: class
+  label: "oligodendrocyte"
+  class: Oligodendrocytes
+  genes: [PLP1, MOG]
+  quote: "PLP1 and MOG (oligodendrocyte), PDGFRA and CSPG4 (OPC), CLDN5 and FLT1 (endothelial), NOTCH3 (pericyte)"
+  location: "Methods, Major cell type, neuronal subtype, and glial cell state annotations, para. 1"
+  species: human
+- id: dharshini2026-M19
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: class
+  label: "OPC"
+  class: OPCs
+  genes: [PDGFRA, CSPG4]
+  quote: "PLP1 and MOG (oligodendrocyte), PDGFRA and CSPG4 (OPC), CLDN5 and FLT1 (endothelial), NOTCH3 (pericyte)"
+  location: "Methods, Major cell type, neuronal subtype, and glial cell state annotations, para. 1"
+  species: human
+- id: dharshini2026-M20
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: class
+  label: "endothelial"
+  data_label: "Endothelial"
+  class: Endothelial
+  genes: [CLDN5, FLT1]
+  quote: "PLP1 and MOG (oligodendrocyte), PDGFRA and CSPG4 (OPC), CLDN5 and FLT1 (endothelial), NOTCH3 (pericyte)"
+  location: "Methods, Major cell type, neuronal subtype, and glial cell state annotations, para. 1"
+  species: human
+- id: dharshini2026-M21
+  paper: dharshini2026
+  datasets: [dharshini2026]
+  level: class
+  label: "pericyte"
+  data_label: "Pericytes"
+  class: Pericytes
+  genes: [NOTCH3]
+  quote: "PLP1 and MOG (oligodendrocyte), PDGFRA and CSPG4 (OPC), CLDN5 and FLT1 (endothelial), NOTCH3 (pericyte)"
+  location: "Methods, Major cell type, neuronal subtype, and glial cell state annotations, para. 1"
+  species: human

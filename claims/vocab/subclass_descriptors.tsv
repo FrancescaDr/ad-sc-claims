@@ -1,0 +1,47 @@
+term	descriptor	note
+homeostatic	homeostatic	
+surveilling	homeostatic	Green 2024 calls its homeostatic microglia surveilling
+reactive	reactive	
+reacting	reactive	
+reactive-like	reactive	
+activated	reactive	Xu 2023: activated astrocytes and microglia
+GFAPhigh	reactive	Leng 2021: GFAP-high astrocytes, which the paper links to reactive astrocytes
+disease-associated	disease-associated	
+AD-associated	disease-associated	
+AD pathology-associated	disease-associated	
+inflammatory	inflammatory	
+inflammatory I	inflammatory	Sun 2023 MG2
+inflammatory II	inflammatory	Sun 2023 MG8
+inflammatory III	inflammatory	Sun 2023 MG10
+interferon-responsive	interferon-responsive	
+interferon response	interferon-responsive	
+interferon-responding	interferon-responsive	
+lipid-associated	lipid-associated	
+stress-response	stress-response	
+stress response	stress-response	
+stress responding	stress-response	
+myelinating	myelinating	
+mature myelinated	myelinating	
+redox	redox	
+enhanced-redox	redox	
+mitophagy	mitophagy	
+enhanced-mitophagy	mitophagy	
+enhanced-mitophagy/translation	mitophagy	
+axon-regeneration	axon-regeneration	
+axon projection/regeneration-associated	axon-regeneration	
+basket	basket	interneuron morphology
+basket cells	basket	
+chandelier	chandelier	interneuron morphology
+chandelier cells	chandelier	
+ivy	ivy	interneuron morphology
+ivy cells	ivy	
+neurogliaform	neurogliaform	interneuron morphology
+neurogliaform cells	neurogliaform	
+Martinotti	Martinotti	interneuron morphology
+Martinotti and non-Martinotti cells	Martinotti	PsychAD IN_SST holds both
+Sncg-like	Sncg-like	
+homologues of mouse Sncg+ inhibitory neurons	Sncg-like	
+hybrid MSN	hybrid MSN	striatal medium spiny neurons
+non-canonical D1 MSN	non-canonical D1 MSN	
+non-canonical D1	non-canonical D1 MSN	
+non-canonical D2 MSN	non-canonical D2 MSN	

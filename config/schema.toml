@@ -102,3 +102,30 @@ result = "confirms (significant, same direction), direction_only (same direction
 reported_stat = "test, statistic and P, as reported"
 former_claim_id = "the claim id this record replaced, if it was converted from a claim"
 notes = "caveats: legend and text disagree, unclear units, small n, a comparison other than the claim's ('comparison differs: ...')"
+
+# Marker records (oktopy.markers, claims/SCHEMA.md): the marker genes a paper says, in its text, that it used to
+# identify its cell classes and subclasses, one file per paper in claims/markers/. Shown in the atlas, never rated.
+# `class` takes a value of config/harmonise.toml cell_classes; `descriptor` is normalised through descriptor_vocab
+# (columns term, descriptor).
+[markers]
+version = "1.0.0"
+levels = ["class", "subclass"]
+species = ["human", "mouse"]
+descriptor_vocab = "claims/vocab/subclass_descriptors.tsv"
+required = ["id", "paper", "level", "label", "class", "genes", "quote", "location", "species"]
+
+[markers.text]
+id = "<paper_id>-M<nn>, numbered in order of appearance"
+paper = "paper id (inventory/papers.tsv); the file name without .yaml"
+datasets = "dataset ids whose labels come from this annotation; empty when the paper's data are not in the project"
+level = "class or subclass"
+label = "the name as written in the paper"
+data_label = "the label as it appears in the dataset's author label column, when it differs from label"
+class = "harmonised class (config/harmonise.toml cell_classes)"
+parent = "for a subclass: the paper's label of its class"
+descriptor = "a descriptive name the paper gives the subclass, as written; normalised through descriptor_vocab"
+genes = "official gene symbols, in the paper's order (mouse case for mouse); aliases mapped through claims/vocab/target_aliases.tsv"
+quote = "verbatim from the paper's text, at most 40 words; checked against the full text"
+location = "where in the text, e.g. 'Results, first section, para. 2' or 'Methods, Cell type annotation'"
+species = "species of the annotated cells"
+notes = "caveats"

@@ -1,0 +1,179 @@
+# Marker records of Leng et al. 2021 (Nat Neurosci; EC and SFG): the genes its text says it used to identify each
+# cell class and subclass. Format: claims/SCHEMA.md. Shown in the atlas, never rated.
+- id: leng2021-M01
+  paper: leng2021
+  datasets: [leng2021]
+  level: subclass
+  label: EC:Exc.s2
+  class: Excitatory neurons
+  parent: excitatory neurons
+  genes: [RORB, LINC03000, ENSG00000253693]
+  quote: "We found that EC:Exc.s2 and EC:Exc.s4 specifically expressed RORB, CTC-340A15.2 and CTC-535M15.2"
+  location: Results, Selective vulnerability of excitatory neuron subpopulations, para. 3
+  species: human
+  notes: "The paper calls these genes molecular markers of the selectively vulnerable subpopulations. CTC-340A15.2 is LINC03000 (ENSG00000241956); CTC-535M15.2 has no HGNC symbol and is written as its Ensembl id."
+- id: leng2021-M02
+  paper: leng2021
+  datasets: [leng2021]
+  level: subclass
+  label: EC:Exc.s4
+  class: Excitatory neurons
+  parent: excitatory neurons
+  genes: [RORB, LINC03000, ENSG00000253693]
+  quote: "We found that EC:Exc.s2 and EC:Exc.s4 specifically expressed RORB, CTC-340A15.2 and CTC-535M15.2"
+  location: Results, Selective vulnerability of excitatory neuron subpopulations, para. 3
+  species: human
+  notes: "The paper calls these genes molecular markers of the selectively vulnerable subpopulations. CTC-340A15.2 is LINC03000 (ENSG00000241956); CTC-535M15.2 has no HGNC symbol and is written as its Ensembl id."
+- id: leng2021-M03
+  paper: leng2021
+  datasets: [leng2021]
+  level: subclass
+  label: EC:Exc.s1
+  class: Excitatory neurons
+  parent: excitatory neurons
+  genes: [CDH9]
+  quote: "We also found that EC:Exc.s1 was marked by high expression of CDH9"
+  location: Results, Selective vulnerability of excitatory neuron subpopulations, para. 3
+  species: human
+  notes: "The paper adds that CDH9 was also expressed by other EC excitatory neuron subpopulations, so it is not specific to EC:Exc.s1."
+- id: leng2021-M04
+  paper: leng2021
+  datasets: [leng2021]
+  level: subclass
+  label: SFG:Exc.s4
+  class: Excitatory neurons
+  parent: excitatory neurons
+  genes: [RORB, LINC03000, ENSG00000253693]
+  quote: "SFG:Exc.s4 and SFG:Exc.s2, which were marked by the vulnerability markers we identified in the EC (RORB, CTC-340A15.2 and CTC-535M15.2)"
+  location: Results, Selective vulnerability of excitatory neuron subpopulations, para. 6
+  species: human
+  notes: "CTC-340A15.2 is LINC03000 (ENSG00000241956); CTC-535M15.2 has no HGNC symbol and is written as its Ensembl id."
+- id: leng2021-M05
+  paper: leng2021
+  datasets: [leng2021]
+  level: subclass
+  label: SFG:Exc.s2
+  class: Excitatory neurons
+  parent: excitatory neurons
+  genes: [RORB, LINC03000, ENSG00000253693]
+  quote: "SFG:Exc.s4 and SFG:Exc.s2, which were marked by the vulnerability markers we identified in the EC (RORB, CTC-340A15.2 and CTC-535M15.2)"
+  location: Results, Selective vulnerability of excitatory neuron subpopulations, para. 6
+  species: human
+  notes: "CTC-340A15.2 is LINC03000 (ENSG00000241956); CTC-535M15.2 has no HGNC symbol and is written as its Ensembl id."
+- id: leng2021-M06
+  paper: leng2021
+  datasets: [leng2021]
+  level: subclass
+  label: EC:Astro.3
+  class: Astrocytes
+  parent: astrocytes
+  descriptor: GFAPhigh
+  genes: [GFAP]
+  quote: "at least one subpopulation (EC:Astro.3, SFG:Astro.s4 and SFG:Astro.s5) that expressed dramatically higher levels of GFAP, which we will refer to as GFAPhigh astrocytes"
+  location: Results, Analysis of glial subpopulations, para. 3
+  species: human
+  notes: "Label as written in the text; the other subpopulation labels use the '.s' form. The text adds that EC GFAPhigh astrocytes also expressed CD44, HSPB1, TNC and HSP90AA1 (reactive astrocyte genes); these are not recorded because the text does not say they defined the subpopulation."
+- id: leng2021-M07
+  paper: leng2021
+  datasets: [leng2021]
+  level: subclass
+  label: SFG:Astro.s4
+  class: Astrocytes
+  parent: astrocytes
+  descriptor: GFAPhigh
+  genes: [GFAP]
+  quote: "at least one subpopulation (EC:Astro.3, SFG:Astro.s4 and SFG:Astro.s5) that expressed dramatically higher levels of GFAP, which we will refer to as GFAPhigh astrocytes"
+  location: Results, Analysis of glial subpopulations, para. 3
+  species: human
+  notes: "The text says one SFG GFAPhigh subpopulation was marked by CD44 and TNC and the other by HSPB1 and HSP90AA1, but not which is SFG:Astro.s4 and which is SFG:Astro.s5; these genes are not recorded."
+- id: leng2021-M08
+  paper: leng2021
+  datasets: [leng2021]
+  level: subclass
+  label: SFG:Astro.s5
+  class: Astrocytes
+  parent: astrocytes
+  descriptor: GFAPhigh
+  genes: [GFAP]
+  quote: "at least one subpopulation (EC:Astro.3, SFG:Astro.s4 and SFG:Astro.s5) that expressed dramatically higher levels of GFAP, which we will refer to as GFAPhigh astrocytes"
+  location: Results, Analysis of glial subpopulations, para. 3
+  species: human
+  notes: "The text says one SFG GFAPhigh subpopulation was marked by CD44 and TNC and the other by HSPB1 and HSP90AA1, but not which is SFG:Astro.s4 and which is SFG:Astro.s5; these genes are not recorded."
+- id: leng2021-M09
+  paper: leng2021
+  datasets: [leng2021]
+  level: class
+  label: excitatory neurons
+  data_label: Exc
+  class: Excitatory neurons
+  genes: [SLC17A7, CAMK2A]
+  quote: "the following marker genes were used: SLC17A7 and CAMK2A for excitatory neurons, GAD1 and GAD2 for inhibitory neurons, SLC1A2 and AQP4 for astrocytes"
+  location: Methods, Cross-sample alignment of SFG and EC data, para. 2
+  species: human
+- id: leng2021-M10
+  paper: leng2021
+  datasets: [leng2021]
+  level: class
+  label: inhibitory neurons
+  data_label: Inh
+  class: Inhibitory neurons
+  genes: [GAD1, GAD2]
+  quote: "the following marker genes were used: SLC17A7 and CAMK2A for excitatory neurons, GAD1 and GAD2 for inhibitory neurons, SLC1A2 and AQP4 for astrocytes"
+  location: Methods, Cross-sample alignment of SFG and EC data, para. 2
+  species: human
+- id: leng2021-M11
+  paper: leng2021
+  datasets: [leng2021]
+  level: class
+  label: astrocytes
+  data_label: Astro
+  class: Astrocytes
+  genes: [SLC1A2, AQP4]
+  quote: "the following marker genes were used: SLC17A7 and CAMK2A for excitatory neurons, GAD1 and GAD2 for inhibitory neurons, SLC1A2 and AQP4 for astrocytes"
+  location: Methods, Cross-sample alignment of SFG and EC data, para. 2
+  species: human
+- id: leng2021-M12
+  paper: leng2021
+  datasets: [leng2021]
+  level: class
+  label: oligodendrocytes
+  data_label: Oligo
+  class: Oligodendrocytes
+  genes: [MBP, MOG]
+  quote: "MBP and MOG for oligodendrocytes, PDGFRA and SOX10 for oligodendrocyte precursor cells (OPCs), CD74 and CX3CR1 for microglia/myeloid cells, and CLDN5 and FLT1 for endothelial cells"
+  location: Methods, Cross-sample alignment of SFG and EC data, para. 2
+  species: human
+- id: leng2021-M13
+  paper: leng2021
+  datasets: [leng2021]
+  level: class
+  label: oligodendrocyte precursor cells
+  data_label: OPC
+  class: OPCs
+  genes: [PDGFRA, SOX10]
+  quote: "MBP and MOG for oligodendrocytes, PDGFRA and SOX10 for oligodendrocyte precursor cells (OPCs), CD74 and CX3CR1 for microglia/myeloid cells, and CLDN5 and FLT1 for endothelial cells"
+  location: Methods, Cross-sample alignment of SFG and EC data, para. 2
+  species: human
+- id: leng2021-M14
+  paper: leng2021
+  datasets: [leng2021]
+  level: class
+  label: microglia/myeloid cells
+  data_label: Micro
+  class: Microglia
+  genes: [CD74, CX3CR1]
+  quote: "MBP and MOG for oligodendrocytes, PDGFRA and SOX10 for oligodendrocyte precursor cells (OPCs), CD74 and CX3CR1 for microglia/myeloid cells, and CLDN5 and FLT1 for endothelial cells"
+  location: Methods, Cross-sample alignment of SFG and EC data, para. 2
+  species: human
+  notes: "The Methods name the markers for 'microglia/myeloid cells'; the Results list this broad cell type as microglia, and the dataset label is Micro."
+- id: leng2021-M15
+  paper: leng2021
+  datasets: [leng2021]
+  level: class
+  label: endothelial cells
+  data_label: Endo
+  class: Endothelial
+  genes: [CLDN5, FLT1]
+  quote: "MBP and MOG for oligodendrocytes, PDGFRA and SOX10 for oligodendrocyte precursor cells (OPCs), CD74 and CX3CR1 for microglia/myeloid cells, and CLDN5 and FLT1 for endothelial cells"
+  location: Methods, Cross-sample alignment of SFG and EC data, para. 2
+  species: human

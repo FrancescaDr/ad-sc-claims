@@ -1,0 +1,308 @@
+# Marker genes that Green et al. 2024 (Nature) name in the text to identify their cell subpopulations.
+# Format: claims/SCHEMA.md. Shown in the atlas, never rated.
+- id: green2024-M01
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Mic.2–5"
+  class: Microglia
+  parent: "microglia"
+  descriptor: "surveilling"
+  genes: [CX3CR1]
+  quote: "surveilling (Mic.2–5; expressing CX3CR1)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 2"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker. The paper annotates Mic.2, Mic.3, Mic.4 and Mic.5 together; one record for the group as written."
+- id: green2024-M02
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Mic.6–8"
+  class: Microglia
+  parent: "microglia"
+  descriptor: "reacting"
+  genes: [TMEM163]
+  quote: "reacting (Mic.6–8; TMEM163)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 2"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker. The paper annotates Mic.6, Mic.7 and Mic.8 together; one record for the group as written."
+- id: green2024-M03
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Mic.9–10"
+  class: Microglia
+  parent: "microglia"
+  descriptor: "enhanced-redox"
+  genes: [FLT1]
+  quote: "enhanced-redox (Mic.9–10; FLT1)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 2"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker. The paper annotates Mic.9 and Mic.10 together; one record for the group as written."
+- id: green2024-M04
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Mic.11"
+  class: Microglia
+  parent: "microglia"
+  descriptor: "stress response"
+  genes: [HSPH1, DNAJB1, NLRP1]
+  quote: "stress response (Mic.11; HSPH1, DNAJB1, NLRP1, expressing heat response and NLRP1 inflammasome genes)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 2"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker."
+- id: green2024-M05
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Mic.14"
+  class: Microglia
+  parent: "microglia"
+  descriptor: "interferon response"
+  genes: [IFI6]
+  quote: "interferon response (Mic.14; IFI6)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 2"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker."
+- id: green2024-M06
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Mic.15"
+  class: Microglia
+  parent: "microglia"
+  descriptor: "inflammatory"
+  genes: [CCL3, CCL4, NFKB1, IL1B, CD83]
+  quote: "inflammatory (Mic.15; CCL3/4, NFKB1, IL1B, CD83)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 2"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker. 'CCL3/4' written as CCL3 and CCL4."
+- id: green2024-M07
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Mic.16"
+  class: Microglia
+  parent: "microglia"
+  genes: [SERPINE1]
+  quote: "SERPINE1-expressing (Mic.16)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 2"
+  species: human
+  notes: "The gene is part of the paper's name of the subpopulation ('SERPINE1-expressing')."
+- id: green2024-M08
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Mic.12"
+  class: Microglia
+  parent: "microglia"
+  descriptor: "lipid-associated"
+  genes: [APOE, CPM]
+  quote: "lipid-associated (Mic.12 and Mic.13; APOE) subpopulations. The lipid-associated Mic.12 (CPM) and Mic.13 (PTPRG) subpopulations"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 2"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker. Results, 'Linking cell subpopulations to AD traits', para. 2 also writes Mic.12 as APOE+GPNMB+."
+- id: green2024-M09
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Mic.13"
+  class: Microglia
+  parent: "microglia"
+  descriptor: "lipid-associated"
+  genes: [APOE, PTPRG]
+  quote: "lipid-associated (Mic.12 and Mic.13; APOE) subpopulations. The lipid-associated Mic.12 (CPM) and Mic.13 (PTPRG) subpopulations"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 2"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker. PTPRG here; the smFISH marker of Mic.13 is TPRG1, a different gene. Results, 'Linking cell subpopulations to AD traits', para. 2 also writes Mic.13 as APOE+GPNMB+TREM2+."
+- id: green2024-M10
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Ast.3"
+  class: Astrocytes
+  parent: "astrocytes"
+  descriptor: "enhanced-mitophagy/translation"
+  genes: [PINK1]
+  quote: "enhanced-mitophagy/translation (Ast.3; PINK1)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 3"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker."
+- id: green2024-M11
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Ast.4"
+  class: Astrocytes
+  parent: "astrocytes"
+  descriptor: "reactive-like"
+  genes: [GFAP, DPP10]
+  quote: "reactive-like Ast.4 (GFAP, DPP10, ECM organization and excitatory synaptic genes) and Ast.5 (GFAP, SERPINA3, OSMR, axonogenesis and wound healing genes)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 3"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker."
+- id: green2024-M12
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Ast.5"
+  class: Astrocytes
+  parent: "astrocytes"
+  descriptor: "reactive-like"
+  genes: [GFAP, SERPINA3, OSMR]
+  quote: "reactive-like Ast.4 (GFAP, DPP10, ECM organization and excitatory synaptic genes) and Ast.5 (GFAP, SERPINA3, OSMR, axonogenesis and wound healing genes)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 3"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker."
+- id: green2024-M13
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Ast.7"
+  class: Astrocytes
+  parent: "astrocytes"
+  descriptor: "interferon-responding"
+  genes: [IFI6]
+  quote: "interferon-responding (Ast.7; IFI6)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 3"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker."
+- id: green2024-M14
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Ast.9"
+  class: Astrocytes
+  parent: "astrocytes"
+  descriptor: "stress response"
+  genes: [DNAJB1, HSPH1]
+  quote: "stress response (Ast.8–10): Ast.8, expressing chemical and heat stress, and sterol metabolism genes; Ast.9 (DNAJB1, HSPH1), heat and oxidative stress response, tau binding and necroptosis; and Ast.10 (SLC38A2)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 3"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker."
+- id: green2024-M15
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Ast.10"
+  class: Astrocytes
+  parent: "astrocytes"
+  descriptor: "stress response"
+  genes: [SLC38A2]
+  quote: "stress response (Ast.8–10): Ast.8, expressing chemical and heat stress, and sterol metabolism genes; Ast.9 (DNAJB1, HSPH1), heat and oxidative stress response, tau binding and necroptosis; and Ast.10 (SLC38A2)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 3"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker."
+- id: green2024-M16
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Oli.7"
+  class: Oligodendrocytes
+  parent: "oligodendrocytes"
+  descriptor: "stress responding"
+  genes: [SLC38A2, IGF1R, QDPR]
+  quote: "stress responding (Oli.7 expressing SLC38A2, IGF1R, QDPR and cholesterol biosynthesis genes; Oli.8 expressing SLC38A2, heat and oxidative stress response genes, HSPH1, DNAJB1)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 4"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker."
+- id: green2024-M17
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Oli.8"
+  class: Oligodendrocytes
+  parent: "oligodendrocytes"
+  descriptor: "stress responding"
+  genes: [SLC38A2, HSPH1, DNAJB1]
+  quote: "stress responding (Oli.7 expressing SLC38A2, IGF1R, QDPR and cholesterol biosynthesis genes; Oli.8 expressing SLC38A2, heat and oxidative stress response genes, HSPH1, DNAJB1)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 4"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker."
+- id: green2024-M18
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "OPC.1"
+  class: OPCs
+  parent: "OPCs"
+  descriptor: "enhanced-mitophagy"
+  genes: [PINK1]
+  quote: "an enhanced-mitophagy subpopulation (OPC.1; expressing PINK1, enriched for oxidative phosphorylation and gene translation"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 4"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker. APOE and CLU, which the text says had higher expression in OPC.1, are not included."
+- id: green2024-M19
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "OPC.3"
+  class: OPCs
+  parent: "OPCs"
+  descriptor: "axon projection/regeneration-associated"
+  genes: [SERPINA3, OSMR]
+  quote: "an axon projection/regeneration-associated subpopulation (OPC.3; SERPINA3, OSMR)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 4"
+  species: human
+  notes: "Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not call it a marker."
+- id: green2024-M20
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Inh.1"
+  class: Inhibitory neurons
+  parent: "inhibitory neurons"
+  genes: [SST]
+  quote: "inhibitory classes expressing distinctive neuropeptides, such as somatostatin (SST, Inh.1, Inh.5–7) and parvalbumin (PVALB, hereafter PV, Inh.13–16)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 6"
+  species: human
+  notes: "Neuropeptide the paper uses to group inhibitory subtypes; subtypes were assigned markers by matching to Allen Brain Map annotations."
+- id: green2024-M21
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Inh.5–7"
+  class: Inhibitory neurons
+  parent: "inhibitory neurons"
+  genes: [SST]
+  quote: "inhibitory classes expressing distinctive neuropeptides, such as somatostatin (SST, Inh.1, Inh.5–7) and parvalbumin (PVALB, hereafter PV, Inh.13–16)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 6"
+  species: human
+  notes: "Neuropeptide the paper uses to group inhibitory subtypes. The paper annotates Inh.5, Inh.6 and Inh.7 together; one record for the group as written."
+- id: green2024-M22
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Inh.13–16"
+  class: Inhibitory neurons
+  parent: "inhibitory neurons"
+  genes: [PVALB]
+  quote: "inhibitory classes expressing distinctive neuropeptides, such as somatostatin (SST, Inh.1, Inh.5–7) and parvalbumin (PVALB, hereafter PV, Inh.13–16)"
+  location: "Results, A cell atlas of the aged and AD cortex (first section), para. 6"
+  species: human
+  notes: "Neuropeptide the paper uses to group inhibitory subtypes. The paper annotates Inh.13, Inh.14, Inh.15 and Inh.16 together; one record for the group as written."
+- id: green2024-M23
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Inh.16"
+  class: Inhibitory neurons
+  parent: "inhibitory neurons"
+  genes: [PVALB, MEPE]
+  quote: "PV+ Inh.16 neurons (MEPE+, layers 5–6; Extended Data Fig. 5c) increased in proportion while SST+ Inh.6 neurons (RSPO3+KLF5+, layers 2–5"
+  location: "Results, Linking cell subpopulations to AD traits, para. 2"
+  species: human
+  notes: "Written as PV+ Inh.16 (MEPE+); PV is the protein parvalbumin, symbol PVALB."
+- id: green2024-M24
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: "Inh.6"
+  class: Inhibitory neurons
+  parent: "inhibitory neurons"
+  genes: [SST, RSPO3, KLF5]
+  quote: "PV+ Inh.16 neurons (MEPE+, layers 5–6; Extended Data Fig. 5c) increased in proportion while SST+ Inh.6 neurons (RSPO3+KLF5+, layers 2–5"
+  location: "Results, Linking cell subpopulations to AD traits, para. 2"
+  species: human
+  notes: "Written as SST+ Inh.6 (RSPO3+KLF5+)."

@@ -1,0 +1,38 @@
+# Marker genes that Zhou et al. 2020 (Nat Med) name in the text to identify their cell classes and subclasses.
+# Format: claims/SCHEMA.md. Shown in the atlas, never rated.
+- id: zhou2020-M01
+  paper: zhou2020
+  datasets: []
+  level: subclass
+  label: Oligo3
+  class: Oligodendrocytes
+  parent: oligodendrocyte
+  genes: [CA2]
+  quote: Upregulated genes, such as CA2, marked sub-cluster Oligo3, while downregulated genes such as MIR219A2, delineated clusters Oligo1 and Oligo2.
+  location: Results, AD-reactive oligodendrocytes reflect functional and metabolic adaptation to axonal degeneration, para. 1
+  species: human
+  notes: Human snRNA-seq (Rush cohort, prefrontal cortex), not in the project's zhou2020 dataset, which holds only the mouse data. Oligo0-3 come from re-clustering all human oligodendrocyte nuclei; they are not the class-level clusters Oli0 and Oli1. The paper calls CA2 one of the upregulated (AD) genes that marked Oligo3.
+- id: zhou2020-M02
+  paper: zhou2020
+  datasets: []
+  level: subclass
+  label: Oligo1
+  class: Oligodendrocytes
+  parent: oligodendrocyte
+  genes: [MIR219A2]
+  quote: Upregulated genes, such as CA2, marked sub-cluster Oligo3, while downregulated genes such as MIR219A2, delineated clusters Oligo1 and Oligo2.
+  location: Results, AD-reactive oligodendrocytes reflect functional and metabolic adaptation to axonal degeneration, para. 1
+  species: human
+  notes: Human snRNA-seq (Rush cohort, prefrontal cortex), not in the project's zhou2020 dataset, which holds only the mouse data. Oligo0-3 come from re-clustering all human oligodendrocyte nuclei; they are not the class-level clusters Oli0 and Oli1. The same gene delineates Oligo1 and Oligo2.
+- id: zhou2020-M03
+  paper: zhou2020
+  datasets: []
+  level: subclass
+  label: Oligo2
+  class: Oligodendrocytes
+  parent: oligodendrocyte
+  genes: [MIR219A2]
+  quote: Upregulated genes, such as CA2, marked sub-cluster Oligo3, while downregulated genes such as MIR219A2, delineated clusters Oligo1 and Oligo2.
+  location: Results, AD-reactive oligodendrocytes reflect functional and metabolic adaptation to axonal degeneration, para. 1
+  species: human
+  notes: Human snRNA-seq (Rush cohort, prefrontal cortex), not in the project's zhou2020 dataset, which holds only the mouse data. Oligo0-3 come from re-clustering all human oligodendrocyte nuclei; they are not the class-level clusters Oli0 and Oli1. The same gene delineates Oligo1 and Oligo2.

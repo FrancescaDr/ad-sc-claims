@@ -1,0 +1,91 @@
+# Marker genes that Chia et al. 2025 (Genome Med) name in the text to identify their cell classes and subclasses.
+# Format: claims/SCHEMA.md. Shown in the atlas, never rated.
+- id: chia2025-M01
+  paper: chia2025
+  datasets: [chia2025]
+  level: class
+  label: excitatory neurons
+  data_label: Excitatory neuron
+  class: Excitatory neurons
+  genes: [SYT1, CBLN2]
+  quote: "Unsupervised clustering and marker gene identification revealed 8 major cell types (Fig. 1b,c): excitatory neurons expressed SYT1 and CBLN2 (20%)"
+  location: Results, first section, para. 1
+  species: human
+- id: chia2025-M02
+  paper: chia2025
+  datasets: [chia2025]
+  level: class
+  label: inhibitory neurons
+  data_label: Inhibitory neuron
+  class: Inhibitory neurons
+  genes: [SYT1, GRIP1]
+  quote: "inhibitory neurons expressed SYT1 and GRIP1 (22%)"
+  location: Results, first section, para. 1
+  species: human
+- id: chia2025-M03
+  paper: chia2025
+  datasets: [chia2025]
+  level: class
+  label: oligodendrocytes
+  data_label: Oligodendrocyte
+  class: Oligodendrocytes
+  genes: [ST18]
+  quote: "oligodendrocytes expressed ST18 (37%)"
+  location: Results, first section, para. 1
+  species: human
+- id: chia2025-M04
+  paper: chia2025
+  datasets: [chia2025]
+  level: class
+  label: oligodendrocyte precursor cells
+  data_label: OPC
+  class: OPCs
+  genes: [PCDH15]
+  quote: "oligodendrocyte precursor cells expressed PCDH15 (OPCs, 4%)"
+  location: Results, first section, para. 1
+  species: human
+- id: chia2025-M05
+  paper: chia2025
+  datasets: [chia2025]
+  level: class
+  label: astrocytes
+  data_label: Astrocyte
+  class: Astrocytes
+  genes: [SLC1A2]
+  quote: "astrocytes expressed SLC1A2 (10%)"
+  location: Results, first section, para. 1
+  species: human
+- id: chia2025-M06
+  paper: chia2025
+  datasets: [chia2025]
+  level: class
+  label: microglia
+  data_label: Microglia
+  class: Microglia
+  genes: [DOCK8]
+  quote: "microglia expressed DOCK8 (4%)"
+  location: Results, first section, para. 1
+  species: human
+- id: chia2025-M07
+  paper: chia2025
+  datasets: [chia2025]
+  level: class
+  label: endothelial cells
+  data_label: Endothelial cell
+  class: Endothelial
+  genes: [FLT1]
+  quote: "endothelial cells expressed FLT1 (1%)"
+  location: Results, first section, para. 1
+  species: human
+- id: chia2025-M08
+  paper: chia2025
+  datasets: [chia2025]
+  level: subclass
+  label: distinct microglia
+  class: Microglia
+  parent: microglia
+  genes: [P2RY12, PTPRC, APOE, CD74, PLP1, MBP, ST18]
+  quote: "we identified a distinct state of microglia characterised by the simultaneous expression of microglial markers (P2RY12, PTPRC, APOE, and CD74) and oligodendrocyte markers (PLP1, MBP, and ST18)"
+  location: Results, section 3, para. 1
+  species: human
+  notes: "Found by re-clustering microglia together with oligodendrocytes. The paper calls P2RY12, PTPRC, APOE and CD74 microglial markers and PLP1, MBP and ST18 oligodendrocyte markers; the state is defined by co-expression of both sets. The label is the paper's phrase ('a distinct state of microglia', later 'the distinct microglia'); the dataset has no author label for it."

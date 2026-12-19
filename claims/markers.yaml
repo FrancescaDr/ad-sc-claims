@@ -1,0 +1,2288 @@
+- id: adbxd2023-M01
+  paper: adbxd2023
+  datasets:
+  - adbxd2023
+  level: class
+  label: immune – other
+  class: Immune (other)
+  genes:
+  - Ccl5
+  - Nkg7
+  quote: For the mouse, 37 of 47 total downregulated genes were in the immune – other cluster 11 with lymphocyte marker genes
+    CCL5 and NKG7.
+  location: Results, Downregulated genes regulate neuronal processes, para. 1
+  species: mouse
+  notes: Text of the bioRxiv preprint (10.1101/2022.04.12.487877 v3). Cluster 11 of the integrated human-mouse space; the
+    paper writes mouse genes in human case there. The paper calls CCL5 and NKG7 lymphocyte markers but does not name the lymphocyte
+    type.
+- id: adbxd2023-M02
+  paper: adbxd2023
+  datasets:
+  - adbxd2023
+  level: class
+  label: excitatory
+  class: Excitatory neurons
+  genes:
+  - Slc17a7
+  - Slc17a6
+  quote: Neuronal clusters were classified as excitatory or inhibitory based on SLC17A7/SLC17A6, and GAD1/GAD2 expression,
+    respectively.
+  location: Methods, Integrated dataset analyses, para. 1
+  species: mouse
+  notes: Text of the bioRxiv preprint (10.1101/2022.04.12.487877 v3). Classification of neuronal clusters in the integrated
+    human-mouse space, where mouse genes carry human names; the paper writes SLC17A7/SLC17A6 as alternatives.
+- id: adbxd2023-M03
+  paper: adbxd2023
+  datasets:
+  - adbxd2023
+  level: class
+  label: inhibitory
+  class: Inhibitory neurons
+  genes:
+  - Gad1
+  - Gad2
+  quote: Neuronal clusters were classified as excitatory or inhibitory based on SLC17A7/SLC17A6, and GAD1/GAD2 expression,
+    respectively.
+  location: Methods, Integrated dataset analyses, para. 1
+  species: mouse
+  notes: Text of the bioRxiv preprint (10.1101/2022.04.12.487877 v3). Classification of neuronal clusters in the integrated
+    human-mouse space, where mouse genes carry human names; the paper writes GAD1/GAD2 as alternatives.
+- id: chia2025-M01
+  paper: chia2025
+  datasets:
+  - chia2025
+  level: class
+  label: excitatory neurons
+  data_label: Excitatory neuron
+  class: Excitatory neurons
+  genes:
+  - SYT1
+  - CBLN2
+  quote: 'Unsupervised clustering and marker gene identification revealed 8 major cell types (Fig. 1b,c): excitatory neurons
+    expressed SYT1 and CBLN2 (20%)'
+  location: Results, first section, para. 1
+  species: human
+- id: chia2025-M02
+  paper: chia2025
+  datasets:
+  - chia2025
+  level: class
+  label: inhibitory neurons
+  data_label: Inhibitory neuron
+  class: Inhibitory neurons
+  genes:
+  - SYT1
+  - GRIP1
+  quote: inhibitory neurons expressed SYT1 and GRIP1 (22%)
+  location: Results, first section, para. 1
+  species: human
+- id: chia2025-M03
+  paper: chia2025
+  datasets:
+  - chia2025
+  level: class
+  label: oligodendrocytes
+  data_label: Oligodendrocyte
+  class: Oligodendrocytes
+  genes:
+  - ST18
+  quote: oligodendrocytes expressed ST18 (37%)
+  location: Results, first section, para. 1
+  species: human
+- id: chia2025-M04
+  paper: chia2025
+  datasets:
+  - chia2025
+  level: class
+  label: oligodendrocyte precursor cells
+  data_label: OPC
+  class: OPCs
+  genes:
+  - PCDH15
+  quote: oligodendrocyte precursor cells expressed PCDH15 (OPCs, 4%)
+  location: Results, first section, para. 1
+  species: human
+- id: chia2025-M05
+  paper: chia2025
+  datasets:
+  - chia2025
+  level: class
+  label: astrocytes
+  data_label: Astrocyte
+  class: Astrocytes
+  genes:
+  - SLC1A2
+  quote: astrocytes expressed SLC1A2 (10%)
+  location: Results, first section, para. 1
+  species: human
+- id: chia2025-M06
+  paper: chia2025
+  datasets:
+  - chia2025
+  level: class
+  label: microglia
+  data_label: Microglia
+  class: Microglia
+  genes:
+  - DOCK8
+  quote: microglia expressed DOCK8 (4%)
+  location: Results, first section, para. 1
+  species: human
+- id: chia2025-M07
+  paper: chia2025
+  datasets:
+  - chia2025
+  level: class
+  label: endothelial cells
+  data_label: Endothelial cell
+  class: Endothelial
+  genes:
+  - FLT1
+  quote: endothelial cells expressed FLT1 (1%)
+  location: Results, first section, para. 1
+  species: human
+- id: chia2025-M08
+  paper: chia2025
+  datasets:
+  - chia2025
+  level: subclass
+  label: distinct microglia
+  class: Microglia
+  parent: microglia
+  genes:
+  - P2RY12
+  - PTPRC
+  - APOE
+  - CD74
+  - PLP1
+  - MBP
+  - ST18
+  quote: we identified a distinct state of microglia characterised by the simultaneous expression of microglial markers (P2RY12,
+    PTPRC, APOE, and CD74) and oligodendrocyte markers (PLP1, MBP, and ST18)
+  location: Results, section 3, para. 1
+  species: human
+  notes: Found by re-clustering microglia together with oligodendrocytes. The paper calls P2RY12, PTPRC, APOE and CD74 microglial
+    markers and PLP1, MBP and ST18 oligodendrocyte markers; the state is defined by co-expression of both sets. The label
+    is the paper's phrase ('a distinct state of microglia', later 'the distinct microglia'); the dataset has no author label
+    for it.
+- id: dharshini2026-M01
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: subclass
+  label: Ex5
+  data_label: Ex5:[RORB-CUX2-EYA4-LAMA3]
+  class: Excitatory neurons
+  parent: excitatory neuron
+  genes:
+  - CUX2
+  - RORB
+  - EYA4
+  quote: Ex5, characterized by the expression of CUX2, RORB, and EYA4, was overrepresented in BA17
+  location: Results, first section, para. 2
+  species: human
+  notes: Ex5 has a second record (top cluster-specific markers, Results third section); the paper calls Ex5 an L4 IT population.
+    Results, third section, para. 1 also gives Ex5's top cluster-specific markers EYA4, KCNH8, LAMA3, VAV3, KCNIP1 and TRPC3.
+- id: dharshini2026-M02
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: subclass
+  label: SLC1A2/WIF1
+  data_label: Astrocyte-SLC1A2-WIF1
+  class: Astrocytes
+  parent: astrocyte
+  descriptor: homeostatic
+  genes:
+  - SLC1A2
+  - WIF1
+  quote: 'four astrocyte states, labeled by: SLC1A2/WIF1 (homeostatic), SLC1A2/SMTN, GFAP/CHI3L1/OSMR (reactive) and GFAP/AQP1/VCAN
+    (reactive)'
+  location: Results, first section, para. 4
+  species: human
+  notes: The paper names this astrocyte state only by its marker genes.
+- id: dharshini2026-M03
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: subclass
+  label: SLC1A2/SMTN
+  data_label: Astrocyte-SLC1A2-SMTN
+  class: Astrocytes
+  parent: astrocyte
+  genes:
+  - SLC1A2
+  - SMTN
+  quote: 'four astrocyte states, labeled by: SLC1A2/WIF1 (homeostatic), SLC1A2/SMTN, GFAP/CHI3L1/OSMR (reactive) and GFAP/AQP1/VCAN
+    (reactive)'
+  location: Results, first section, para. 4
+  species: human
+  notes: The paper names this astrocyte state only by its marker genes.
+- id: dharshini2026-M04
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: subclass
+  label: GFAP/CHI3L1/OSMR
+  data_label: Astrocyte-GFAP-OSMR
+  class: Astrocytes
+  parent: astrocyte
+  descriptor: reactive
+  genes:
+  - GFAP
+  - CHI3L1
+  - OSMR
+  quote: 'four astrocyte states, labeled by: SLC1A2/WIF1 (homeostatic), SLC1A2/SMTN, GFAP/CHI3L1/OSMR (reactive) and GFAP/AQP1/VCAN
+    (reactive)'
+  location: Results, first section, para. 4
+  species: human
+  notes: The paper names this astrocyte state only by its marker genes.
+- id: dharshini2026-M05
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: subclass
+  label: GFAP/AQP1/VCAN
+  data_label: Astrocyte-GFAP-VCAN
+  class: Astrocytes
+  parent: astrocyte
+  descriptor: reactive
+  genes:
+  - GFAP
+  - AQP1
+  - VCAN
+  quote: 'four astrocyte states, labeled by: SLC1A2/WIF1 (homeostatic), SLC1A2/SMTN, GFAP/CHI3L1/OSMR (reactive) and GFAP/AQP1/VCAN
+    (reactive)'
+  location: Results, first section, para. 4
+  species: human
+  notes: The paper names this astrocyte state only by its marker genes.
+- id: dharshini2026-M06
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: subclass
+  label: CX3CR1
+  data_label: Microglia-Homeostatic-CX3CR1
+  class: Microglia
+  parent: microglia
+  descriptor: homeostatic
+  genes:
+  - CX3CR1
+  quote: 'four microglia states: CX3CR1 (homeostatic), AIF1 (reactive), CACNA1B (reactive), and CD163 (reactive)'
+  location: Results, first section, para. 4
+  species: human
+  notes: The paper names this microglia state only by its marker gene.
+- id: dharshini2026-M07
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: subclass
+  label: AIF1
+  data_label: Microglia-Reactive-AIF1
+  class: Microglia
+  parent: microglia
+  descriptor: reactive
+  genes:
+  - AIF1
+  quote: 'four microglia states: CX3CR1 (homeostatic), AIF1 (reactive), CACNA1B (reactive), and CD163 (reactive)'
+  location: Results, first section, para. 4
+  species: human
+  notes: The paper names this microglia state only by its marker gene.
+- id: dharshini2026-M08
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: subclass
+  label: CACNA1B
+  data_label: Microglia-Reactive-CACNA1B
+  class: Microglia
+  parent: microglia
+  descriptor: reactive
+  genes:
+  - CACNA1B
+  quote: 'four microglia states: CX3CR1 (homeostatic), AIF1 (reactive), CACNA1B (reactive), and CD163 (reactive)'
+  location: Results, first section, para. 4
+  species: human
+  notes: The paper names this microglia state only by its marker gene.
+- id: dharshini2026-M09
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: subclass
+  label: CD163
+  data_label: Microglia-Reactive-CD163
+  class: Microglia
+  parent: microglia
+  descriptor: reactive
+  genes:
+  - CD163
+  quote: 'four microglia states: CX3CR1 (homeostatic), AIF1 (reactive), CACNA1B (reactive), and CD163 (reactive)'
+  location: Results, first section, para. 4
+  species: human
+  notes: The paper names this microglia state only by its marker gene.
+- id: dharshini2026-M10
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: subclass
+  label: OPALIN
+  data_label: Oligodendrocyte-OPALIN
+  class: Oligodendrocytes
+  parent: oligodendrocyte
+  descriptor: myelinating
+  genes:
+  - OPALIN
+  quote: 'two oligodendrocyte states: OPALIN (myelinating) and COL18A1'
+  location: Results, first section, para. 4
+  species: human
+  notes: The paper names this oligodendrocyte state only by its marker gene.
+- id: dharshini2026-M11
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: subclass
+  label: COL18A1
+  data_label: Oligodendrocyte-COL18A1
+  class: Oligodendrocytes
+  parent: oligodendrocyte
+  genes:
+  - COL18A1
+  quote: 'two oligodendrocyte states: OPALIN (myelinating) and COL18A1'
+  location: Results, first section, para. 4
+  species: human
+  notes: The paper names this oligodendrocyte state only by its marker gene.
+- id: dharshini2026-M12
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: subclass
+  label: Ex6
+  data_label: Ex6:[RORB-MME]
+  class: Excitatory neurons
+  parent: excitatory neuron
+  genes:
+  - RORB
+  - MME
+  quote: Ex6 and Ex7 exhibited high expression of RORB and low expression CUX2, with Ex6 expressing MME and Ex7 expressing
+    GABRG1
+  location: Results, third section, para. 1
+  species: human
+  notes: The paragraph opens with 'we first identified marker genes for L4 excitatory neuronal subtypes (Ex5, Ex6, and Ex7;
+    L4 IT)'; low CUX2 expression is a negative feature and is left out of genes.
+- id: dharshini2026-M13
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: subclass
+  label: Ex7
+  data_label: Ex7:[RORB-GABRG1]
+  class: Excitatory neurons
+  parent: excitatory neuron
+  genes:
+  - RORB
+  - GABRG1
+  quote: Ex6 and Ex7 exhibited high expression of RORB and low expression CUX2, with Ex6 expressing MME and Ex7 expressing
+    GABRG1
+  location: Results, third section, para. 1
+  species: human
+  notes: The paragraph opens with 'we first identified marker genes for L4 excitatory neuronal subtypes (Ex5, Ex6, and Ex7;
+    L4 IT)'; low CUX2 expression is a negative feature and is left out of genes.
+- id: dharshini2026-M14
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: class
+  label: excitatory neuron
+  class: Excitatory neurons
+  genes:
+  - SLC17A7
+  quote: 'identified based on the expression of known marker genes: SLC17A7 (excitatory neuron), GAD1 (inhibitory neuron),
+    FGFR3, AQP4, and GFAP (astrocyte), CSF1R, CX3CR1, and CD163 (microglia)'
+  location: Methods, Major cell type, neuronal subtype, and glial cell state annotations, para. 1
+  species: human
+- id: dharshini2026-M15
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: class
+  label: inhibitory neuron
+  class: Inhibitory neurons
+  genes:
+  - GAD1
+  quote: 'identified based on the expression of known marker genes: SLC17A7 (excitatory neuron), GAD1 (inhibitory neuron),
+    FGFR3, AQP4, and GFAP (astrocyte), CSF1R, CX3CR1, and CD163 (microglia)'
+  location: Methods, Major cell type, neuronal subtype, and glial cell state annotations, para. 1
+  species: human
+- id: dharshini2026-M16
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: class
+  label: astrocyte
+  class: Astrocytes
+  genes:
+  - FGFR3
+  - AQP4
+  - GFAP
+  quote: 'identified based on the expression of known marker genes: SLC17A7 (excitatory neuron), GAD1 (inhibitory neuron),
+    FGFR3, AQP4, and GFAP (astrocyte), CSF1R, CX3CR1, and CD163 (microglia)'
+  location: Methods, Major cell type, neuronal subtype, and glial cell state annotations, para. 1
+  species: human
+- id: dharshini2026-M17
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: class
+  label: microglia
+  class: Microglia
+  genes:
+  - CSF1R
+  - CX3CR1
+  - CD163
+  quote: 'identified based on the expression of known marker genes: SLC17A7 (excitatory neuron), GAD1 (inhibitory neuron),
+    FGFR3, AQP4, and GFAP (astrocyte), CSF1R, CX3CR1, and CD163 (microglia)'
+  location: Methods, Major cell type, neuronal subtype, and glial cell state annotations, para. 1
+  species: human
+- id: dharshini2026-M18
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: class
+  label: oligodendrocyte
+  class: Oligodendrocytes
+  genes:
+  - PLP1
+  - MOG
+  quote: PLP1 and MOG (oligodendrocyte), PDGFRA and CSPG4 (OPC), CLDN5 and FLT1 (endothelial), NOTCH3 (pericyte)
+  location: Methods, Major cell type, neuronal subtype, and glial cell state annotations, para. 1
+  species: human
+- id: dharshini2026-M19
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: class
+  label: OPC
+  class: OPCs
+  genes:
+  - PDGFRA
+  - CSPG4
+  quote: PLP1 and MOG (oligodendrocyte), PDGFRA and CSPG4 (OPC), CLDN5 and FLT1 (endothelial), NOTCH3 (pericyte)
+  location: Methods, Major cell type, neuronal subtype, and glial cell state annotations, para. 1
+  species: human
+- id: dharshini2026-M20
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: class
+  label: endothelial
+  data_label: Endothelial
+  class: Endothelial
+  genes:
+  - CLDN5
+  - FLT1
+  quote: PLP1 and MOG (oligodendrocyte), PDGFRA and CSPG4 (OPC), CLDN5 and FLT1 (endothelial), NOTCH3 (pericyte)
+  location: Methods, Major cell type, neuronal subtype, and glial cell state annotations, para. 1
+  species: human
+- id: dharshini2026-M21
+  paper: dharshini2026
+  datasets:
+  - dharshini2026
+  level: class
+  label: pericyte
+  data_label: Pericytes
+  class: Pericytes
+  genes:
+  - NOTCH3
+  quote: PLP1 and MOG (oligodendrocyte), PDGFRA and CSPG4 (OPC), CLDN5 and FLT1 (endothelial), NOTCH3 (pericyte)
+  location: Methods, Major cell type, neuronal subtype, and glial cell state annotations, para. 1
+  species: human
+- id: gabitto2024-M01
+  paper: gabitto2024
+  datasets:
+  - seaad
+  level: subclass
+  label: Oligo_2
+  class: Oligodendrocytes
+  parent: oligodendrocytes
+  descriptor: myelinating
+  genes:
+  - CNP
+  quote: (Oligo_2 and Oligo_4) were vulnerable early in both MTG and A9 (Fig. 7a); both supertypes are found throughout the
+    cortical column in the BRAIN Initiative reference dataset18. CNP was expressed in both (albeit higher in Oligo_4)
+  location: Results, Oligodendrocyte loss and remyelination by OPCs, para. 1
+  species: human
+  notes: 'Supertype. The sentence continues: ''suggesting they are myelinating oligodendrocytes''. The paper infers the state
+    from CNP (''suggesting''). The seaad dataset carries subclass labels only, so no data_label.'
+- id: gabitto2024-M02
+  paper: gabitto2024
+  datasets:
+  - seaad
+  level: subclass
+  label: Oligo_4
+  class: Oligodendrocytes
+  parent: oligodendrocytes
+  descriptor: myelinating
+  genes:
+  - CNP
+  quote: CNP was expressed in both (albeit higher in Oligo_4) (Fig. 7b), suggesting they are myelinating oligodendrocytes.
+  location: Results, Oligodendrocyte loss and remyelination by OPCs, para. 1
+  species: human
+  notes: Supertype; 'both' refers to Oligo_2 and Oligo_4. The paper infers the state from CNP ('suggesting'). The seaad dataset
+    carries subclass labels only, so no data_label.
+- id: green2024-M01
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Mic.2–5
+  class: Microglia
+  parent: microglia
+  descriptor: surveilling
+  genes:
+  - CX3CR1
+  quote: surveilling (Mic.2–5; expressing CX3CR1)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 2
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker. The paper annotates Mic.2, Mic.3, Mic.4 and Mic.5 together; one record for the group as written.
+- id: green2024-M02
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Mic.6–8
+  class: Microglia
+  parent: microglia
+  descriptor: reacting
+  genes:
+  - TMEM163
+  quote: reacting (Mic.6–8; TMEM163)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 2
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker. The paper annotates Mic.6, Mic.7 and Mic.8 together; one record for the group as written.
+- id: green2024-M03
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Mic.9–10
+  class: Microglia
+  parent: microglia
+  descriptor: enhanced-redox
+  genes:
+  - FLT1
+  quote: enhanced-redox (Mic.9–10; FLT1)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 2
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker. The paper annotates Mic.9 and Mic.10 together; one record for the group as written.
+- id: green2024-M04
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Mic.11
+  class: Microglia
+  parent: microglia
+  descriptor: stress response
+  genes:
+  - HSPH1
+  - DNAJB1
+  - NLRP1
+  quote: stress response (Mic.11; HSPH1, DNAJB1, NLRP1, expressing heat response and NLRP1 inflammasome genes)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 2
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker.
+- id: green2024-M05
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Mic.14
+  class: Microglia
+  parent: microglia
+  descriptor: interferon response
+  genes:
+  - IFI6
+  quote: interferon response (Mic.14; IFI6)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 2
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker.
+- id: green2024-M06
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Mic.15
+  class: Microglia
+  parent: microglia
+  descriptor: inflammatory
+  genes:
+  - CCL3
+  - CCL4
+  - NFKB1
+  - IL1B
+  - CD83
+  quote: inflammatory (Mic.15; CCL3/4, NFKB1, IL1B, CD83)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 2
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker. 'CCL3/4' written as CCL3 and CCL4.
+- id: green2024-M07
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Mic.16
+  class: Microglia
+  parent: microglia
+  genes:
+  - SERPINE1
+  quote: SERPINE1-expressing (Mic.16)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 2
+  species: human
+  notes: The gene is part of the paper's name of the subpopulation ('SERPINE1-expressing').
+- id: green2024-M08
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Mic.12
+  class: Microglia
+  parent: microglia
+  descriptor: lipid-associated
+  genes:
+  - APOE
+  - CPM
+  quote: lipid-associated (Mic.12 and Mic.13; APOE) subpopulations. The lipid-associated Mic.12 (CPM) and Mic.13 (PTPRG) subpopulations
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 2
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker. Results, 'Linking cell subpopulations to AD traits', para. 2 also writes Mic.12 as APOE+GPNMB+.
+- id: green2024-M09
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Mic.13
+  class: Microglia
+  parent: microglia
+  descriptor: lipid-associated
+  genes:
+  - APOE
+  - PTPRG
+  quote: lipid-associated (Mic.12 and Mic.13; APOE) subpopulations. The lipid-associated Mic.12 (CPM) and Mic.13 (PTPRG) subpopulations
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 2
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker. PTPRG here; the smFISH marker of Mic.13 is TPRG1, a different gene. Results, 'Linking cell subpopulations
+    to AD traits', para. 2 also writes Mic.13 as APOE+GPNMB+TREM2+.
+- id: green2024-M10
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Ast.3
+  class: Astrocytes
+  parent: astrocytes
+  descriptor: enhanced-mitophagy/translation
+  genes:
+  - PINK1
+  quote: enhanced-mitophagy/translation (Ast.3; PINK1)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 3
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker.
+- id: green2024-M11
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Ast.4
+  class: Astrocytes
+  parent: astrocytes
+  descriptor: reactive-like
+  genes:
+  - GFAP
+  - DPP10
+  quote: reactive-like Ast.4 (GFAP, DPP10, ECM organization and excitatory synaptic genes) and Ast.5 (GFAP, SERPINA3, OSMR,
+    axonogenesis and wound healing genes)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 3
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker.
+- id: green2024-M12
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Ast.5
+  class: Astrocytes
+  parent: astrocytes
+  descriptor: reactive-like
+  genes:
+  - GFAP
+  - SERPINA3
+  - OSMR
+  quote: reactive-like Ast.4 (GFAP, DPP10, ECM organization and excitatory synaptic genes) and Ast.5 (GFAP, SERPINA3, OSMR,
+    axonogenesis and wound healing genes)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 3
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker.
+- id: green2024-M13
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Ast.7
+  class: Astrocytes
+  parent: astrocytes
+  descriptor: interferon-responding
+  genes:
+  - IFI6
+  quote: interferon-responding (Ast.7; IFI6)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 3
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker.
+- id: green2024-M14
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Ast.9
+  class: Astrocytes
+  parent: astrocytes
+  descriptor: stress response
+  genes:
+  - DNAJB1
+  - HSPH1
+  quote: 'stress response (Ast.8–10): Ast.8, expressing chemical and heat stress, and sterol metabolism genes; Ast.9 (DNAJB1,
+    HSPH1), heat and oxidative stress response, tau binding and necroptosis; and Ast.10 (SLC38A2)'
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 3
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker.
+- id: green2024-M15
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Ast.10
+  class: Astrocytes
+  parent: astrocytes
+  descriptor: stress response
+  genes:
+  - SLC38A2
+  quote: 'stress response (Ast.8–10): Ast.8, expressing chemical and heat stress, and sterol metabolism genes; Ast.9 (DNAJB1,
+    HSPH1), heat and oxidative stress response, tau binding and necroptosis; and Ast.10 (SLC38A2)'
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 3
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker.
+- id: green2024-M16
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Oli.7
+  class: Oligodendrocytes
+  parent: oligodendrocytes
+  descriptor: stress responding
+  genes:
+  - SLC38A2
+  - IGF1R
+  - QDPR
+  quote: stress responding (Oli.7 expressing SLC38A2, IGF1R, QDPR and cholesterol biosynthesis genes; Oli.8 expressing SLC38A2,
+    heat and oxidative stress response genes, HSPH1, DNAJB1)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 4
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker.
+- id: green2024-M17
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Oli.8
+  class: Oligodendrocytes
+  parent: oligodendrocytes
+  descriptor: stress responding
+  genes:
+  - SLC38A2
+  - HSPH1
+  - DNAJB1
+  quote: stress responding (Oli.7 expressing SLC38A2, IGF1R, QDPR and cholesterol biosynthesis genes; Oli.8 expressing SLC38A2,
+    heat and oxidative stress response genes, HSPH1, DNAJB1)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 4
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker.
+- id: green2024-M18
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: OPC.1
+  class: OPCs
+  parent: OPCs
+  descriptor: enhanced-mitophagy
+  genes:
+  - PINK1
+  quote: an enhanced-mitophagy subpopulation (OPC.1; expressing PINK1, enriched for oxidative phosphorylation and gene translation
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 4
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker. APOE and CLU, which the text says had higher expression in OPC.1, are not included.
+- id: green2024-M19
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: OPC.3
+  class: OPCs
+  parent: OPCs
+  descriptor: axon projection/regeneration-associated
+  genes:
+  - SERPINA3
+  - OSMR
+  quote: an axon projection/regeneration-associated subpopulation (OPC.3; SERPINA3, OSMR)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 4
+  species: human
+  notes: Gene named in the paper's annotation list of subpopulations (in parentheses or as 'expressing'); the text does not
+    call it a marker.
+- id: green2024-M20
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Inh.1
+  class: Inhibitory neurons
+  parent: inhibitory neurons
+  genes:
+  - SST
+  quote: inhibitory classes expressing distinctive neuropeptides, such as somatostatin (SST, Inh.1, Inh.5–7) and parvalbumin
+    (PVALB, hereafter PV, Inh.13–16)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 6
+  species: human
+  notes: Neuropeptide the paper uses to group inhibitory subtypes; subtypes were assigned markers by matching to Allen Brain
+    Map annotations.
+- id: green2024-M21
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Inh.5–7
+  class: Inhibitory neurons
+  parent: inhibitory neurons
+  genes:
+  - SST
+  quote: inhibitory classes expressing distinctive neuropeptides, such as somatostatin (SST, Inh.1, Inh.5–7) and parvalbumin
+    (PVALB, hereafter PV, Inh.13–16)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 6
+  species: human
+  notes: Neuropeptide the paper uses to group inhibitory subtypes. The paper annotates Inh.5, Inh.6 and Inh.7 together; one
+    record for the group as written.
+- id: green2024-M22
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Inh.13–16
+  class: Inhibitory neurons
+  parent: inhibitory neurons
+  genes:
+  - PVALB
+  quote: inhibitory classes expressing distinctive neuropeptides, such as somatostatin (SST, Inh.1, Inh.5–7) and parvalbumin
+    (PVALB, hereafter PV, Inh.13–16)
+  location: Results, A cell atlas of the aged and AD cortex (first section), para. 6
+  species: human
+  notes: Neuropeptide the paper uses to group inhibitory subtypes. The paper annotates Inh.13, Inh.14, Inh.15 and Inh.16 together;
+    one record for the group as written.
+- id: green2024-M23
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Inh.16
+  class: Inhibitory neurons
+  parent: inhibitory neurons
+  genes:
+  - PVALB
+  - MEPE
+  quote: PV+ Inh.16 neurons (MEPE+, layers 5–6; Extended Data Fig. 5c) increased in proportion while SST+ Inh.6 neurons (RSPO3+KLF5+,
+    layers 2–5
+  location: Results, Linking cell subpopulations to AD traits, para. 2
+  species: human
+  notes: Written as PV+ Inh.16 (MEPE+); PV is the protein parvalbumin, symbol PVALB.
+- id: green2024-M24
+  paper: green2024
+  datasets: []
+  level: subclass
+  label: Inh.6
+  class: Inhibitory neurons
+  parent: inhibitory neurons
+  genes:
+  - SST
+  - RSPO3
+  - KLF5
+  quote: PV+ Inh.16 neurons (MEPE+, layers 5–6; Extended Data Fig. 5c) increased in proportion while SST+ Inh.6 neurons (RSPO3+KLF5+,
+    layers 2–5
+  location: Results, Linking cell subpopulations to AD traits, para. 2
+  species: human
+  notes: Written as SST+ Inh.6 (RSPO3+KLF5+).
+- id: grubman2019-M01
+  paper: grubman2019
+  datasets:
+  - grubman2019
+  level: class
+  label: microglia
+  class: Microglia
+  genes:
+  - HLA-DRA
+  - CX3CR1
+  - C1QB
+  - CSF1R
+  quote: bona fide marker genes such as HLA-DRA, CX3CR1, C1QB, and CSF1R for microglia, AQP4, SLC1A2 for astrocytes
+  location: Results, A molecular survey of the human AD brain, para. 2
+  species: human
+  notes: Text of the bioRxiv preprint (10.1101/628347 v1); the published paper is not open access. Cells were assigned to
+    types with the BRETIGEA gene sets, which the text does not list; these are the marker genes the authors then identified
+    for each cell type.
+- id: grubman2019-M02
+  paper: grubman2019
+  datasets:
+  - grubman2019
+  level: class
+  label: astrocytes
+  class: Astrocytes
+  genes:
+  - AQP4
+  - SLC1A2
+  quote: bona fide marker genes such as HLA-DRA, CX3CR1, C1QB, and CSF1R for microglia, AQP4, SLC1A2 for astrocytes
+  location: Results, A molecular survey of the human AD brain, para. 2
+  species: human
+  notes: Text of the bioRxiv preprint (10.1101/628347 v1); the published paper is not open access. Cells were assigned to
+    types with the BRETIGEA gene sets, which the text does not list; these are the marker genes the authors then identified
+    for each cell type.
+- id: grubman2019-M03
+  paper: grubman2019
+  datasets:
+  - grubman2019
+  level: class
+  label: neurons
+  class: Neurons (other)
+  genes:
+  - SYT1
+  - GRIK2
+  - GRIA1
+  - GRIN2B
+  - RBFOX1
+  quote: SYT1, glutamate receptors (i.e., GRIK2, GRIA1 and GRIN2B), RBFOX1 for neurons
+  location: Results, A molecular survey of the human AD brain, para. 2
+  species: human
+  notes: Text of the bioRxiv preprint (10.1101/628347 v1); the published paper is not open access. Cells were assigned to
+    types with the BRETIGEA gene sets, which the text does not list; these are the marker genes the authors then identified
+    for each cell type. The paper annotates one neuron class without an excitatory/inhibitory split.
+- id: grubman2019-M04
+  paper: grubman2019
+  datasets:
+  - grubman2019
+  level: class
+  label: oligodendrocytes
+  class: Oligodendrocytes
+  genes:
+  - MOBP
+  - MBP
+  - PLP1
+  quote: MOBP, MBP and PLP1 for oligodendrocytes, PCDH15 and MEGF11 for OPCs, and FLT1 and CLDN5 for endothelial cells
+  location: Results, A molecular survey of the human AD brain, para. 2
+  species: human
+  notes: Text of the bioRxiv preprint (10.1101/628347 v1); the published paper is not open access. Cells were assigned to
+    types with the BRETIGEA gene sets, which the text does not list; these are the marker genes the authors then identified
+    for each cell type.
+- id: grubman2019-M05
+  paper: grubman2019
+  datasets:
+  - grubman2019
+  level: class
+  label: OPCs
+  class: OPCs
+  genes:
+  - PCDH15
+  - MEGF11
+  quote: MOBP, MBP and PLP1 for oligodendrocytes, PCDH15 and MEGF11 for OPCs, and FLT1 and CLDN5 for endothelial cells
+  location: Results, A molecular survey of the human AD brain, para. 2
+  species: human
+  notes: Text of the bioRxiv preprint (10.1101/628347 v1); the published paper is not open access. Cells were assigned to
+    types with the BRETIGEA gene sets, which the text does not list; these are the marker genes the authors then identified
+    for each cell type.
+- id: grubman2019-M06
+  paper: grubman2019
+  datasets:
+  - grubman2019
+  level: class
+  label: endothelial cells
+  class: Endothelial
+  genes:
+  - FLT1
+  - CLDN5
+  quote: MOBP, MBP and PLP1 for oligodendrocytes, PCDH15 and MEGF11 for OPCs, and FLT1 and CLDN5 for endothelial cells
+  location: Results, A molecular survey of the human AD brain, para. 2
+  species: human
+  notes: Text of the bioRxiv preprint (10.1101/628347 v1); the published paper is not open access. Cells were assigned to
+    types with the BRETIGEA gene sets, which the text does not list; these are the marker genes the authors then identified
+    for each cell type.
+- id: lau2020-M01
+  paper: lau2020
+  datasets:
+  - lau2020
+  level: class
+  label: astrocytes
+  class: Astrocytes
+  genes:
+  - AQP4
+  quote: 'categorized into the following six major cell types according to their individual transcriptome profiles and previously
+    reported cell-type markers: astrocytes (AQP4+, 11.9 ± 1.4% of total nuclei)'
+  location: Results, Single-Nucleus Transcriptome Profiling of the Prefrontal Cortex in AD, para. 2
+  species: human
+  notes: The same paragraph proposes ADGRV1, GPC5 and RYR3 as novel astrocyte markers; they were found after annotation, not
+    used for it, so they are not listed in genes.
+- id: lau2020-M02
+  paper: lau2020
+  datasets:
+  - lau2020
+  level: class
+  label: endothelial cells
+  class: Endothelial
+  genes:
+  - CLDN5
+  quote: endothelial cells (CLDN5+, 2.3 ± 0.5%)
+  location: Results, Single-Nucleus Transcriptome Profiling of the Prefrontal Cortex in AD, para. 2
+  species: human
+  notes: One of six major cell types categorized by previously reported cell-type markers. The paper also proposes ABCB1 and
+    EBF1 as novel markers; not used for annotation, so not in genes.
+- id: lau2020-M03
+  paper: lau2020
+  datasets:
+  - lau2020
+  level: class
+  label: excitatory neurons
+  class: Excitatory neurons
+  genes:
+  - CAMK2A
+  quote: excitatory neurons (CAMK2A+, 45.2 ± 1.7%)
+  location: Results, Single-Nucleus Transcriptome Profiling of the Prefrontal Cortex in AD, para. 2
+  species: human
+  notes: One of six major cell types categorized by previously reported cell-type markers. The paper also proposes CBLN2 and
+    LDB2 as novel markers; not used for annotation, so not in genes.
+- id: lau2020-M04
+  paper: lau2020
+  datasets:
+  - lau2020
+  level: class
+  label: inhibitory neurons
+  class: Inhibitory neurons
+  genes:
+  - GAD1
+  quote: inhibitory neurons (GAD1+, 14.1 ± 0.9%)
+  location: Results, Single-Nucleus Transcriptome Profiling of the Prefrontal Cortex in AD, para. 2
+  species: human
+  notes: One of six major cell types categorized by previously reported cell-type markers. The paper also proposes LHFPL3
+    and PCDH15 as novel markers; not used for annotation, so not in genes.
+- id: lau2020-M05
+  paper: lau2020
+  datasets:
+  - lau2020
+  level: class
+  label: microglia
+  class: Microglia
+  genes:
+  - C3
+  quote: microglia (C3+, 4.7 ± 0.6%)
+  location: Results, Single-Nucleus Transcriptome Profiling of the Prefrontal Cortex in AD, para. 2
+  species: human
+  notes: One of six major cell types categorized by previously reported cell-type markers. The paper also proposes LRMDA and
+    DOCK8 as novel markers; not used for annotation, so not in genes.
+- id: lau2020-M06
+  paper: lau2020
+  datasets:
+  - lau2020
+  level: class
+  label: oligodendrocytes
+  class: Oligodendrocytes
+  genes:
+  - MBP
+  quote: and oligodendrocytes (MBP+, 21.8 ± 2.5%)
+  location: Results, Single-Nucleus Transcriptome Profiling of the Prefrontal Cortex in AD, para. 2
+  species: human
+  notes: One of six major cell types categorized by previously reported cell-type markers. The paper also proposes PLP1 and
+    ST18 as novel markers; not used for annotation, so not in genes. The paper defines no separate OPC class.
+- id: lau2020-M07
+  paper: lau2020
+  datasets:
+  - lau2020
+  level: subclass
+  label: o3
+  class: Oligodendrocytes
+  parent: oligodendrocytes
+  descriptor: mature myelinated
+  genes:
+  - MAG
+  - MOBP
+  - OPALIN
+  quote: Along the oligodendroglial lineage, myelinated mature oligodendrocytes exhibit enriched expression of MAG, MOBP,
+    and OPALIN (21). Therefore, we concluded that the o3 and o5 subpopulations were mature myelinated oligodendrocytes.
+  location: Results, The Disrupted Subpopulation Heterogeneity of Astrocytes and Oligodendrocytes Contributes to Neuronal
+    Dysfunction in AD, para. 3
+  species: human
+  notes: AD-down-regulated subpopulation. The paper assigns the identity from the enriched expression of these known markers.
+- id: lau2020-M08
+  paper: lau2020
+  datasets:
+  - lau2020
+  level: subclass
+  label: o5
+  class: Oligodendrocytes
+  parent: oligodendrocytes
+  descriptor: mature myelinated
+  genes:
+  - MAG
+  - MOBP
+  - OPALIN
+  quote: Along the oligodendroglial lineage, myelinated mature oligodendrocytes exhibit enriched expression of MAG, MOBP,
+    and OPALIN (21). Therefore, we concluded that the o3 and o5 subpopulations were mature myelinated oligodendrocytes.
+  location: Results, The Disrupted Subpopulation Heterogeneity of Astrocytes and Oligodendrocytes Contributes to Neuronal
+    Dysfunction in AD, para. 3
+  species: human
+  notes: AD-down-regulated subpopulation. The paper assigns the identity from the enriched expression of these known markers.
+- id: leng2021-M01
+  paper: leng2021
+  datasets:
+  - leng2021
+  level: subclass
+  label: EC:Exc.s2
+  class: Excitatory neurons
+  parent: excitatory neurons
+  genes:
+  - RORB
+  - LINC03000
+  - ENSG00000253693
+  quote: We found that EC:Exc.s2 and EC:Exc.s4 specifically expressed RORB, CTC-340A15.2 and CTC-535M15.2
+  location: Results, Selective vulnerability of excitatory neuron subpopulations, para. 3
+  species: human
+  notes: The paper calls these genes molecular markers of the selectively vulnerable subpopulations. CTC-340A15.2 is LINC03000
+    (ENSG00000241956); CTC-535M15.2 has no HGNC symbol and is written as its Ensembl id.
+- id: leng2021-M02
+  paper: leng2021
+  datasets:
+  - leng2021
+  level: subclass
+  label: EC:Exc.s4
+  class: Excitatory neurons
+  parent: excitatory neurons
+  genes:
+  - RORB
+  - LINC03000
+  - ENSG00000253693
+  quote: We found that EC:Exc.s2 and EC:Exc.s4 specifically expressed RORB, CTC-340A15.2 and CTC-535M15.2
+  location: Results, Selective vulnerability of excitatory neuron subpopulations, para. 3
+  species: human
+  notes: The paper calls these genes molecular markers of the selectively vulnerable subpopulations. CTC-340A15.2 is LINC03000
+    (ENSG00000241956); CTC-535M15.2 has no HGNC symbol and is written as its Ensembl id.
+- id: leng2021-M03
+  paper: leng2021
+  datasets:
+  - leng2021
+  level: subclass
+  label: EC:Exc.s1
+  class: Excitatory neurons
+  parent: excitatory neurons
+  genes:
+  - CDH9
+  quote: We also found that EC:Exc.s1 was marked by high expression of CDH9
+  location: Results, Selective vulnerability of excitatory neuron subpopulations, para. 3
+  species: human
+  notes: The paper adds that CDH9 was also expressed by other EC excitatory neuron subpopulations, so it is not specific to
+    EC:Exc.s1.
+- id: leng2021-M04
+  paper: leng2021
+  datasets:
+  - leng2021
+  level: subclass
+  label: SFG:Exc.s4
+  class: Excitatory neurons
+  parent: excitatory neurons
+  genes:
+  - RORB
+  - LINC03000
+  - ENSG00000253693
+  quote: SFG:Exc.s4 and SFG:Exc.s2, which were marked by the vulnerability markers we identified in the EC (RORB, CTC-340A15.2
+    and CTC-535M15.2)
+  location: Results, Selective vulnerability of excitatory neuron subpopulations, para. 6
+  species: human
+  notes: CTC-340A15.2 is LINC03000 (ENSG00000241956); CTC-535M15.2 has no HGNC symbol and is written as its Ensembl id.
+- id: leng2021-M05
+  paper: leng2021
+  datasets:
+  - leng2021
+  level: subclass
+  label: SFG:Exc.s2
+  class: Excitatory neurons
+  parent: excitatory neurons
+  genes:
+  - RORB
+  - LINC03000
+  - ENSG00000253693
+  quote: SFG:Exc.s4 and SFG:Exc.s2, which were marked by the vulnerability markers we identified in the EC (RORB, CTC-340A15.2
+    and CTC-535M15.2)
+  location: Results, Selective vulnerability of excitatory neuron subpopulations, para. 6
+  species: human
+  notes: CTC-340A15.2 is LINC03000 (ENSG00000241956); CTC-535M15.2 has no HGNC symbol and is written as its Ensembl id.
+- id: leng2021-M06
+  paper: leng2021
+  datasets:
+  - leng2021
+  level: subclass
+  label: EC:Astro.3
+  class: Astrocytes
+  parent: astrocytes
+  descriptor: GFAPhigh
+  genes:
+  - GFAP
+  quote: at least one subpopulation (EC:Astro.3, SFG:Astro.s4 and SFG:Astro.s5) that expressed dramatically higher levels
+    of GFAP, which we will refer to as GFAPhigh astrocytes
+  location: Results, Analysis of glial subpopulations, para. 3
+  species: human
+  notes: Label as written in the text; the other subpopulation labels use the '.s' form. The text adds that EC GFAPhigh astrocytes
+    also expressed CD44, HSPB1, TNC and HSP90AA1 (reactive astrocyte genes); these are not recorded because the text does
+    not say they defined the subpopulation.
+- id: leng2021-M07
+  paper: leng2021
+  datasets:
+  - leng2021
+  level: subclass
+  label: SFG:Astro.s4
+  class: Astrocytes
+  parent: astrocytes
+  descriptor: GFAPhigh
+  genes:
+  - GFAP
+  quote: at least one subpopulation (EC:Astro.3, SFG:Astro.s4 and SFG:Astro.s5) that expressed dramatically higher levels
+    of GFAP, which we will refer to as GFAPhigh astrocytes
+  location: Results, Analysis of glial subpopulations, para. 3
+  species: human
+  notes: The text says one SFG GFAPhigh subpopulation was marked by CD44 and TNC and the other by HSPB1 and HSP90AA1, but
+    not which is SFG:Astro.s4 and which is SFG:Astro.s5; these genes are not recorded.
+- id: leng2021-M08
+  paper: leng2021
+  datasets:
+  - leng2021
+  level: subclass
+  label: SFG:Astro.s5
+  class: Astrocytes
+  parent: astrocytes
+  descriptor: GFAPhigh
+  genes:
+  - GFAP
+  quote: at least one subpopulation (EC:Astro.3, SFG:Astro.s4 and SFG:Astro.s5) that expressed dramatically higher levels
+    of GFAP, which we will refer to as GFAPhigh astrocytes
+  location: Results, Analysis of glial subpopulations, para. 3
+  species: human
+  notes: The text says one SFG GFAPhigh subpopulation was marked by CD44 and TNC and the other by HSPB1 and HSP90AA1, but
+    not which is SFG:Astro.s4 and which is SFG:Astro.s5; these genes are not recorded.
+- id: leng2021-M09
+  paper: leng2021
+  datasets:
+  - leng2021
+  level: class
+  label: excitatory neurons
+  data_label: Exc
+  class: Excitatory neurons
+  genes:
+  - SLC17A7
+  - CAMK2A
+  quote: 'the following marker genes were used: SLC17A7 and CAMK2A for excitatory neurons, GAD1 and GAD2 for inhibitory neurons,
+    SLC1A2 and AQP4 for astrocytes'
+  location: Methods, Cross-sample alignment of SFG and EC data, para. 2
+  species: human
+- id: leng2021-M10
+  paper: leng2021
+  datasets:
+  - leng2021
+  level: class
+  label: inhibitory neurons
+  data_label: Inh
+  class: Inhibitory neurons
+  genes:
+  - GAD1
+  - GAD2
+  quote: 'the following marker genes were used: SLC17A7 and CAMK2A for excitatory neurons, GAD1 and GAD2 for inhibitory neurons,
+    SLC1A2 and AQP4 for astrocytes'
+  location: Methods, Cross-sample alignment of SFG and EC data, para. 2
+  species: human
+- id: leng2021-M11
+  paper: leng2021
+  datasets:
+  - leng2021
+  level: class
+  label: astrocytes
+  data_label: Astro
+  class: Astrocytes
+  genes:
+  - SLC1A2
+  - AQP4
+  quote: 'the following marker genes were used: SLC17A7 and CAMK2A for excitatory neurons, GAD1 and GAD2 for inhibitory neurons,
+    SLC1A2 and AQP4 for astrocytes'
+  location: Methods, Cross-sample alignment of SFG and EC data, para. 2
+  species: human
+- id: leng2021-M12
+  paper: leng2021
+  datasets:
+  - leng2021
+  level: class
+  label: oligodendrocytes
+  data_label: Oligo
+  class: Oligodendrocytes
+  genes:
+  - MBP
+  - MOG
+  quote: MBP and MOG for oligodendrocytes, PDGFRA and SOX10 for oligodendrocyte precursor cells (OPCs), CD74 and CX3CR1 for
+    microglia/myeloid cells, and CLDN5 and FLT1 for endothelial cells
+  location: Methods, Cross-sample alignment of SFG and EC data, para. 2
+  species: human
+- id: leng2021-M13
+  paper: leng2021
+  datasets:
+  - leng2021
+  level: class
+  label: oligodendrocyte precursor cells
+  data_label: OPC
+  class: OPCs
+  genes:
+  - PDGFRA
+  - SOX10
+  quote: MBP and MOG for oligodendrocytes, PDGFRA and SOX10 for oligodendrocyte precursor cells (OPCs), CD74 and CX3CR1 for
+    microglia/myeloid cells, and CLDN5 and FLT1 for endothelial cells
+  location: Methods, Cross-sample alignment of SFG and EC data, para. 2
+  species: human
+- id: leng2021-M14
+  paper: leng2021
+  datasets:
+  - leng2021
+  level: class
+  label: microglia/myeloid cells
+  data_label: Micro
+  class: Microglia
+  genes:
+  - CD74
+  - CX3CR1
+  quote: MBP and MOG for oligodendrocytes, PDGFRA and SOX10 for oligodendrocyte precursor cells (OPCs), CD74 and CX3CR1 for
+    microglia/myeloid cells, and CLDN5 and FLT1 for endothelial cells
+  location: Methods, Cross-sample alignment of SFG and EC data, para. 2
+  species: human
+  notes: The Methods name the markers for 'microglia/myeloid cells'; the Results list this broad cell type as microglia, and
+    the dataset label is Micro.
+- id: leng2021-M15
+  paper: leng2021
+  datasets:
+  - leng2021
+  level: class
+  label: endothelial cells
+  data_label: Endo
+  class: Endothelial
+  genes:
+  - CLDN5
+  - FLT1
+  quote: MBP and MOG for oligodendrocytes, PDGFRA and SOX10 for oligodendrocyte precursor cells (OPCs), CD74 and CX3CR1 for
+    microglia/myeloid cells, and CLDN5 and FLT1 for endothelial cells
+  location: Methods, Cross-sample alignment of SFG and EC data, para. 2
+  species: human
+- id: mathys2019-M01
+  paper: mathys2019
+  datasets: []
+  level: class
+  label: excitatory neurons
+  class: Excitatory neurons
+  genes:
+  - NRGN
+  quote: We identified and annotated the major cell-types of the human brain by interrogating the expression patterns of known
+    gene markers18,21, excitatory neurons (Ex; marked by NRGN), inhibitory neurons (In; GAD1)
+  location: Results, Cellular diversity of the aged human prefrontal cortex (first section), para. 1
+  species: human
+  notes: Abbreviated Ex in the paper.
+- id: mathys2019-M02
+  paper: mathys2019
+  datasets: []
+  level: class
+  label: inhibitory neurons
+  class: Inhibitory neurons
+  genes:
+  - GAD1
+  quote: We identified and annotated the major cell-types of the human brain by interrogating the expression patterns of known
+    gene markers18,21, excitatory neurons (Ex; marked by NRGN), inhibitory neurons (In; GAD1)
+  location: Results, Cellular diversity of the aged human prefrontal cortex (first section), para. 1
+  species: human
+  notes: Abbreviated In in the paper.
+- id: mathys2019-M03
+  paper: mathys2019
+  datasets: []
+  level: class
+  label: astrocytes
+  class: Astrocytes
+  genes:
+  - AQP4
+  quote: astrocytes (Ast; AQP4), oligodendrocytes (Oli; MBP), microglia (Mic; CSF1R, CD74), oligodendrocyte progenitor cells
+    (Opc; VCAN), endothelial cells (End; FLT1)
+  location: Results, Cellular diversity of the aged human prefrontal cortex (first section), para. 1
+  species: human
+  notes: Abbreviated Ast in the paper.
+- id: mathys2019-M04
+  paper: mathys2019
+  datasets: []
+  level: class
+  label: oligodendrocytes
+  class: Oligodendrocytes
+  genes:
+  - MBP
+  quote: astrocytes (Ast; AQP4), oligodendrocytes (Oli; MBP), microglia (Mic; CSF1R, CD74), oligodendrocyte progenitor cells
+    (Opc; VCAN), endothelial cells (End; FLT1)
+  location: Results, Cellular diversity of the aged human prefrontal cortex (first section), para. 1
+  species: human
+  notes: Abbreviated Oli in the paper.
+- id: mathys2019-M05
+  paper: mathys2019
+  datasets: []
+  level: class
+  label: microglia
+  class: Microglia
+  genes:
+  - CSF1R
+  - CD74
+  quote: astrocytes (Ast; AQP4), oligodendrocytes (Oli; MBP), microglia (Mic; CSF1R, CD74), oligodendrocyte progenitor cells
+    (Opc; VCAN), endothelial cells (End; FLT1)
+  location: Results, Cellular diversity of the aged human prefrontal cortex (first section), para. 1
+  species: human
+  notes: Abbreviated Mic in the paper.
+- id: mathys2019-M06
+  paper: mathys2019
+  datasets: []
+  level: class
+  label: oligodendrocyte progenitor cells
+  class: OPCs
+  genes:
+  - VCAN
+  quote: astrocytes (Ast; AQP4), oligodendrocytes (Oli; MBP), microglia (Mic; CSF1R, CD74), oligodendrocyte progenitor cells
+    (Opc; VCAN), endothelial cells (End; FLT1)
+  location: Results, Cellular diversity of the aged human prefrontal cortex (first section), para. 1
+  species: human
+  notes: Abbreviated Opc in the paper.
+- id: mathys2019-M07
+  paper: mathys2019
+  datasets: []
+  level: class
+  label: endothelial cells
+  class: Endothelial
+  genes:
+  - FLT1
+  quote: astrocytes (Ast; AQP4), oligodendrocytes (Oli; MBP), microglia (Mic; CSF1R, CD74), oligodendrocyte progenitor cells
+    (Opc; VCAN), endothelial cells (End; FLT1)
+  location: Results, Cellular diversity of the aged human prefrontal cortex (first section), para. 1
+  species: human
+  notes: Abbreviated End in the paper. The pericyte marker of the same sentence is written 'ITI', which is not a gene symbol;
+    no pericyte record was written.
+- id: mathys2019-M08
+  paper: mathys2019
+  datasets: []
+  level: subclass
+  label: Ex4
+  class: Excitatory neurons
+  parent: excitatory neurons
+  descriptor: AD pathology-associated
+  genes:
+  - LINGO1
+  - RASGEF1B
+  - SLC26A3
+  quote: AD pathology-associated Ex4 neurons were marked by LINGO1, RASGEF1B, and SLC26A3
+  location: Results, Identification of AD-associated cellular subpopulations, para. 2
+  species: human
+- id: mathys2019-M09
+  paper: mathys2019
+  datasets: []
+  level: subclass
+  label: Oli0
+  class: Oligodendrocytes
+  parent: oligodendrocytes
+  descriptor: AD pathology-associated
+  genes:
+  - CADM2
+  - QDPR
+  - NLGN1
+  - CRYAB
+  quote: AD pathology-associated Oli0 cells were marked by CADM2, QDPR, NLGN1, and CRYAB
+  location: Results, Identification of AD-associated cellular subpopulations, para. 2
+  species: human
+- id: mathys2019-M10
+  paper: mathys2019
+  datasets: []
+  level: subclass
+  label: Mic1
+  class: Microglia
+  parent: microglia
+  descriptor: AD-associated
+  genes:
+  - CD74
+  - HLA-DRB1
+  quote: AD-associated Mic1 subpopulation marker genes significantly overlap (p ≤ 0.01; one-sided Fisher’s exact test) with
+    mouse disease-associated25 and late-response microglia23 marker genes, including MHC-II genes CD74 and HLA-DRB1
+  location: Results, Identification of AD-associated cellular subpopulations, para. 3
+  species: human
+  notes: The genes named are the Mic1 marker genes shared with mouse disease-associated and late-response microglia markers.
+    The same paragraph also names APOE among 'many Mic1 marker genes'.
+- id: mathys2023-M01
+  paper: mathys2023
+  datasets: []
+  level: subclass
+  label: Inh LAMP5 RELN
+  class: Inhibitory neurons
+  parent: inhibitory neurons
+  genes:
+  - RELN
+  quote: the RELN-positive inhibitory neurons of the LAMP5 subclass (Inh LAMP5 RELN)
+  location: Results, Differences in cell type composition associated with cognitive impairment, para. 2
+  species: human
+  notes: A subtype of the LAMP5 subclass; the text names only RELN as expressed.
+- id: mathys2023-M02
+  paper: mathys2023
+  datasets: []
+  level: subclass
+  label: Inh PTPRK FAM19A1
+  class: Inhibitory neurons
+  parent: inhibitory neurons
+  genes:
+  - PTPRK
+  - TAFA1
+  quote: the subtype marked by the expression of PTPRK and FAM19A1 (Inh PTPRK FAM19A1)
+  location: Results, Differences in cell type composition associated with cognitive impairment, para. 2
+  species: human
+  notes: The paper writes FAM19A1, the old symbol of TAFA1.
+- id: mathys2023-M03
+  paper: mathys2023
+  datasets: []
+  level: subclass
+  label: Inh SORCS1 TTN
+  class: Inhibitory neurons
+  parent: inhibitory neurons
+  genes:
+  - SORCS1
+  - TTN
+  quote: the subtype marked by the expression of SORCS1 and TTN (Inh SORCS1 TTN)
+  location: Results, Differences in cell type composition associated with cognitive impairment, para. 2
+  species: human
+- id: psychad-M01
+  paper: psychad
+  datasets:
+  - psychad
+  level: subclass
+  label: IN_LAMP5_LHX6
+  class: Inhibitory neurons
+  parent: IN
+  descriptor: ivy cells
+  genes:
+  - LAMP5
+  - LHX6
+  quote: IN subclasses were determined using their characteristic marker genes (Fig. 2d and Supplementary Fig. 3i); LAMP5+LHX6+
+    ivy cells (IN_LAMP5_LHX6), LAMP5+RELN+ neurogliaform cells (IN_LAMP5_RELN), parvalbumin+ basket cells (IN_PVALB), parvalbumin+
+    chandelier cells (IN_PVALB_CHC)
+  location: Results, Unified cellular taxonomy of the human DPLFC, para. 2
+  species: human
+- id: psychad-M02
+  paper: psychad
+  datasets:
+  - psychad
+  level: subclass
+  label: IN_LAMP5_RELN
+  class: Inhibitory neurons
+  parent: IN
+  descriptor: neurogliaform cells
+  genes:
+  - LAMP5
+  - RELN
+  quote: IN subclasses were determined using their characteristic marker genes (Fig. 2d and Supplementary Fig. 3i); LAMP5+LHX6+
+    ivy cells (IN_LAMP5_LHX6), LAMP5+RELN+ neurogliaform cells (IN_LAMP5_RELN), parvalbumin+ basket cells (IN_PVALB), parvalbumin+
+    chandelier cells (IN_PVALB_CHC)
+  location: Results, Unified cellular taxonomy of the human DPLFC, para. 2
+  species: human
+- id: psychad-M03
+  paper: psychad
+  datasets:
+  - psychad
+  level: subclass
+  label: IN_PVALB
+  class: Inhibitory neurons
+  parent: IN
+  descriptor: basket cells
+  genes:
+  - PVALB
+  quote: IN subclasses were determined using their characteristic marker genes (Fig. 2d and Supplementary Fig. 3i); LAMP5+LHX6+
+    ivy cells (IN_LAMP5_LHX6), LAMP5+RELN+ neurogliaform cells (IN_LAMP5_RELN), parvalbumin+ basket cells (IN_PVALB), parvalbumin+
+    chandelier cells (IN_PVALB_CHC)
+  location: Results, Unified cellular taxonomy of the human DPLFC, para. 2
+  species: human
+  notes: The text writes the protein name parvalbumin; symbol PVALB.
+- id: psychad-M04
+  paper: psychad
+  datasets:
+  - psychad
+  level: subclass
+  label: IN_PVALB_CHC
+  class: Inhibitory neurons
+  parent: IN
+  descriptor: chandelier cells
+  genes:
+  - PVALB
+  quote: IN subclasses were determined using their characteristic marker genes (Fig. 2d and Supplementary Fig. 3i); LAMP5+LHX6+
+    ivy cells (IN_LAMP5_LHX6), LAMP5+RELN+ neurogliaform cells (IN_LAMP5_RELN), parvalbumin+ basket cells (IN_PVALB), parvalbumin+
+    chandelier cells (IN_PVALB_CHC)
+  location: Results, Unified cellular taxonomy of the human DPLFC, para. 2
+  species: human
+  notes: The text writes the protein name parvalbumin; symbol PVALB.
+- id: psychad-M05
+  paper: psychad
+  datasets:
+  - psychad
+  level: subclass
+  label: IN_SST
+  class: Inhibitory neurons
+  parent: IN
+  descriptor: Martinotti and non-Martinotti cells
+  genes:
+  - SST
+  quote: parvalbumin+ chandelier cells (IN_PVALB_CHC), somatostatin+ Martinotti and non-Martinotti cells (IN_SST), VIP+ inhibitory
+    neurons (IN_VIP) and ADARB2+ homologues of mouse Sncg+ inhibitory neurons10 (IN_ADARB2)
+  location: Results, Unified cellular taxonomy of the human DPLFC, para. 2
+  species: human
+  notes: Continues the sentence that opens 'IN subclasses were determined using their characteristic marker genes'. The text
+    writes the protein name somatostatin; symbol SST. SST is also the RNAscope probe for IN_SST (Methods, RNAscope probe design).
+- id: psychad-M06
+  paper: psychad
+  datasets:
+  - psychad
+  level: subclass
+  label: IN_VIP
+  class: Inhibitory neurons
+  parent: IN
+  genes:
+  - VIP
+  quote: parvalbumin+ chandelier cells (IN_PVALB_CHC), somatostatin+ Martinotti and non-Martinotti cells (IN_SST), VIP+ inhibitory
+    neurons (IN_VIP) and ADARB2+ homologues of mouse Sncg+ inhibitory neurons10 (IN_ADARB2)
+  location: Results, Unified cellular taxonomy of the human DPLFC, para. 2
+  species: human
+  notes: Continues the sentence that opens 'IN subclasses were determined using their characteristic marker genes'.
+- id: psychad-M07
+  paper: psychad
+  datasets:
+  - psychad
+  level: subclass
+  label: IN_ADARB2
+  class: Inhibitory neurons
+  parent: IN
+  descriptor: homologues of mouse Sncg+ inhibitory neurons
+  genes:
+  - ADARB2
+  quote: parvalbumin+ chandelier cells (IN_PVALB_CHC), somatostatin+ Martinotti and non-Martinotti cells (IN_SST), VIP+ inhibitory
+    neurons (IN_VIP) and ADARB2+ homologues of mouse Sncg+ inhibitory neurons10 (IN_ADARB2)
+  location: Results, Unified cellular taxonomy of the human DPLFC, para. 2
+  species: human
+  notes: Continues the sentence that opens 'IN subclasses were determined using their characteristic marker genes'. Sncg names
+    the mouse homologue population, not a marker of IN_ADARB2.
+- id: sun2023-M01
+  paper: sun2023
+  datasets:
+  - sun2023
+  level: class
+  label: microglia
+  class: Microglia
+  genes:
+  - CSF1R
+  - CD74
+  - C3
+  quote: 12 clusters of microglia (clusters 0–8 and 10–12, marked by CSF1R, CD74 and C3)
+  location: Results, first section, para. 1
+  species: human
+- id: sun2023-M02
+  paper: sun2023
+  datasets: []
+  level: class
+  label: brain-associated macrophages
+  class: Immune (other)
+  genes:
+  - MRC1
+  - CD163
+  - LYVE1
+  quote: one cluster of brain-associated macrophages (BAMs, cluster 9, marked by MRC1, CD163 and LYVE1)
+  location: Results, first section, para. 1
+  species: human
+  notes: The sun2023 dataset holds only the 12 microglial states, so this population has no label there.
+- id: sun2023-M03
+  paper: sun2023
+  datasets: []
+  level: class
+  label: T cells
+  class: T cells
+  genes:
+  - CD3E
+  - CD3G
+  quote: one cluster of T cells (cluster 13, marked by CD3E and CD3G)
+  location: Results, first section, para. 1
+  species: human
+  notes: The sun2023 dataset holds only the 12 microglial states, so this population has no label there.
+- id: sun2023-M04
+  paper: sun2023
+  datasets:
+  - sun2023
+  level: subclass
+  label: MG0
+  class: Microglia
+  parent: microglia
+  descriptor: homeostatic
+  genes:
+  - P2RY12
+  - CX3CR1
+  quote: We annotated homeostatic microglia (MG0) with high expression of well-known homeostatic markers P2RY12 and CX3CR1
+  location: Results, first section, para. 2
+  species: human
+- id: sun2023-M05
+  paper: sun2023
+  datasets:
+  - sun2023
+  level: subclass
+  label: MG2
+  class: Microglia
+  parent: microglia
+  descriptor: inflammatory I
+  genes:
+  - CPEB4
+  - TMEM163
+  - IL4R
+  quote: We further annotated MG2 as inflammatory I (CPEB4/TMEM163/IL4R), MG8 as inflammatory II (LRRK2/SPON1/FOXP1) and MG10
+    as inflammatory III (IL1B/CCL3/RELB).
+  location: Results, first section, para. 2
+  species: human
+- id: sun2023-M06
+  paper: sun2023
+  datasets:
+  - sun2023
+  level: subclass
+  label: MG8
+  class: Microglia
+  parent: microglia
+  descriptor: inflammatory II
+  genes:
+  - LRRK2
+  - SPON1
+  - FOXP1
+  quote: We further annotated MG2 as inflammatory I (CPEB4/TMEM163/IL4R), MG8 as inflammatory II (LRRK2/SPON1/FOXP1) and MG10
+    as inflammatory III (IL1B/CCL3/RELB).
+  location: Results, first section, para. 2
+  species: human
+- id: sun2023-M07
+  paper: sun2023
+  datasets:
+  - sun2023
+  level: subclass
+  label: MG10
+  class: Microglia
+  parent: microglia
+  descriptor: inflammatory III
+  genes:
+  - IL1B
+  - CCL3
+  - RELB
+  quote: We further annotated MG2 as inflammatory I (CPEB4/TMEM163/IL4R), MG8 as inflammatory II (LRRK2/SPON1/FOXP1) and MG10
+    as inflammatory III (IL1B/CCL3/RELB).
+  location: Results, first section, para. 2
+  species: human
+- id: xu2023-M01
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: Ast-0
+  class: Astrocytes
+  parent: astrocytes
+  descriptor: homeostatic
+  genes:
+  - GPC5
+  - NRXN1
+  quote: Twenty-four genes for Ast-0 (for example GPC5, NRXN1); 261 genes for Ast-1, including AD risk genes APOE, CLU and
+    APOC1 and 160 genes for Ast-2 (for example, DPP10, GFAP) were identified to be conserved marker genes
+  location: Results, Conserved existence of three distinct astrocyte subtypes, para. 1
+  species: human
+  notes: Examples of 24 conserved marker genes. Descriptor from Results, Three astrocyte subsets represent distinct activation
+    states, para. 1 ('Ast-0 represented homeostatic astrocytes').
+- id: xu2023-M02
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: Ast-1
+  class: Astrocytes
+  parent: astrocytes
+  descriptor: activated
+  genes:
+  - APOE
+  - CLU
+  - APOC1
+  quote: Twenty-four genes for Ast-0 (for example GPC5, NRXN1); 261 genes for Ast-1, including AD risk genes APOE, CLU and
+    APOC1 and 160 genes for Ast-2 (for example, DPP10, GFAP) were identified to be conserved marker genes
+  location: Results, Conserved existence of three distinct astrocyte subtypes, para. 1
+  species: human
+  notes: Examples of 261 conserved marker genes. Descriptor from the next section ('Ast-1 and Ast-2 both represented activated
+    astrocytes with distinct activation states'). Reactive astrocyte markers (S100B, VIM, MT2A, MT1E, CRYAB, MT1G) are only
+    'significantly higher' in Ast-1 and are not listed.
+- id: xu2023-M03
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: Ast-2
+  class: Astrocytes
+  parent: astrocytes
+  descriptor: activated
+  genes:
+  - DPP10
+  - GFAP
+  quote: Twenty-four genes for Ast-0 (for example GPC5, NRXN1); 261 genes for Ast-1, including AD risk genes APOE, CLU and
+    APOC1 and 160 genes for Ast-2 (for example, DPP10, GFAP) were identified to be conserved marker genes
+  location: Results, Conserved existence of three distinct astrocyte subtypes, para. 1
+  species: human
+  notes: Examples of 160 conserved marker genes. Descriptor from the next section ('Ast-1 and Ast-2 both represented activated
+    astrocytes with distinct activation states'). CD44 and TNC ('uniquely enriched in Ast-2', used for RNAscope validation)
+    are not listed.
+- id: xu2023-M04
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: T cell cluster
+  class: T cells
+  parent: immune cells
+  genes:
+  - BCL11B
+  - CD247
+  - SKAP1
+  quote: Conserved marker genes of T cell cluster included T cell-specific markers BCL11B, CD247 and SKAP131,32
+  location: Results, Four distinct immune cell populations in the human brain, para. 1
+  species: human
+  notes: SKAP131,32 in the text is SKAP1 followed by references 31 and 32.
+- id: xu2023-M05
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: perivascular macrophages
+  class: Immune (other)
+  parent: immune cells
+  genes:
+  - MRC1
+  - LYVE1
+  - CD163
+  - F13A1
+  quote: Perivascular macrophages (PVMs) and microglia shared macrophage markers CSF1R and C1QB but can be distinguished by
+    the expression of PVM-specific markers such as MRC1, LYVE1, CD163 and F13A1
+  location: Results, Four distinct immune cell populations in the human brain, para. 1
+  species: human
+  notes: Abbreviated PVMs. Only the PVM-specific markers are listed; CSF1R and C1QB are shared with microglia.
+- id: xu2023-M06
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: microglia
+  class: Microglia
+  parent: immune cells
+  genes:
+  - P2RY12
+  - CX3CR1
+  quote: can be distinguished by the expression of PVM-specific markers such as MRC1, LYVE1, CD163 and F13A1 (Fig. 4c and
+    Extended Data Fig. 6a) and microglia-specific markers such as P2RY12 and CX3CR133–35
+  location: Results, Four distinct immune cell populations in the human brain, para. 1
+  species: human
+  notes: Only the microglia-specific markers are listed; CSF1R and C1QB are shared with PVMs. CX3CR133–35 in the text is CX3CR1
+    followed by references 33-35.
+- id: xu2023-M07
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: Micr-0
+  class: Microglia
+  parent: microglia
+  descriptor: homeostatic
+  genes:
+  - FRMD4A
+  - ST6GALNAC3
+  quote: FRMD4A and ST6GALNAC3 were identified as the marker genes of Micr-0, whereas activated microglia markers such as
+    APOE, HLA-DRA, HLA-DPB1, FTH1 and FTL were identified as the marker genes of Micr-1
+  location: Results, Four distinct immune cell populations in the human brain, para. 2
+  species: human
+  notes: Descriptor from para. 1 ('Micr-0 and Micr-1 represented homeostatic and activated microglia, respectively').
+- id: xu2023-M08
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: Micr-1
+  class: Microglia
+  parent: microglia
+  descriptor: activated
+  genes:
+  - APOE
+  - HLA-DRA
+  - HLA-DPB1
+  - FTH1
+  - FTL
+  quote: FRMD4A and ST6GALNAC3 were identified as the marker genes of Micr-0, whereas activated microglia markers such as
+    APOE, HLA-DRA, HLA-DPB1, FTH1 and FTL were identified as the marker genes of Micr-1
+  location: Results, Four distinct immune cell populations in the human brain, para. 2
+  species: human
+  notes: Descriptor from para. 1. AIF1 and APOC1 ('unique enrichment' in Micr-1, validated by in situ hybridization, para.
+    1) are not listed.
+- id: xu2023-M09
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: MSNs
+  class: Inhibitory neurons
+  parent: neurons
+  genes:
+  - PPP1R1B
+  - MEIS2
+  quote: The expression of PPP1R1B and MEIS2, MSN marker genes53,54, versus ELAVL255, broadly distinguished the MSNs from
+    the interneurons
+  location: Results, Neuronal diversity of the human putamen, para. 1
+  species: human
+  notes: Medium spiny neurons (GABAergic projection neurons of the striatum). Methods, Neuronal cell subcluster analysis,
+    lists the same genes for MSNs.
+- id: xu2023-M10
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: mD1
+  class: Inhibitory neurons
+  parent: MSNs
+  genes:
+  - DRD1
+  - TAC1
+  - STXBP6
+  - EPHA4
+  quote: The co-expression of DRD1 with TAC1 by ‘mD1’ and ‘pD1’ neurons is consistent with their D1 neuron identity. The expression
+    of STXBP6 and EPHA4 in mD1 neurons indicates their matrix compartment localization
+  location: Results, Neuronal diversity of the human putamen, para. 1
+  species: human
+- id: xu2023-M11
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: pD1
+  class: Inhibitory neurons
+  parent: MSNs
+  genes:
+  - KCNIP1
+  - BACH2
+  - PDYN
+  quote: whereas the expression of KCNIP1, BACH2 and the D1-patch– specific marker PDYN in pD1 neurons indicates patch compartment
+    localization
+  location: Results, Neuronal diversity of the human putamen, para. 1
+  species: human
+  notes: DRD1 and TAC1 come from the preceding sentence ('The co-expression of DRD1 with TAC1 by ‘mD1’ and ‘pD1’ neurons is
+    consistent with their D1 neuron identity'); both sentences together exceed 40 words. DRD1 and TAC1 (D1 MSN genes) are
+    named in a nearby sentence, not in the quote.
+- id: xu2023-M12
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: ncD1
+  class: Inhibitory neurons
+  parent: MSNs
+  descriptor: non-canonical D1
+  genes:
+  - DRD1
+  - RXFP2
+  - FAM210B
+  - MPP3
+  quote: In contrast, ‘ncD1’ neurons expressed DRD1 but had a very low levels of TAC1 expression (thus named ‘non-canonical
+    D1’). Moreover, ncD1 expressed multiple unique marker genes, such as RXFP2, FAM210B and MPP3
+  location: Results, Neuronal diversity of the human putamen, para. 1
+  species: human
+  notes: TAC1 is low in ncD1 and is not listed.
+- id: xu2023-M13
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: mD2
+  class: Inhibitory neurons
+  parent: MSNs
+  genes:
+  - DRD2
+  - PENK
+  quote: the co-expression of DRD2 with PENK by ‘mD2’ and ‘pD2’ neurons is consistent with their D2 neuron identity, and the
+    matrix/patch marker genes indicate matrix versus patch localization of mD2 and pD2 respectively
+  location: Results, Neuronal diversity of the human putamen, para. 1
+  species: human
+  notes: The sentence does not name the matrix marker genes that separate mD2 from pD2; they are not listed (Methods names
+    matrix MSN markers STXBP6, EPHA4).
+- id: xu2023-M14
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: pD2
+  class: Inhibitory neurons
+  parent: MSNs
+  genes:
+  - DRD2
+  - PENK
+  quote: the co-expression of DRD2 with PENK by ‘mD2’ and ‘pD2’ neurons is consistent with their D2 neuron identity, and the
+    matrix/patch marker genes indicate matrix versus patch localization of mD2 and pD2 respectively
+  location: Results, Neuronal diversity of the human putamen, para. 1
+  species: human
+  notes: The sentence does not name the patch marker genes that separate pD2 from mD2; they are not listed (Methods names
+    patch MSN markers KCNIP1, BACH2).
+- id: xu2023-M15
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: ncD2
+  class: Inhibitory neurons
+  parent: MSNs
+  descriptor: non-canonical D2 MSN
+  genes:
+  - POU6F2
+  - LGR5
+  - FHAD1
+  quote: Furthermore, ncD2 expressed multiple unique marker genes, such as POU6F2, LGR5 and FHAD1, supporting its unique identity
+  location: Results, Neuronal diversity of the human putamen, para. 1
+  species: human
+  notes: DRD2 comes from an earlier sentence of the paragraph ('‘ncD2,’ the non-canonical D2 MSN, expressed DRD2 but had a
+    low expression level of PENK'). PENK (low) and TAC1 ('aberrantly high levels') are not listed. DRD2 (D2 MSN gene) is named
+    in a nearby sentence, not in the quote.
+- id: xu2023-M16
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: hMSN
+  class: Inhibitory neurons
+  parent: MSNs
+  descriptor: hybrid MSN
+  genes:
+  - DRD1
+  - DRD2
+  - TAC1
+  - PENK
+  - RXFP1
+  - MKX
+  - JAG1
+  quote: The third type of non-canonical MSN exhibited expression of both dopamine receptor genes and both TAC1 and PENK,
+    named hybrid MSN (hMSN) herein. hMSN expressed unique conserved marker genes RXFP1, MKX and JAG1
+  location: Results, Neuronal diversity of the human putamen, para. 1
+  species: human
+  notes: '''Both dopamine receptor genes'' refers to DRD1 and DRD2, named earlier in the paragraph.'
+- id: xu2023-M17
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: in.PDGFD
+  class: Inhibitory neurons
+  parent: interneurons
+  genes:
+  - PDGFD
+  - OPN3
+  - PTHLH
+  quote: The ‘in.PDGFD’ neurons had specific and robust expression of PDGFD, OPN3 and PTHLH
+  location: Results, Neuronal diversity of the human putamen, para. 2
+  species: human
+- id: xu2023-M18
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: in.CALB2
+  class: Inhibitory neurons
+  parent: interneurons
+  genes:
+  - CALB2
+  - TAC3
+  quote: Cluster ‘in.CALB2’ co-expressed calretinin (CALB2) and TAC3
+  location: Results, Neuronal diversity of the human putamen, para. 2
+  species: human
+- id: xu2023-M19
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: in.TH
+  class: Neurons (other)
+  parent: interneurons
+  genes:
+  - TH
+  - SLC6A3
+  - SLC18A2
+  - BNC2
+  - ALDH1A1
+  quote: The ‘in.TH’ neurons robustly expressed tyrosine hydroxylase (TH), dopamine reuptake transporter SLC6A3, vesicular
+    monoamine transporter-2 SLC18A2, dopaminergic neuron-specific transcription factor BNC2 and ALDH1A1
+  location: Results, Neuronal diversity of the human putamen, para. 2
+  species: human
+  notes: Class Neurons (other) because the paper calls their identity dopaminergic.
+- id: xu2023-M20
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: in.SST
+  class: Inhibitory neurons
+  parent: interneurons
+  genes:
+  - SST
+  - NPY
+  - NOS1
+  quote: The ‘in.SST’ neurons expressed SST, NPY and NOS1
+  location: Results, Neuronal diversity of the human putamen, para. 2
+  species: human
+- id: xu2023-M21
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: subclass
+  label: in.SLC5A7
+  class: Neurons (other)
+  parent: interneurons
+  genes:
+  - SLC5A7
+  - CHAT
+  - LHX8
+  quote: The ‘in.SLC5A7’ cluster expressed the high-affinity choline uptake transporter SLC5A7, choline acetyltransferase
+    CHAT and the key cholinergic neuronal function regulator LHX8
+  location: Results, Neuronal diversity of the human putamen, para. 2
+  species: human
+  notes: Class Neurons (other) because the paper calls them cholinergic.
+- id: xu2023-M22
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: class
+  label: astrocytes
+  class: Astrocytes
+  genes:
+  - GFAP
+  - AQP4
+  - SLC1A2
+  - ALDH1L1
+  - GJA1
+  - SLC1A3
+  quote: 'Cell type was manually annotated based on the expression for the following known marker genes: astrocytes (GFAP,
+    AQP4, SLC1A2, ALDH1L1, GJA1, SLC1A3)'
+  location: Methods, Cell-type identification, para. 1
+  species: human
+- id: xu2023-M23
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: class
+  label: neurons
+  class: Neurons (other)
+  genes:
+  - SYT1
+  - SNAP25
+  - RBFOX1
+  - RBFOX3
+  - GRIK2
+  - GRIA1
+  - GRIN2B
+  - GAD1
+  - GAD2
+  - GRIN1
+  quote: neurons (SYT1, SNAP25, RBFOX1, RBFOX3, GRIK2, GRIA1, GRIN2B, GAD1, GAD2, GRIN1)
+  location: Methods, Cell-type identification, para. 1
+  species: human
+  notes: One neuron class covering MSNs and interneurons; the paper splits it only at subclass level.
+- id: xu2023-M24
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: class
+  label: oligodendrocytes
+  class: Oligodendrocytes
+  genes:
+  - MOG
+  - MBP
+  - MOBP
+  - PLP1
+  - CLDN11
+  - SOX10
+  - OLIG1
+  - OLIG2
+  quote: oligodendrocytes (MOG, MBP, MOBP, PLP1, CLDN11, SOX10, OLIG1, OLIG2) and oligodendrocyte precursors (VCAN, PCDH15,
+    MEGF11, SOX10, OLIG1, OLIG2)
+  location: Methods, Cell-type identification, para. 1
+  species: human
+- id: xu2023-M25
+  paper: xu2023
+  datasets:
+  - xu2023
+  level: class
+  label: oligodendrocyte precursors
+  class: OPCs
+  genes:
+  - VCAN
+  - PCDH15
+  - MEGF11
+  - SOX10
+  - OLIG1
+  - OLIG2
+  quote: oligodendrocytes (MOG, MBP, MOBP, PLP1, CLDN11, SOX10, OLIG1, OLIG2) and oligodendrocyte precursors (VCAN, PCDH15,
+    MEGF11, SOX10, OLIG1, OLIG2)
+  location: Methods, Cell-type identification, para. 1
+  species: human
+- id: zhou2020-M01
+  paper: zhou2020
+  datasets: []
+  level: subclass
+  label: Oligo3
+  class: Oligodendrocytes
+  parent: oligodendrocyte
+  genes:
+  - CA2
+  quote: Upregulated genes, such as CA2, marked sub-cluster Oligo3, while downregulated genes such as MIR219A2, delineated
+    clusters Oligo1 and Oligo2.
+  location: Results, AD-reactive oligodendrocytes reflect functional and metabolic adaptation to axonal degeneration, para.
+    1
+  species: human
+  notes: Human snRNA-seq (Rush cohort, prefrontal cortex), not in the project's zhou2020 dataset, which holds only the mouse
+    data. Oligo0-3 come from re-clustering all human oligodendrocyte nuclei; they are not the class-level clusters Oli0 and
+    Oli1. The paper calls CA2 one of the upregulated (AD) genes that marked Oligo3.
+- id: zhou2020-M02
+  paper: zhou2020
+  datasets: []
+  level: subclass
+  label: Oligo1
+  class: Oligodendrocytes
+  parent: oligodendrocyte
+  genes:
+  - MIR219A2
+  quote: Upregulated genes, such as CA2, marked sub-cluster Oligo3, while downregulated genes such as MIR219A2, delineated
+    clusters Oligo1 and Oligo2.
+  location: Results, AD-reactive oligodendrocytes reflect functional and metabolic adaptation to axonal degeneration, para.
+    1
+  species: human
+  notes: Human snRNA-seq (Rush cohort, prefrontal cortex), not in the project's zhou2020 dataset, which holds only the mouse
+    data. Oligo0-3 come from re-clustering all human oligodendrocyte nuclei; they are not the class-level clusters Oli0 and
+    Oli1. The same gene delineates Oligo1 and Oligo2.
+- id: zhou2020-M03
+  paper: zhou2020
+  datasets: []
+  level: subclass
+  label: Oligo2
+  class: Oligodendrocytes
+  parent: oligodendrocyte
+  genes:
+  - MIR219A2
+  quote: Upregulated genes, such as CA2, marked sub-cluster Oligo3, while downregulated genes such as MIR219A2, delineated
+    clusters Oligo1 and Oligo2.
+  location: Results, AD-reactive oligodendrocytes reflect functional and metabolic adaptation to axonal degeneration, para.
+    1
+  species: human
+  notes: Human snRNA-seq (Rush cohort, prefrontal cortex), not in the project's zhou2020 dataset, which holds only the mouse
+    data. Oligo0-3 come from re-clustering all human oligodendrocyte nuclei; they are not the class-level clusters Oli0 and
+    Oli1. The same gene delineates Oligo1 and Oligo2.
